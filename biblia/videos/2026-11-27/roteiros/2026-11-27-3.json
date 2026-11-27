@@ -1,0 +1,79 @@
+{
+ "id": "HOJE-3",
+ "legenda": "O rei que comeu capim",
+ "hook": "um rei comeu capim\ncomo um boi?",
+ "personagem": "King Nebuchadnezzar, a middle-aged man with a long curled black beard, golden crown, deep red and gold royal robe; in the field scenes the same man with very long wild black hair and beard, torn faded red robe, barefoot",
+ "end_ref": "Daniel 4:28-37",
+ "capa_titulo": "O rei que comeu capim como boi",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um rei poderoso passou a comer capim como um boi?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dele era Nabucodonosor, rei da Babilônia, e a história está no livro de Daniel."
+  },
+  {
+   "fala": "Mas como um rei tão poderoso chegou a esse ponto?"
+  },
+  {
+   "fala": "Tudo começou com um sonho de uma árvore enorme sendo cortada."
+  },
+  {
+   "fala": "Daniel explicou que aquela árvore era o próprio rei."
+  },
+  {
+   "fala": "Doze meses depois, o rei passeava pelo seu palácio.",
+   "tela": "12 meses depois, o rei passeava pelo seu palácio.",
+   "destaque": "12 meses"
+  },
+  {
+   "fala": "E disse, cheio de orgulho: não é esta a grande Babilônia que eu edifiquei?"
+  },
+  {
+   "fala": "Então veio uma voz do céu."
+  },
+  {
+   "fala": "Em Daniel, capítulo quatro, está escrito:",
+   "tela": "Em Daniel, capítulo 4, está escrito:"
+  },
+  {
+   "tipo": "verso",
+   "verso": "Na mesma hora se cumpriu a palavra sobre Nabucodonosor, e foi tirado dentre os homens, e comia erva como os bois, e o seu corpo foi molhado do orvalho do céu, até que lhe cresceu pêlo, como as penas da águia, e as suas unhas como as das aves.",
+   "fala": "Na mesma hora se cumpriu a palavra sobre Nabucodonosor, e foi tirado dentre os homens, e comia erva como os bois, e o seu corpo foi molhado do orvalho do céu, até que lhe cresceu pêlo, como as penas da águia, e as suas unhas como as das aves.",
+   "ref": "Daniel 4:33"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "A voz tinha dito que passariam sete tempos sobre ele.",
+   "tela": "A voz tinha dito que passariam 7 tempos sobre ele.",
+   "destaque": "7 tempos"
+  },
+  {
+   "fala": "No fim daqueles dias, ele levantou os olhos ao céu, e o entendimento voltou."
+  },
+  {
+   "fala": "Ele louvou a Deus e recebeu o reino de volta, com ainda mais glória."
+  },
+  {
+   "fala": "O rei que se achava dono da Babilônia aprendeu no campo quem reina de verdade."
+  }
+ ],
+ "cenas": [
+  "King Nebuchadnezzar with very long wild hair and beard, torn faded red robe, kneeling in a green meadow eating grass beside oxen, morning dew, large in frame, striking",
+  "King Nebuchadnezzar in golden crown and red royal robe standing proudly on a terrace overlooking the city of Babylon",
+  "wide view of ancient Babylon with blue glazed gates, ziggurat and hanging gardens at golden hour",
+  "King Nebuchadnezzar asleep in a royal bed, dreaming, a faint vision of a giant tree above him in the night",
+  "a gigantic tree reaching to the sky with birds in its branches and animals resting in its shade",
+  "Daniel, a young man with short dark beard in dusty-blue robe, speaking respectfully to King Nebuchadnezzar on his throne",
+  "King Nebuchadnezzar walking along the palace rooftop terrace at sunset, hands raised proudly toward the city",
+  "King Nebuchadnezzar looking up startled at a bright beam of light from the clouds above the palace",
+  "King Nebuchadnezzar with long wild hair walking barefoot away from the city into open fields, torn robe",
+  "King Nebuchadnezzar with very long wild hair and long nails, sitting among grazing oxen in a field under a starry night, dew on the grass",
+  "King Nebuchadnezzar with long wild hair kneeling in the field and lifting his eyes to the sky, sunrise light on his face",
+  "King Nebuchadnezzar restored, neatly groomed with golden crown, standing humbly on the palace terrace raising hands to the sky in praise"
+ ]
+}

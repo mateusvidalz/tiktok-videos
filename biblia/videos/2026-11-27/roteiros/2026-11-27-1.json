@@ -1,0 +1,84 @@
+{
+ "id": "HOJE-1",
+ "legenda": "O rosto que brilhava",
+ "hook": "o rosto de Moisés\nbrilhava de verdade?",
+ "personagem": "Moses, an old man around 80 with a long white beard and white hair, sand-beige robe, dusty-blue mantle, wooden staff, carrying two grey stone tablets",
+ "end_ref": "Êxodo 34:28-35",
+ "capa_titulo": "O rosto de Moisés que brilhava",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia existe um homem cujo rosto brilhava tanto que as pessoas tinham medo de chegar perto?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dele era Moisés, e essa história está no livro de Êxodo."
+  },
+  {
+   "fala": "Mas por que o rosto dele brilhava?"
+  },
+  {
+   "fala": "E por que ele passou a esconder o próprio rosto?"
+  },
+  {
+   "fala": "Moisés subiu ao monte Sinai para falar com Deus."
+  },
+  {
+   "fala": "Ele ficou lá quarenta dias e quarenta noites.",
+   "tela": "Ele ficou lá 40 dias e 40 noites.",
+   "destaque": "40 dias"
+  },
+  {
+   "fala": "Ali ficaram escritas nas tábuas as palavras da aliança, os dez mandamentos.",
+   "tela": "Ali ficaram escritas nas tábuas as palavras da aliança, os 10 mandamentos."
+  },
+  {
+   "fala": "Quando desceu do monte, ele trazia as duas tábuas nas mãos."
+  },
+  {
+   "fala": "E o mais curioso: Moisés nem sabia que o seu rosto estava brilhando."
+  },
+  {
+   "fala": "Em Êxodo, capítulo trinta e quatro, está escrito:",
+   "tela": "Em Êxodo, capítulo 34, está escrito:"
+  },
+  {
+   "tipo": "verso",
+   "verso": "Olhando, pois, Arão e todos os filhos de Israel para Moisés, eis que a pele do seu rosto resplandecia; por isso temeram chegar-se a ele.",
+   "fala": "Olhando, pois, Arão e todos os filhos de Israel para Moisés, eis que a pele do seu rosto resplandecia; por isso temeram chegar-se a ele.",
+   "ref": "Êxodo 34:30"
+  },
+  {
+   "fala": "O brilho apareceu depois que ele falou com Deus."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Quando terminava de falar com o povo, Moisés cobria o rosto com um véu."
+  },
+  {
+   "fala": "Sempre que entrava para falar com Deus, ele tirava o véu."
+  },
+  {
+   "fala": "E voltava com o rosto brilhando outra vez."
+  },
+  {
+   "fala": "Um homem que esteve tão perto de Deus que isso ficou marcado no seu rosto."
+  }
+ ],
+ "cenas": [
+  "Moses descending a rocky mountain path at sunrise holding the two stone tablets, his face glowing with a soft warm golden light, dramatic sky, close and large in frame",
+  "Moses standing on a cliff of Mount Sinai looking up at clouds lit by golden light, wind in his mantle",
+  "wide view of desert camp of Israelite tents at the foot of a tall red granite mountain, Moses small figure walking up",
+  "Moses alone on the mountain top inside soft golden clouds, kneeling in prayer, large in frame",
+  "Moses sitting on a rock at night under a starry sky on the mountain, stone tablets beside him, calm",
+  "close view of Moses carefully holding the two blank grey stone tablets with soft golden light on them",
+  "Moses walking down the mountain path holding the tablets against his chest, his face softly glowing gold",
+  "Aaron, an older bearded man in a sage-green robe and turban, and a group of Israelites stepping back in awe, looking at glowing light ahead, desert camp",
+  "Moses' face glowing with soft golden light, gentle expression, white beard, medium close portrait",
+  "Moses talking to a crowd of Israelites in the camp, holding a plain cream cloth veil in his hand",
+  "Moses with a plain cream veil covering his face, standing beside a large tent of meeting in the desert",
+  "Moses walking into a large woven tent of meeting at dusk, lifting the veil, warm golden light inside"
+ ]
+}
