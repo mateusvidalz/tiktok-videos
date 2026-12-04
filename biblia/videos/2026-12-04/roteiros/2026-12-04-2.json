@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-04-2",
+ "legenda": "Os 300 de Gideão",
+ "hook": "como 300 homens\nvenceram um exército?",
+ "personagem": "Gideon, a man about 30 with a short dark beard, olive-green tunic, brown leather belt, sand-colored mantle; his men in simple earth-toned tunics",
+ "end_ref": "Juízes 7:1-22",
+ "capa_titulo": "Os 300 homens de Gideão",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia Deus mandou um exército diminuir antes da batalha?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O homem se chamava Gideão, e a história está no livro de Juízes."
+  },
+  {
+   "fala": "Os inimigos cobriam o vale como gafanhotos."
+  },
+  {
+   "fala": "Os camelos deles eram como a areia da praia."
+  },
+  {
+   "fala": "Gideão tinha trinta e dois mil homens.",
+   "tela": "Gideão tinha 32 mil homens.",
+   "destaque": "32 mil"
+  },
+  {
+   "fala": "Mas Deus disse: é gente demais."
+  },
+  {
+   "fala": "Por que Deus queria menos soldados?"
+  },
+  {
+   "fala": "Primeiro, quem tivesse medo podia voltar para casa."
+  },
+  {
+   "fala": "Vinte e dois mil foram embora.",
+   "tela": "22 mil foram embora."
+  },
+  {
+   "fala": "Ficaram dez mil.",
+   "tela": "Ficaram 10 mil."
+  },
+  {
+   "fala": "E Deus disse: ainda é muito."
+  },
+  {
+   "fala": "Então Gideão levou todos para beber nas águas."
+  },
+  {
+   "fala": "Em Juízes, capítulo sete, está escrito:",
+   "tela": "Em Juízes, capítulo 7, está escrito:"
+  },
+  {
+   "fala": "E foi o número dos que lamberam, levando a mão à boca, trezentos homens; e todo o restante do povo se abaixou de joelhos a beber as águas.",
+   "tipo": "verso",
+   "verso": "E foi o número dos que lamberam, levando a mão à boca, trezentos homens; e todo o restante do povo se abaixou de joelhos a beber as águas.",
+   "ref": "Juízes 7:6"
+  },
+  {
+   "fala": "Sobraram só trezentos homens.",
+   "tela": "Sobraram só 300 homens.",
+   "destaque": "300 homens"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Nas mãos, eles levaram buzinas e cântaros com tochas acesas dentro."
+  },
+  {
+   "fala": "À meia-noite, cercaram o acampamento inimigo."
+  },
+  {
+   "fala": "Tocaram as buzinas, quebraram os cântaros e gritaram: Espada do Senhor, e de Gideão."
+  },
+  {
+   "fala": "E o exército inteiro saiu correndo e fugiu."
+  },
+  {
+   "fala": "Mas e a pergunta? Deus explicou antes: para Israel não dizer que venceu pela própria mão."
+  },
+  {
+   "fala": "Trezentos contra uma multidão, e a vitória não foi deles.",
+   "tela": "300 contra uma multidão, e a vitória não foi deles."
+  }
+ ],
+ "cenas": [
+  "Night scene: Gideon large in the foreground holding a glowing torch and a ram's horn trumpet, many small torches glowing on the hills behind under a starry sky",
+  "Gideon standing large on a hill looking down at a wide valley full of countless distant tents",
+  "A wide valley filled with countless tents and camels like sand on a seashore, seen from a hilltop, Gideon in the foreground",
+  "Rows of camels resting in the valley at sunset, endless like grains of sand, Gideon watching from rocks",
+  "A large crowd of Israelite men gathered on a hillside behind Gideon, olive trees",
+  "Gideon alone under an olive tree, looking up at golden light in the sky, listening",
+  "Many men walking away down a mountain path toward their homes, Gideon watching calmly",
+  "A smaller group of men standing with Gideon on a hillside at morning",
+  "Gideon leading men down to a clear stream between rocks and reeds",
+  "Men at the stream, some cupping water in their hands to their mouths, others kneeling to drink, Gideon watching large in the foreground",
+  "Gideon handing out ram's horn trumpets and clay jars with torches inside to a small band of men at dusk",
+  "At dawn the distant camp empty, tents abandoned, Gideon and his men standing on the hill with trumpets raised, peaceful golden sky"
+ ]
+}

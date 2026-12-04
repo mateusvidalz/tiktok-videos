@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-04-1",
+ "legenda": "O pão do céu",
+ "hook": "o que era o pão\nque caía do céu?",
+ "personagem": "Moses, an elderly man with a long white beard, sand-colored robe, terracotta mantle, wooden staff; Israelite families in simple earth-toned robes and cream headscarves",
+ "end_ref": "Êxodo 16:1-35",
+ "capa_titulo": "O pão que caía do céu",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um povo inteiro comeu um pão que caía do céu?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Isso está no livro de Êxodo."
+  },
+  {
+   "fala": "Moisés tinha acabado de tirar Israel do Egito."
+  },
+  {
+   "fala": "No deserto, não havia plantação nem comida."
+  },
+  {
+   "fala": "Então aconteceu algo que ninguém sabia explicar."
+  },
+  {
+   "fala": "Mas por quanto tempo esse pão durou?"
+  },
+  {
+   "fala": "Toda manhã, quando o orvalho subia, o chão aparecia coberto."
+  },
+  {
+   "fala": "Era uma coisa miúda e redonda, parecida com geada."
+  },
+  {
+   "fala": "O povo olhou e perguntou: que é isto?"
+  },
+  {
+   "fala": "Eles chamaram aquilo de maná."
+  },
+  {
+   "fala": "Era branco como semente de coentro."
+  },
+  {
+   "fala": "E tinha gosto de bolo de mel."
+  },
+  {
+   "fala": "Cada um recolhia só o que ia comer naquele dia."
+  },
+  {
+   "fala": "Quem guardava para o dia seguinte encontrava tudo estragado."
+  },
+  {
+   "fala": "Em Êxodo, capítulo dezesseis, está escrito:",
+   "tela": "Em Êxodo, capítulo 16, está escrito:"
+  },
+  {
+   "fala": "E comeram os filhos de Israel maná quarenta anos, até que entraram em terra habitada; comeram maná até que chegaram aos termos da terra de Canaã.",
+   "tipo": "verso",
+   "verso": "E comeram os filhos de Israel maná quarenta anos, até que entraram em terra habitada; comeram maná até que chegaram aos termos da terra de Canaã.",
+   "ref": "Êxodo 16:35"
+  },
+  {
+   "fala": "Foram quarenta anos de pão vindo do céu.",
+   "tela": "Foram 40 anos de pão vindo do céu.",
+   "destaque": "40 anos"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "No sexto dia, cada um recolhia o dobro."
+  },
+  {
+   "fala": "E a porção guardada para o sábado não estragava."
+  },
+  {
+   "fala": "Em Josué, capítulo cinco, depois que Israel comeu os frutos de Canaã, o maná parou.",
+   "tela": "Em Josué 5, depois que Israel comeu os frutos de Canaã, o maná parou."
+  },
+  {
+   "fala": "Quarenta anos sem plantar nada, e o pão nunca faltou.",
+   "tela": "40 anos sem plantar nada, e o pão nunca faltou."
+  }
+ ],
+ "cenas": [
+  "Dawn over a vast desert camp of tents, the ground glittering white with tiny round flakes like frost, Moses large in the foreground raising his staff, golden sunrise sky",
+  "Moses in wide view leading Israelite families out of Egypt across golden sand dunes, pyramids small far behind",
+  "Endless empty desert with dry cracked earth, no plants, Moses standing large looking at the horizon",
+  "A crowd of tired Israelite families gathered around Moses, hands open, worried faces, tents behind",
+  "Moses alone on a rock at dusk, looking up to a calm starry sky, praying",
+  "Morning dew rising like soft mist over the camp, Moses watching, first light",
+  "Close view of the sand covered with small white round flakes like frost, a mother kneeling and touching them in wonder",
+  "Israelite families pointing at the white flakes, curious faces, Moses large in the center explaining",
+  "Close view of hands holding white seed-like flakes beside small honey cakes on a clay plate",
+  "Families gathering the white flakes into clay jars and baskets at sunrise, children helping",
+  "Moses watching families gather a double portion into baskets, golden afternoon light",
+  "Israelite families entering green land with olive trees and fruit, Moses old and smiling, desert behind them"
+ ]
+}

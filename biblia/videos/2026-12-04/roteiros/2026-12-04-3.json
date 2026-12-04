@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-04-3",
+ "legenda": "Roupas que não envelheceram",
+ "hook": "roupas que não\nenvelheceram em 40 anos?",
+ "personagem": "An Israelite father about 40 with a dark brown beard, dusty blue robe, sand-colored mantle and leather sandals; his wife in a terracotta dress with a cream headscarf; their small boy in a beige tunic; Moses, an elderly man with a long white beard and wooden staff",
+ "end_ref": "Deuteronômio 8:2-4",
+ "capa_titulo": "As roupas que não envelheceram",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um povo usou as mesmas roupas por quarenta anos, e elas não envelheceram?",
+   "tipo": "hook",
+   "tela": "Você sabia que na Bíblia um povo usou as mesmas roupas por 40 anos, e elas não envelheceram?"
+  },
+  {
+   "fala": "Quem conta isso é Moisés, no livro de Deuteronômio."
+  },
+  {
+   "fala": "Israel saiu do Egito e foi para o deserto."
+  },
+  {
+   "fala": "Sol forte de dia, frio de noite, areia por todo lado."
+  },
+  {
+   "fala": "E essa caminhada durou quarenta anos.",
+   "tela": "E essa caminhada durou 40 anos."
+  },
+  {
+   "fala": "Agora pensa: quanto tempo dura uma sandália sua?"
+  },
+  {
+   "fala": "Guarda essa pergunta, porque a resposta é surpreendente."
+  },
+  {
+   "fala": "Antes de entrar na terra prometida, Moisés reuniu o povo."
+  },
+  {
+   "fala": "Ele lembrou de tudo o que Deus tinha feito no caminho."
+  },
+  {
+   "fala": "E disse uma frase que parece impossível."
+  },
+  {
+   "fala": "Em Deuteronômio, capítulo oito, está escrito:",
+   "tela": "Em Deuteronômio, capítulo 8, está escrito:"
+  },
+  {
+   "fala": "Nunca se envelheceu a tua roupa sobre ti, nem se inchou o teu pé nestes quarenta anos.",
+   "tipo": "verso",
+   "verso": "Nunca se envelheceu a tua roupa sobre ti, nem se inchou o teu pé nestes quarenta anos.",
+   "ref": "Deuteronômio 8:4"
+  },
+  {
+   "fala": "Quarenta anos, e a roupa não gastou.",
+   "tela": "40 anos, e a roupa não gastou.",
+   "destaque": "40 anos"
+  },
+  {
+   "fala": "E os pés não incharam, mesmo depois de tanta caminhada."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Esse cuidado aparece três vezes na Bíblia.",
+   "tela": "Esse cuidado aparece 3 vezes na Bíblia."
+  },
+  {
+   "fala": "Séculos depois, em Neemias, o povo ainda lembrava: nada lhes faltou."
+  },
+  {
+   "fala": "E a sandália?"
+  },
+  {
+   "fala": "Em Deuteronômio, capítulo vinte e nove, Moisés diz que nem o sapato envelheceu no pé deles.",
+   "tela": "Em Deuteronômio 29, Moisés diz que nem o sapato envelheceu no pé deles."
+  },
+  {
+   "fala": "Quarenta anos de deserto, e nem o sapato gastou.",
+   "tela": "40 anos de deserto, e nem o sapato gastou."
+  },
+  {
+   "fala": "Comenta aqui se você já conhecia essa história.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "The Israelite father large in the foreground walking across golden desert dunes at sunset, his dusty blue robe and leather sandals looking perfectly new, long caravan of families behind",
+  "Moses large, elderly, seated on a rock writing on a scroll, desert tents behind",
+  "Long line of Israelite families leaving Egypt into the desert, pyramids small in the distance, the father carrying the boy",
+  "The family walking under a blazing sun, then a cold blue night with stars over their tent",
+  "The family walking year after year, the boy now grown taller beside his father, same clothes, desert path winding far",
+  "Close view of the father's feet in leather sandals on the sand, still whole and new",
+  "The family resting by a tent at dusk, mother mending nothing, simply looking at her clean robe in wonder",
+  "Moses standing large on a hill speaking to a great gathering of Israelite families, green promised land far behind",
+  "Moses raising his staff, remembering, faint images of the desert journey in the clouds",
+  "The father looking at his sleeve, the robe bright and intact, his wife smiling",
+  "The family's feet walking on rocky ground, healthy and strong, golden light",
+  "The grown family standing at the edge of a green valley with olive trees, Moses old beside them, clothes and sandals still new"
+ ]
+}
