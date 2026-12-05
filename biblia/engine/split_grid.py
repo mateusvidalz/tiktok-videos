@@ -13,13 +13,23 @@ cream = np.array([248, 235, 212], np.float32)
 
 def gutter(axis):
     # perfil de "creme liso" ao longo do eixo, procurando perto do meio
+    # linha/coluna de calha = quase toda creme liso (ceu claro nao ocupa a largura inteira)
     d = np.abs(a - cream).mean(axis=2)
-    prof = d.mean(axis=1 - axis) + a.std(axis=2).mean(axis=1 - axis) * 0  # distancia media ao creme
-    n = prof.shape[0]
+    frac = (d < 22).mean(axis=1 - axis)
+    n = frac.shape[0]
     lo, hi = int(n * 0.40), int(n * 0.60)
+    seg = frac[lo:hi]
+    if seg.max() >= 0.85:
+        ok = np.where(seg >= max(0.85, seg.max() - 0.08))[0] + lo
+        runs, ini = [], ok[0]  # blocos contiguos; fica o mais perto do meio
+        for p, q in zip(ok, ok[1:]):
+            if q != p + 1:
+                runs.append((ini, p)); ini = q
+        runs.append((ini, ok[-1]))
+        return min(runs, key=lambda r: abs((r[0] + r[1]) / 2 - n / 2))
+    prof = d.mean(axis=1 - axis)  # plano B: distancia media ao creme
     seg = prof[lo:hi]
-    thr = seg.min() + 6
-    idx = np.where(seg <= thr)[0] + lo
+    idx = np.where(seg <= seg.min() + 6)[0] + lo
     return idx.min(), idx.max()
 
 
