@@ -1,0 +1,46 @@
+# 08. Banco de temas: Curiosidades do Mundo
+
+A rotina diária pega os 4 primeiros PENDENTE, confere os fatos na web antes de escrever e troca o status para POSTADO AAAA-MM-DD. Quando sobrarem menos de 12 PENDENTE, acrescenta 15 temas novos (fatos verificáveis, com boa chance de imagens em domínio público nas 10 bibliotecas aprovadas). Variar as áreas no mesmo dia (história, natureza, ciência, palavras, objetos).
+
+| # | Tema | Área | Status |
+|---|---|---|---|
+| 1 | Tratado de Tordesilhas: o mundo dividido ao meio | história, pactos | POSTADO 2026-12-05 |
+| 2 | A Guerra dos Emus: quando a Austrália perdeu para aves (1932) | história | PENDENTE |
+| 3 | O mecanismo de Anticítera, o "computador" da Grécia Antiga | ciência, história | PENDENTE |
+| 4 | Polvos têm três corações e sangue azul | animais | PENDENTE |
+| 5 | A origem da palavra "robô" (Karel Čapek, 1920) | palavras | PENDENTE |
+| 6 | A Pedra de Roseta e como decifraram os hieróglifos | história | PENDENTE |
+| 7 | O ano sem verão (1816) e o vulcão Tambora | ciência, história | PENDENTE |
+| 8 | Mamutes ainda viviam quando as pirâmides foram construídas | animais, história | PENDENTE |
+| 9 | Como se faz vidro: de areia a janela | objetos | PENDENTE |
+| 10 | A Guerra Anglo-Zanzibar, a mais curta da história | guerras | PENDENTE |
+| 11 | Krakatoa (1883), o som mais alto já registrado | ciência | PENDENTE |
+| 12 | A Estátua da Liberdade já foi cor de cobre | objetos, química | PENDENTE |
+| 13 | Megalossauro, o primeiro dinossauro a ganhar nome (1824) | dinossauros | PENDENTE |
+| 14 | O Tratado de Kadesh, o acordo de paz mais antigo conhecido | pactos, antiguidade | PENDENTE |
+| 15 | Marie Curie e os cadernos que ainda são radioativos | ciência | PENDENTE |
+| 16 | A Grande Muralha da China não é visível a olho nu do espaço | ciência | PENDENTE |
+| 17 | Aníbal atravessou os Alpes com elefantes | guerras da antiguidade | PENDENTE |
+| 18 | Baleias descendem de animais com pernas | biologia | PENDENTE |
+| 19 | A Torre Eiffel era para ser temporária | objetos, história | PENDENTE |
+| 20 | Os vikings chegaram à América antes de Colombo | história | PENDENTE |
+| 21 | A praga da dança de Estrasburgo (1518) | humanidade | PENDENTE |
+| 22 | A Grande Pirâmide foi a construção mais alta por quase 4 mil anos | antiguidade | PENDENTE |
+| 23 | Por que o céu é azul | física | PENDENTE |
+| 24 | Tardígrados sobreviveram ao vácuo do espaço | animais, ciência | PENDENTE |
+| 25 | A invenção do lápis e a mina de grafite de Borrowdale | objetos | PENDENTE |
+| 26 | O Código de Hamurábi, uma das leis escritas mais antigas | humanidade | PENDENTE |
+| 27 | O computador da Apollo 11 tinha menos memória que um relógio digital | ciência | PENDENTE |
+| 28 | O rio Amazonas já correu para o lado contrário | natureza | PENDENTE |
+| 29 | Os números que usamos vieram da Índia, não da Arábia | palavras, matemática | PENDENTE |
+| 30 | A prensa de Gutenberg e a explosão dos livros | objetos, história | PENDENTE |
+| 31 | Pompeia: a cidade congelada pelo Vesúvio | antiguidade | PENDENTE |
+| 32 | O Grande Incêndio de Londres (1666) começou numa padaria | história | PENDENTE |
+| 33 | Flamingos ficam rosa por causa do que comem | animais | PENDENTE |
+| 34 | A Batalha das Termópilas e os 300 de Esparta | guerras da antiguidade | PENDENTE |
+| 35 | O evento de Tunguska (1908) | ciência | PENDENTE |
+| 36 | A origem da palavra "quarentena" (quaranta giorni) | palavras | PENDENTE |
+| 37 | Como Eratóstenes mediu a Terra com uma sombra | física, matemática | PENDENTE |
+| 38 | O Titanic e o iceberg: o que realmente aconteceu | história | PENDENTE |
+| 39 | A Rota da Seda ligava a China a Roma | história | PENDENTE |
+| 40 | Abelhas dançam para mostrar onde estão as flores | animais | PENDENTE |
