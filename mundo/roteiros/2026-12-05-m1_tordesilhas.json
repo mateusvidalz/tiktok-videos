@@ -1,0 +1,376 @@
+{
+ "id": "2026-12-05-m1",
+ "tema": "Tratado de Tordesilhas",
+ "legenda": "O mundo dividido ao meio",
+ "capa_titulo": "Dividiram o mundo ao meio",
+ "frases": [
+  {
+   "fala": "Em mil quatrocentos e noventa e quatro, dois reinos dividiram o planeta inteiro ao meio.",
+   "tela": "Em 1494, dois reinos dividiram o planeta inteiro ao meio.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Com uma linha, num pedaço de papel."
+  },
+  {
+   "fala": "Colombo tinha acabado de voltar da América."
+  },
+  {
+   "fala": "E Portugal e Espanha brigavam por cada terra nova."
+  },
+  {
+   "fala": "Então o papa Alexandre Sexto traçou uma linha no Atlântico."
+  },
+  {
+   "fala": "Tudo a oeste seria da Espanha. Tudo a leste, de Portugal."
+  },
+  {
+   "fala": "Mas o rei de Portugal, Dom João Segundo, não aceitou."
+  },
+  {
+   "fala": "Ele exigiu empurrar a linha mais para oeste."
+  },
+  {
+   "fala": "E o acordo foi assinado numa vila espanhola chamada Tordesilhas."
+  },
+  {
+   "fala": "A nova linha passava a trezentas e setenta léguas das ilhas de Cabo Verde.",
+   "tela": "A nova linha passava a 370 léguas de Cabo Verde."
+  },
+  {
+   "fala": "Parece um detalhe, mas mudou a história."
+  },
+  {
+   "fala": "Seis anos depois, Pedro Álvares Cabral chegou a uma terra desconhecida."
+  },
+  {
+   "fala": "E ela ficava do lado português da linha."
+  },
+  {
+   "fala": "Aquela terra era o Brasil."
+  },
+  {
+   "fala": "E tem mais. Ninguém sabia exatamente onde a linha passava."
+  },
+  {
+   "fala": "Na época, não havia um jeito preciso de medir a longitude."
+  },
+  {
+   "fala": "Então os portugueses foram avançando para o oeste, além do combinado."
+  },
+  {
+   "fala": "Em mil setecentos e cinquenta, o Tratado de Madri passou a valer a regra de quem ocupa, fica.",
+   "tela": "Em 1750, o Tratado de Madri passou a valer a regra de quem ocupa, fica."
+  },
+  {
+   "fala": "Por isso, boa parte do Brasil de hoje fica a oeste daquela linha."
+  },
+  {
+   "fala": "Tudo por causa de uma linha que ninguém conseguia ver."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "19.jpg",
+   "frase": 0,
+   "mode": "cover",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 1,
+   "mode": "fit",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 2,
+   "mode": "cover",
+   "focus": [
+    0.45,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "mode": "fit",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 3,
+   "mode": "fit",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "mode": "fit",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "mode": "cover",
+   "focus": [
+    0.62,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 4,
+   "mode": "fit",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 5,
+   "mode": "fit",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 6,
+   "mode": "cover",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "22.jpg",
+   "frase": 7,
+   "mode": "cover",
+   "focus": [
+    0.42,
+    0.45
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 8,
+   "mode": "fit",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "23.jpg",
+   "frase": 9,
+   "mode": "cover",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 10,
+   "mode": "cover",
+   "focus": [
+    0.36,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "mode": "fit",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 12,
+   "mode": "cover",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 13,
+   "mode": "fit",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 14,
+   "mode": "fit",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 15,
+   "mode": "cover",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "frase": 16,
+   "mode": "cover",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 17,
+   "mode": "fit",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 18,
+   "mode": "cover",
+   "focus": [
+    0.45,
+    0.3
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 19,
+   "mode": "cover",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.3,
+    1.1
+   ]
+  }
+ ],
+ "creditos": "Imagens em domínio público: Wikimedia Commons, The Met e NASA",
+ "musica": "../musica/hebrides.mp3",
+ "musica_inicio": 0
+}
