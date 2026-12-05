@@ -1,0 +1,94 @@
+{
+ "id": "HOJE-2",
+ "legenda": "O rosto que brilhava",
+ "hook": "o rosto de Moisés\nbrilhava de verdade?",
+ "personagem": "Moses, an elderly man with a long white beard and long white hair, sand-beige robe, deep terracotta mantle, wooden staff; when his face shines it glows with a soft golden light",
+ "end_ref": "Êxodo 34:28-35",
+ "capa_titulo": "O rosto de Moisés brilhava",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia o rosto de um homem brilhou tanto que o povo teve medo de chegar perto?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Esse homem era Moisés, e a história está no livro de Êxodo."
+  },
+  {
+   "fala": "Mas por que ele precisou esconder o próprio rosto?"
+  },
+  {
+   "fala": "Moisés subiu o monte Sinai para falar com Deus."
+  },
+  {
+   "fala": "Ficou lá quarenta dias e quarenta noites.",
+   "tela": "Ficou lá 40 dias e 40 noites.",
+   "destaque": "40 dias"
+  },
+  {
+   "fala": "Ali ele escreveu nas tábuas os dez mandamentos.",
+   "tela": "Ali ele escreveu nas tábuas os 10 mandamentos."
+  },
+  {
+   "fala": "Quando desceu, trazia as duas tábuas nas mãos.",
+   "tela": "Quando desceu, trazia as 2 tábuas nas mãos."
+  },
+  {
+   "fala": "E aconteceu algo que nem ele percebeu."
+  },
+  {
+   "fala": "Em Êxodo, capítulo trinta e quatro, está escrito:",
+   "tela": "Em Êxodo, capítulo 34, está escrito:"
+  },
+  {
+   "fala": "Moisés não sabia que a pele do seu rosto resplandecia, depois que falara com ele.",
+   "tipo": "verso",
+   "verso": "Moisés não sabia que a pele do seu rosto resplandecia, depois que falara com ele.",
+   "ref": "Êxodo 34:29"
+  },
+  {
+   "fala": "Arão e todo o povo de Israel olharam para ele."
+  },
+  {
+   "fala": "E tiveram medo de se aproximar."
+  },
+  {
+   "fala": "Então Moisés os chamou, e eles voltaram."
+  },
+  {
+   "fala": "E ele passou ao povo tudo o que Deus tinha falado no monte."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Quando terminou de falar, Moisés colocou um véu sobre o rosto."
+  },
+  {
+   "fala": "Toda vez que entrava para falar com o Senhor, ele tirava o véu."
+  },
+  {
+   "fala": "E quando saía, o rosto ainda brilhava."
+  },
+  {
+   "fala": "Essa é a resposta: o rosto brilhava depois de cada encontro com Deus."
+  },
+  {
+   "fala": "Moisés esteve tão perto de Deus que isso ficou marcado no rosto dele."
+  }
+ ],
+ "cenas": [
+  "Moses coming down a rocky mountain path at golden dusk, holding two stone tablets, his face glowing with radiant golden light, rays around his head, vast desert below",
+  "Close portrait of Moses with his face shining softly golden, white beard, terracotta mantle, desert mountains behind",
+  "Moses with a thoughtful expression holding a folded cream veil in his hands, soft evening light",
+  "Moses climbing Mount Sinai alone with his wooden staff, clouds gathering around the rocky peak",
+  "Moses kneeling on the mountain top under a starry night sky inside a soft glowing cloud",
+  "Moses sitting on a rock on the mountain, no food or water around, praying with eyes closed, dawn light",
+  "Moses carving letters into a large stone tablet with a chisel on the mountain top, warm light",
+  "Moses walking down the mountain carrying two stone tablets in his arms, desert camp of tents far below",
+  "Moses seen from behind walking toward the tent camp, a faint golden glow around his head",
+  "Aaron, an older bearded man in dusty blue robe, and a crowd of Israelites in a desert tent camp stepping back in awe, looking at Moses whose face glows golden",
+  "Moses speaking to the gathered people in the camp, his face glowing, people listening attentively",
+  "Moses with a cream veil covering his face standing at the entrance of a large tent at sunset, warm golden light inside the tent"
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "HOJE-3",
+ "legenda": "Três jovens na fornalha",
+ "hook": "três jovens\nsobreviveram ao fogo\nna Bíblia?",
+ "personagem": "three young Hebrew men in their twenties with short dark beards, one in a dusty blue tunic, one in a sage green tunic, one in an ochre tunic, simple cloaks and soft caps; King Nebuchadnezzar, middle-aged with a long curled dark beard, tall golden crown, deep purple robe with gold embroidery",
+ "end_ref": "Daniel 3",
+ "capa_titulo": "O quarto homem na fornalha",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia três jovens foram jogados numa fornalha e saíram sem nem cheiro de fogo?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Os nomes deles eram Sadraque, Mesaque e Abednego, no livro de Daniel."
+  },
+  {
+   "fala": "E quando o rei olhou dentro do fogo, viu algo que ninguém esperava."
+  },
+  {
+   "fala": "O rei Nabucodonosor, da Babilônia, fez uma estátua de ouro."
+  },
+  {
+   "fala": "Ela tinha sessenta côvados de altura.",
+   "tela": "Ela tinha 60 côvados de altura.",
+   "destaque": "60 côvados"
+  },
+  {
+   "fala": "Todos deviam se curvar diante dela."
+  },
+  {
+   "fala": "Mas os três jovens se recusaram."
+  },
+  {
+   "fala": "Furioso, o rei mandou aquecer a fornalha sete vezes mais do que o normal.",
+   "tela": "Furioso, o rei mandou aquecer a fornalha 7 vezes mais do que o normal.",
+   "destaque": "7 vezes"
+  },
+  {
+   "fala": "Os três foram amarrados e lançados dentro do fogo."
+  },
+  {
+   "fala": "Então o rei se levantou depressa, espantado."
+  },
+  {
+   "fala": "Em Daniel, capítulo três, está escrito:",
+   "tela": "Em Daniel, capítulo 3, está escrito:"
+  },
+  {
+   "fala": "Eu, porém, vejo quatro homens soltos, que andam passeando dentro do fogo, sem sofrer nenhum dano.",
+   "tipo": "verso",
+   "verso": "Eu, porém, vejo quatro homens soltos, que andam passeando dentro do fogo, sem sofrer nenhum dano",
+   "ref": "Daniel 3:25"
+  },
+  {
+   "fala": "Eram três amarrados. Mas o rei viu quatro, soltos."
+  },
+  {
+   "fala": "E disse que o quarto era semelhante ao Filho de Deus."
+  },
+  {
+   "fala": "O rei chamou os jovens, e eles saíram da fornalha."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Os príncipes e conselheiros examinaram os três de perto."
+  },
+  {
+   "fala": "Nem um fio de cabelo tinha se queimado."
+  },
+  {
+   "fala": "As capas estavam iguais."
+  },
+  {
+   "fala": "E eles não tinham nem cheiro de fogo."
+  },
+  {
+   "fala": "Quem entrou no fogo amarrado saiu andando livre."
+  }
+ ],
+ "cenas": [
+  "Four men walking calmly inside a huge glowing furnace of orange flames, three young Hebrew men and a fourth radiant figure of soft white light, seen through the arched furnace opening, unharmed",
+  "The three young Hebrew men standing side by side in front of an ancient Babylonian city gate, calm and determined",
+  "King Nebuchadnezzar leaning forward in astonishment, firelight reflecting on his face, palace columns behind",
+  "A gigantic golden statue standing on the plain of Dura under a blue sky, tiny crowds at its feet",
+  "Low angle view of the towering golden statue reaching into the clouds, ziggurats in the distance",
+  "A vast crowd bowing low before the golden statue while musicians play horns and harps",
+  "The three young Hebrew men standing upright among the bowing crowd, the only ones not bowing",
+  "The three young men praying together with raised hands under a starry night sky over Babylon",
+  "King Nebuchadnezzar on his throne pointing angrily, servants adding wood to a giant brick furnace glowing bright orange",
+  "The three young men with ropes around their wrists standing near the arched mouth of the glowing brick furnace, calm faces",
+  "King Nebuchadnezzar rising from his throne in shock, counselors around him staring at the furnace glow",
+  "The three young men stepping out of the furnace opening unharmed, clothes intact, King Nebuchadnezzar and counselors amazed, soft golden light"
+ ]
+}
