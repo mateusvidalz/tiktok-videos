@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-06-2",
+ "legenda": "Os 300 de Gideão",
+ "hook": "por que Deus mandou\nGideão diminuir o exército?",
+ "personagem": "Gideon, a strong man in his thirties with a short dark brown beard and curly dark hair, olive-green tunic, brown leather belt, sand-colored cloak",
+ "end_ref": "Juízes 7:2-22",
+ "capa_titulo": "Os 300 homens de Gideão",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia Deus mandou um líder dispensar quase todo o seu exército antes da batalha?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Esse homem era Gideão, e a história está no livro de Juízes."
+  },
+  {
+   "fala": "Mas como trezentos homens venceriam uma multidão?",
+   "tela": "Mas como 300 homens venceriam uma multidão?"
+  },
+  {
+   "fala": "Israel vivia oprimido pelos midianitas, que levavam suas colheitas."
+  },
+  {
+   "fala": "Gideão reuniu trinta e dois mil soldados.",
+   "tela": "Gideão reuniu 32 mil soldados.",
+   "destaque": "32 mil"
+  },
+  {
+   "fala": "Mas Deus disse: é gente demais."
+  },
+  {
+   "fala": "Para que Israel não dissesse que venceu com a própria força."
+  },
+  {
+   "fala": "Quem estivesse com medo podia voltar para casa."
+  },
+  {
+   "fala": "Vinte e dois mil foram embora.",
+   "tela": "22 mil foram embora."
+  },
+  {
+   "fala": "Ficaram dez mil. E Deus disse: ainda é muito.",
+   "tela": "Ficaram 10 mil. E Deus disse: ainda é muito."
+  },
+  {
+   "fala": "Então Gideão levou os dez mil para beber água no rio.",
+   "tela": "Então Gideão levou os 10 mil para beber água no rio."
+  },
+  {
+   "fala": "Em Juízes, capítulo sete, está escrito:",
+   "tela": "Em Juízes, capítulo 7, está escrito:"
+  },
+  {
+   "fala": "E foi o número dos que lamberam, levando a mão à boca, trezentos homens",
+   "tipo": "verso",
+   "verso": "E foi o número dos que lamberam, levando a mão à boca, trezentos homens",
+   "ref": "Juízes 7:6"
+  },
+  {
+   "fala": "Só esses ficaram. Trezentos.",
+   "tela": "Só esses ficaram. 300.",
+   "destaque": "300 homens"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Eles não foram para a batalha com espadas na mão."
+  },
+  {
+   "fala": "Levaram buzinas, cântaros vazios e tochas escondidas dentro deles."
+  },
+  {
+   "fala": "De noite, cercaram o acampamento, quebraram os cântaros e tocaram as buzinas."
+  },
+  {
+   "fala": "O exército inimigo entrou em confusão e fugiu."
+  },
+  {
+   "fala": "Essa é a resposta: a vitória não veio do número, veio de Deus."
+  },
+  {
+   "fala": "Comenta aqui se você já conhecia essa história.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "Night on a hilltop, Gideon large in the foreground raising a glowing torch and a ram's horn trumpet, behind him a line of men holding torches against a deep blue starry sky, valley of tents below",
+  "Gideon threshing wheat alone inside a stone winepress, hiding, olive trees and a large oak tree behind, warm afternoon light",
+  "Gideon standing on a rock looking at a huge crowd of Israelite men gathered on green hills, sunrise",
+  "Wide view of a vast camp of thousands of men and tents spread over hills, Gideon in the foreground looking worried",
+  "Gideon looking up at a soft golden light shining from the clouds above the hills, listening, calm and serious",
+  "Many men walking away down a dusty hill road toward distant villages, Gideon watching them go, late afternoon",
+  "Gideon leading a group of men down to a clear stream between rocks and reeds, bright morning light",
+  "Men at the edge of the stream, most kneeling down to drink, a few cupping water in their hands to their mouths, Gideon watching closely in the foreground",
+  "A small band of men gathered around Gideon at dusk, each holding a clay jar and a ram's horn trumpet, olive trees around",
+  "Gideon and his men creeping along a dark hillside at night, clay jars in hand, a large camp of tents with small fires in the valley below, starry sky",
+  "Men on the hillside lifting torches high and blowing ram's horn trumpets, broken clay jar pieces at their feet, golden torchlight in the dark night",
+  "Gideon at dawn standing on a hill with his men behind him, peaceful sunrise over an empty valley, hopeful and calm"
+ ]
+}

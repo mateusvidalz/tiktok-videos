@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-06-1",
+ "legenda": "O pão que caía do céu",
+ "hook": "o que era o maná\nque caía do céu?",
+ "personagem": "Moses, an elderly man with a long white beard and long white hair, sand-beige robe, deep terracotta mantle, wooden staff; Israelite families around him in simple earth-toned robes and head scarves",
+ "end_ref": "Êxodo 16:13-35",
+ "capa_titulo": "O pão que caía do céu",
+ "capa_cena": 11,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um povo inteiro comeu um pão que caía do céu todos os dias?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Esse povo era Israel, e a história está no livro de Êxodo."
+  },
+  {
+   "fala": "Mas que gosto tinha esse pão misterioso?"
+  },
+  {
+   "fala": "Depois de sair do Egito, o povo tinha fome no deserto."
+  },
+  {
+   "fala": "Numa manhã, o acampamento amanheceu coberto de orvalho."
+  },
+  {
+   "fala": "Quando o orvalho subiu, ficou sobre a areia uma coisa miúda e redonda."
+  },
+  {
+   "fala": "O povo olhou e perguntou: que é isto?"
+  },
+  {
+   "fala": "Moisés respondeu: é o pão que o Senhor vos deu."
+  },
+  {
+   "fala": "Eles chamaram aquilo de maná, e era branco como semente de coentro."
+  },
+  {
+   "fala": "Em Êxodo, capítulo dezesseis, está escrito:",
+   "tela": "Em Êxodo, capítulo 16, está escrito:"
+  },
+  {
+   "fala": "E comeram os filhos de Israel maná quarenta anos, até que entraram em terra habitada",
+   "tipo": "verso",
+   "verso": "E comeram os filhos de Israel maná quarenta anos, até que entraram em terra habitada",
+   "ref": "Êxodo 16:35"
+  },
+  {
+   "fala": "Quarenta anos, todas as manhãs, sem faltar.",
+   "tela": "40 anos, todas as manhãs, sem faltar.",
+   "destaque": "40 anos"
+  },
+  {
+   "fala": "Quem guardava para o dia seguinte encontrava bichos e mau cheiro."
+  },
+  {
+   "fala": "No sexto dia colhiam em dobro, porque no sábado não caía."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "O povo moía o maná, cozinhava em panelas e fazia bolos."
+  },
+  {
+   "fala": "E quando comeram os primeiros frutos da terra de Canaã, o maná parou de cair."
+  },
+  {
+   "fala": "E o gosto? A Bíblia responde: era como bolos de mel."
+  },
+  {
+   "fala": "Um pão do céu, com gosto de mel, por quarenta anos seguidos.",
+   "tela": "Um pão do céu, com gosto de mel, por 40 anos seguidos."
+  }
+ ],
+ "cenas": [
+  "Dawn over a vast desert camp of tents, the sand covered with countless small white round flakes glistening like frost, Moses standing large in the foreground raising his staff, golden sunrise sky",
+  "Israelite families walking through a dry rocky desert under a hot sun, tired and hungry, Moses leading them with his staff",
+  "Moses sitting by a tent at dusk looking up at a calm sky with first stars, thoughtful, desert hills behind",
+  "Early morning mist and dew covering the ground around desert tents, soft blue and gold light, Moses walking out of his tent",
+  "Close view of a child's hands picking up tiny white round flakes from the sand, Moses kneeling beside the child, warm sunrise light",
+  "A group of Israelites gathered in a circle, looking curiously at the white flakes in their palms, Moses standing in the center explaining with an open hand",
+  "Women and men collecting white manna into clay jars and woven baskets across the desert ground at sunrise, Moses watching large in the foreground",
+  "A woman grinding white manna with a stone hand mill near a tent, Moses passing by, soft morning light",
+  "A clay cooking pot over a small fire next to a tent, round flat golden cakes on a cloth, an Israelite family smiling, Moses nearby",
+  "Night over the desert camp, starry sky, tents glowing with lamps, Moses standing on a small hill looking over the people",
+  "Israelites arriving at a green valley with fig trees, olive trees and grape vines, picking fruit, Moses as an old man looking from a hill, golden light",
+  "Moses large in the center holding a clay bowl of white manna cakes with honey, smiling gently, vast golden desert and sky behind"
+ ]
+}

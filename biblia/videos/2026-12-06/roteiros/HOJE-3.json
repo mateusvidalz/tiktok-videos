@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-3",
+ "legenda": "Roupas que não gastaram",
+ "hook": "as roupas não envelheceram\nem 40 anos de deserto?",
+ "personagem": "An Israelite father in his forties with a full black beard, cream linen robe, dusty blue mantle, simple brown leather sandals",
+ "end_ref": "Deuteronômio 8:4; 29:5",
+ "capa_titulo": "As roupas que nunca envelheceram",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um povo andou quarenta anos pelo deserto e as roupas nunca ficaram velhas?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Esse povo era Israel, e quem conta isso é Moisés, no livro de Deuteronômio."
+  },
+  {
+   "fala": "Mas e os sapatos? Será que também aguentaram?"
+  },
+  {
+   "fala": "Depois de sair do Egito, Israel passou quarenta anos no deserto.",
+   "tela": "Depois de sair do Egito, Israel passou 40 anos no deserto."
+  },
+  {
+   "fala": "Areia, sol forte, frio à noite e caminhadas sem fim."
+  },
+  {
+   "fala": "Não havia loja, nem lugar para comprar roupa nova."
+  },
+  {
+   "fala": "Qualquer tecido ia rasgar em pouco tempo."
+  },
+  {
+   "fala": "Mas no fim da jornada, Moisés lembrou o povo de um detalhe."
+  },
+  {
+   "fala": "Em Deuteronômio, capítulo oito, está escrito:",
+   "tela": "Em Deuteronômio, capítulo 8, está escrito:"
+  },
+  {
+   "fala": "Nunca se envelheceu a tua roupa sobre ti, nem se inchou o teu pé nestes quarenta anos.",
+   "tipo": "verso",
+   "verso": "Nunca se envelheceu a tua roupa sobre ti, nem se inchou o teu pé nestes quarenta anos.",
+   "ref": "Deuteronômio 8:4"
+  },
+  {
+   "fala": "Quarenta anos com a mesma roupa, e ela não envelheceu.",
+   "tela": "40 anos com a mesma roupa, e ela não envelheceu.",
+   "destaque": "40 anos"
+  },
+  {
+   "fala": "E os pés também não incharam de tanto andar."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Em Deuteronômio, capítulo vinte e nove, vem a resposta sobre os sapatos.",
+   "tela": "Em Deuteronômio, capítulo 29, vem a resposta sobre os sapatos."
+  },
+  {
+   "fala": "Moisés diz que nem o sapato envelheceu no pé deles."
+  },
+  {
+   "fala": "Séculos depois, no livro de Neemias, o povo ainda lembrava disso."
+  },
+  {
+   "fala": "Eles oraram dizendo que, no deserto, nada lhes faltou."
+  },
+  {
+   "fala": "Comida, água, roupa e sapato. Tudo durou."
+  },
+  {
+   "fala": "Quarenta anos de caminhada, e ninguém precisou trocar as sandálias.",
+   "tela": "40 anos de caminhada, e ninguém precisou trocar as sandálias."
+  }
+ ],
+ "cenas": [
+  "The Israelite father large in the foreground walking across golden desert dunes with his family, his cream robe and blue mantle looking clean and new, a long line of people and tents behind under a glowing sunset sky",
+  "The Israelite father leading his wife and two children out of a great river land with palm trees behind, at dawn, joyful",
+  "The father sitting on a rock looking down at his leather sandals, thoughtful, desert hills behind",
+  "A long caravan of Israelite families walking through a wide sandy desert, the father in front holding his son's hand, hot sun",
+  "The father shielding his eyes from a strong sun on a windy dune, sand blowing gently, his robe still intact",
+  "Night in the desert camp, the father wrapping his children in a blue mantle beside a small fire, cold blue moonlight and stars",
+  "The father kneeling to tie his young son's leather sandals in front of a tent, morning light",
+  "Moses as an elderly man with long white beard and terracotta mantle speaking to a crowd of families on a hill, the father listening in front",
+  "Close view of the father's robe and blue mantle, the fabric looking fresh and unworn, he looks at his sleeve in wonder, desert behind",
+  "The father walking strongly over rocky ground, his feet in sandals healthy and unswollen, mountains in the distance",
+  "A group of Israelites praying with raised hands in front of a stone city wall many years later, the father's descendants, soft golden light",
+  "The father standing large in the center on a hill at sunset, smiling, with his family, a green promised land valley ahead, his clothes and sandals still new"
+ ]
+}
