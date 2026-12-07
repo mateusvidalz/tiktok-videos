@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-07-2",
+ "legenda": "Eúde, o juiz canhoto",
+ "hook": "um canhoto libertou\nIsrael de um rei?",
+ "personagem": "Ehud, a lean Israelite man in his thirties with a short brown beard and dark wavy hair, sand-colored robe, sage green sash, plain brown cloak",
+ "end_ref": "Juízes 3:12-30",
+ "capa_titulo": "O canhoto que enganou um rei",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um homem canhoto enganou um rei inteiro e libertou o seu povo?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dele era Eúde, e a história está no livro de Juízes, capítulo três."
+  },
+  {
+   "fala": "Como um homem sozinho, sem exército, passou pelos guardas de um palácio?"
+  },
+  {
+   "fala": "Israel vivia dominado por Eglom, o rei de Moabe."
+  },
+  {
+   "fala": "Foram dezoito anos pagando tributo.",
+   "tela": "Foram 18 anos pagando tributo.",
+   "destaque": "18 anos"
+  },
+  {
+   "fala": "Então o povo clamou a Deus."
+  },
+  {
+   "fala": "Em Juízes, capítulo três, está escrito:"
+  },
+  {
+   "fala": "E o Senhor lhes levantou um libertador, a Eúde, filho de Gera, filho de Jemim, homem canhoto.",
+   "tipo": "verso",
+   "verso": "e o Senhor lhes levantou um libertador, a Eúde, filho de Gera, filho de Jemim, homem canhoto.",
+   "ref": "Juízes 3:15"
+  },
+  {
+   "fala": "Eúde fez uma espada pequena, de dois fios."
+  },
+  {
+   "fala": "E escondeu debaixo da roupa, na coxa direita."
+  },
+  {
+   "fala": "Ele foi levar o tributo ao rei."
+  },
+  {
+   "fala": "Depois voltou sozinho e disse: tenho uma palavra secreta para ti, ó rei."
+  },
+  {
+   "fala": "O rei mandou todos saírem da sala."
+  },
+  {
+   "fala": "E ali, a mão esquerda de Eúde mudou a história."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Os servos ficaram do lado de fora, esperando, achando que o rei só queria ficar sozinho."
+  },
+  {
+   "fala": "Esperaram tanto que Eúde teve tempo de fugir e tocar a buzina nas montanhas de Efraim."
+  },
+  {
+   "fala": "E a terra sossegou oitenta anos.",
+   "tela": "E a terra sossegou 80 anos.",
+   "destaque": "80 anos de paz"
+  },
+  {
+   "fala": "A resposta estava na mão."
+  },
+  {
+   "fala": "Ninguém revistou o lado que um canhoto usa."
+  }
+ ],
+ "cenas": [
+  "Ehud large in the foreground walking alone toward a grand ancient Moabite palace with tall stone columns at golden sunset, his brown cloak flowing, dramatic sky",
+  "Ehud standing on a hill above an Israelite village of stone houses and olive trees, looking thoughtful, soft morning light",
+  "Moabite king Eglon, a very large heavyset man with a curled black beard, rich purple and gold robes and a gold crown, sitting on a stone throne in his palace hall",
+  "Israelite farmers carrying baskets of grain and jars as tribute along a dusty road toward a distant palace, Ehud walking among them",
+  "Israelite men and women kneeling and praying on a hillside at dusk, arms raised to a glowing golden sky",
+  "Ehud kneeling alone in an olive grove at night, looking up at a starry sky with hope, soft moonlight",
+  "Ehud in a simple workshop hammering a short blade on an anvil, warm fire glow, tools around him",
+  "Ehud standing in a palace hallway, his long brown cloak hiding his sides, two Moabite guards in bronze helmets standing at a doorway",
+  "Ehud bowing before king Eglon in a cool upper summer room with arched windows and light curtains, the king rising from his chair",
+  "Moabite servants in bronze-colored tunics waiting outside a closed wooden door in a palace corridor, looking bored and patient",
+  "Ehud running across green hills toward the mountains at dusk, a ram's horn in his hand",
+  "Ehud standing on a mountain blowing a ram's horn, many Israelites gathering below in a peaceful valley with fields and olive trees at sunrise"
+ ]
+}

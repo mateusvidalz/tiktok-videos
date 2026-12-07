@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-07-3",
+ "legenda": "Sansão e as raposas",
+ "hook": "por que Sansão\npegou 300 raposas?",
+ "personagem": "Samson, a very strong young Israelite man with long dark braided hair down his back, a short dark beard, broad shoulders, sleeveless sand-colored tunic, terracotta belt",
+ "end_ref": "Juízes 15:1-5; 16:3",
+ "capa_titulo": "Sansão e as 300 raposas",
+ "capa_cena": 1,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um homem caçou trezentas raposas de uma vez só?",
+   "tipo": "hook",
+   "tela": "Você sabia que na Bíblia um homem caçou 300 raposas de uma vez só?"
+  },
+  {
+   "fala": "Esse homem era Sansão, o mais forte dos juízes de Israel, e a história está no livro de Juízes."
+  },
+  {
+   "fala": "Mas por que alguém faria isso com trezentas raposas?",
+   "tela": "Mas por que alguém faria isso com 300 raposas?"
+  },
+  {
+   "fala": "Sansão tinha se casado com uma mulher filisteia."
+  },
+  {
+   "fala": "Um dia, na época da colheita do trigo, ele voltou para visitar a esposa."
+  },
+  {
+   "fala": "E descobriu que o sogro tinha dado ela para outro homem."
+  },
+  {
+   "fala": "Sansão ficou furioso com os filisteus."
+  },
+  {
+   "fala": "Em Juízes, capítulo quinze, está escrito:"
+  },
+  {
+   "fala": "E foi Sansão, e pegou trezentas raposas; e, tomando tochas, as virou cauda a cauda, e lhes pôs uma tocha no meio de cada duas caudas.",
+   "tipo": "verso",
+   "verso": "E foi Sansão, e pegou trezentas raposas; e, tomando tochas, as virou cauda a cauda, e lhes pôs uma tocha no meio de cada duas caudas.",
+   "ref": "Juízes 15:4"
+  },
+  {
+   "fala": "Trezentas raposas.",
+   "tela": "300 raposas.",
+   "destaque": "300 raposas"
+  },
+  {
+   "fala": "Depois ele soltou os animais no meio das plantações dos filisteus."
+  },
+  {
+   "fala": "E o fogo levou o trigo, as vinhas e os olivais."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Outra vez, em Gaza, Sansão arrancou as portas da cidade, com as colunas e a tranca."
+  },
+  {
+   "fala": "Pôs tudo nos ombros e levou até o alto de um monte diante de Hebrom."
+  },
+  {
+   "fala": "Então, afinal, por que as trezentas raposas?",
+   "tela": "Então, afinal, por que as 300 raposas?"
+  },
+  {
+   "fala": "Foi a vingança de Sansão contra quem tirou a esposa dele."
+  },
+  {
+   "fala": "Comenta aqui se você já conhecia essa história.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "Many red foxes running in pairs through golden wheat fields at dusk, each pair carrying a small glowing torch, warm orange light against a deep blue evening sky, Samson standing large on a hill watching",
+  "Samson large in the foreground standing on a rocky hill with arms crossed, long braided hair, ancient villages and fields behind him in soft morning light",
+  "Samson looking curiously at a red fox sitting on a rock in a meadow, olive trees around, gentle afternoon light",
+  "A Philistine wedding feast in a courtyard with lanterns and garlands, Samson sitting beside his bride in a terracotta veil, guests celebrating",
+  "Samson walking along a dusty country road carrying a small young goat in his arms as a gift, a Philistine village ahead",
+  "Samson standing at the wooden door of a stone house, an older Philistine man with a grey beard in the doorway raising his hands apologetically",
+  "Samson standing alone on a cliff at sunset, fists clenched, wind in his long braided hair, dramatic clouds",
+  "Samson kneeling in a grassy meadow at twilight surrounded by many red foxes, gathering a bundle of wooden torches",
+  "Close view of two red foxes side by side in tall grass at night with a small torch glowing between them, soft and storybook-like, not scary",
+  "Wide view of Philistine wheat fields, vineyards and olive groves glowing orange under a smoky evening sky, tiny foxes running far away",
+  "Samson carrying huge ancient wooden city gates with two stone posts on his shoulders, climbing a hill at midnight under a moon and stars",
+  "Samson standing on a mountain top at dawn beside the giant city gates he carried, looking over a wide valley and distant hills"
+ ]
+}

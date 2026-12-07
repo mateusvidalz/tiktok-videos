@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-07-1",
+ "legenda": "Os 700 canhotos",
+ "hook": "existia um exército\nde canhotos certeiros?",
+ "personagem": "A young Benjamite slinger in his twenties with short curly dark hair and a short dark beard, ochre tunic, terracotta sash, leather sling held in his LEFT hand, brown sandals",
+ "end_ref": "Juízes 20:15-16; 1 Crônicas 12:2",
+ "capa_titulo": "Os 700 canhotos que nunca erravam",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia existia um grupo de setecentos soldados canhotos que nunca erravam o alvo?",
+   "tipo": "hook",
+   "tela": "Você sabia que na Bíblia existia um grupo de 700 soldados canhotos que nunca erravam o alvo?"
+  },
+  {
+   "fala": "Eles eram da tribo de Benjamim, e a história está no livro de Juízes."
+  },
+  {
+   "fala": "E o nome dessa tribo esconde uma ironia que pouca gente percebe."
+  },
+  {
+   "fala": "Fica até o final, que eu te conto qual é."
+  },
+  {
+   "fala": "Naquele tempo, Israel ainda não tinha rei."
+  },
+  {
+   "fala": "Cada tribo vivia nas suas terras, com os seus guerreiros."
+  },
+  {
+   "fala": "E Benjamim era a menor de todas as tribos."
+  },
+  {
+   "fala": "Mas tinha uma arma secreta."
+  },
+  {
+   "fala": "A funda."
+  },
+  {
+   "fala": "Uma tira de couro, uma pedra, e um giro rápido no ar."
+  },
+  {
+   "fala": "Em Juízes, capítulo vinte, está escrito:"
+  },
+  {
+   "fala": "Entre todo este povo havia setecentos homens escolhidos, canhotos, os quais atiravam com a funda uma pedra em um cabelo, e não erravam.",
+   "tipo": "verso",
+   "verso": "Entre todo este povo havia setecentos homens escolhidos, canhotos, os quais atiravam com a funda uma pedra em um cabelo, e não erravam.",
+   "ref": "Juízes 20:16"
+  },
+  {
+   "fala": "Setecentos homens.",
+   "tela": "700 homens.",
+   "destaque": "700 canhotos"
+  },
+  {
+   "fala": "Capazes de acertar uma pedra num simples fio de cabelo."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Em Primeiro Crônicas, os valentes de Benjamim que se juntaram a Davi atiravam pedras e flechas com as duas mãos.",
+   "tela": "Em 1 Crônicas, os valentes de Benjamim que se juntaram a Davi atiravam pedras e flechas com as duas mãos."
+  },
+  {
+   "fala": "Direita e esquerda, com a mesma precisão."
+  },
+  {
+   "fala": "Agora, a ironia."
+  },
+  {
+   "fala": "Benjamim, em hebraico, quer dizer filho da mão direita."
+  },
+  {
+   "fala": "A tribo da mão direita ficou famosa justamente pelos canhotos."
+  }
+ ],
+ "cenas": [
+  "The young slinger large in the foreground on a rocky hilltop at golden sunrise, whirling a leather sling above his head with his left hand, wind in his tunic, vast hills and dusty blue sky behind",
+  "An ancient Israelite hill village of stone houses among olive trees, families and goats, the young slinger walking through the street smiling",
+  "A small group of Benjamite men in ochre and sand tunics gathered on a hillside, the young slinger in front, simple tents and olive trees behind",
+  "Close view of the young slinger choosing a smooth round stone from a clear stream, his left hand holding the stone, sunlight on the water",
+  "The young slinger standing large on a hill, looking at a wide valley with other tribes' camps and tents far away, soft morning haze",
+  "Close view of a leather sling and a few smooth stones resting on a flat rock, olive branches around, warm light, no people",
+  "The young slinger mid-throw with his left arm extended, the sling released, a small stone flying toward a tiny target far away on a tree branch",
+  "A row of seven hundred Benjamite slingers standing in long lines on a hillside at dusk, the young slinger large in front, all holding slings in their left hands",
+  "Close view of a single strand of hair hanging from an olive branch and a small stone passing right next to it, soft blurred hills behind",
+  "An older Benjamite warrior with a grey beard holding a bow in one hand and a sling in the other, standing beside the young slinger in a field",
+  "The young slinger sitting under an olive tree at sunset, gently tossing a stone from his right hand to his left hand, peaceful mood",
+  "The young slinger standing on a hilltop at night under a sky full of stars, holding his sling at his side, a small village glowing below"
+ ]
+}
