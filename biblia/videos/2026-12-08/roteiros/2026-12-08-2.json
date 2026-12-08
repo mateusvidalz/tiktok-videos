@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-08-2",
+ "legenda": "A rainha de Sabá",
+ "hook": "uma rainha viajou\npara testar um rei?",
+ "personagem": "The Queen of Sheba, a regal woman in her thirties with warm brown skin, long braided black hair, flowing terracotta and ochre gold robes, a dusty blue veil, delicate gold jewelry",
+ "end_ref": "1 Reis 10:1-10; Mateus 12:42",
+ "capa_titulo": "A rainha que testou Salomão",
+ "capa_cena": 8,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia uma rainha atravessou o deserto só para testar a sabedoria de um rei?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ela era a rainha de Sabá, e a história está no Primeiro Livro dos Reis.",
+   "tela": "Ela era a rainha de Sabá, e a história está em 1 Reis."
+  },
+  {
+   "fala": "E um detalhe dela o próprio Jesus fez questão de lembrar."
+  },
+  {
+   "fala": "No final eu te conto qual é."
+  },
+  {
+   "fala": "A fama do rei Salomão tinha chegado muito longe."
+  },
+  {
+   "fala": "Então a rainha juntou uma grande comitiva."
+  },
+  {
+   "fala": "Camelos carregados de especiarias, muito ouro e pedras preciosas."
+  },
+  {
+   "fala": "E foi até Jerusalém, cheia de perguntas difíceis."
+  },
+  {
+   "fala": "Salomão respondeu a todas. Nenhuma ficou sem resposta."
+  },
+  {
+   "fala": "Em Primeiro Reis, capítulo dez, está escrito:",
+   "tela": "Em 1 Reis, capítulo 10, está escrito:"
+  },
+  {
+   "fala": "E eu não cria naquelas palavras, até que vim e os meus olhos o viram; eis que não me disseram metade.",
+   "tipo": "verso",
+   "verso": "E eu não cria naquelas palavras, até que vim e os meus olhos o viram; eis que não me disseram metade;",
+   "ref": "1 Reis 10:7"
+  },
+  {
+   "fala": "Antes de ir embora, ela deu ao rei cento e vinte talentos de ouro.",
+   "tela": "Antes de ir embora, ela deu ao rei 120 talentos de ouro.",
+   "destaque": "120 talentos de ouro"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Nunca chegou especiaria em tanta abundância como a que ela trouxe."
+  },
+  {
+   "fala": "Agora, o detalhe."
+  },
+  {
+   "fala": "Séculos depois, Jesus citou essa rainha no Evangelho de Mateus."
+  },
+  {
+   "fala": "Ele disse que ela veio dos confins da terra para ouvir a sabedoria de Salomão."
+  },
+  {
+   "fala": "E completou: aqui está quem é maior do que Salomão."
+  },
+  {
+   "fala": "Uma viagem tão marcante que foi lembrada quase mil anos depois."
+  }
+ ],
+ "cenas": [
+  "The Queen of Sheba riding at the head of a long camel caravan across golden desert dunes at sunset, majestic and dramatic",
+  "The Queen of Sheba on a terrace of her palace listening to a traveler, palm trees, warm light",
+  "The Queen of Sheba looking thoughtful and doubtful, chin raised, in a courtyard with fountains",
+  "Camels loaded with spice sacks, gold vessels and jewel boxes, the Queen of Sheba directing her servants",
+  "The caravan crossing a vast desert under a starry night sky, the Queen of Sheba on a camel",
+  "The Queen of Sheba arriving at the gates of ancient Jerusalem, stone walls and olive trees",
+  "The Queen of Sheba standing before young King Solomon with dark curly hair and short dark beard in a blue robe, in a columned hall, asking a question",
+  "King Solomon with dark curly hair and blue robe calmly answering, the Queen of Sheba listening amazed",
+  "The Queen of Sheba with hand on her heart, eyes wide in wonder, golden light in the palace",
+  "Servants presenting heaps of gold and spices to King Solomon, the Queen of Sheba gesturing generously",
+  "Jars and baskets overflowing with colorful spices in a sunlit palace storeroom, the Queen of Sheba smiling",
+  "The Queen of Sheba looking back toward Jerusalem from a camel at dawn, as her caravan departs into the desert"
+ ],
+ "fx": [
+  [
+   "dust",
+   "birds"
+  ],
+  [
+   "birds"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "stars"
+  ],
+  [
+   "birds"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "birds",
+   "dust"
+  ]
+ ]
+}

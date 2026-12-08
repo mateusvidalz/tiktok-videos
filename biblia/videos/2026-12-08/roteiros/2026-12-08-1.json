@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-08-1",
+ "legenda": "O pedido de Salomão",
+ "hook": "Deus deixou um rei\npedir qualquer coisa?",
+ "personagem": "King Solomon, a young man in his early twenties with short dark curly hair and a short trimmed dark beard, deep blue robe with ochre gold trim, terracotta sash, thin simple gold crown",
+ "end_ref": "1 Reis 3:5-13; 4:32",
+ "capa_titulo": "O que Salomão pediu a Deus",
+ "capa_cena": 7,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia Deus deixou um rei pedir qualquer coisa que quisesse?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dele era Salomão, e a história está no Primeiro Livro dos Reis.",
+   "tela": "O nome dele era Salomão, e a história está em 1 Reis."
+  },
+  {
+   "fala": "Mas o mais curioso não é o que ele pediu."
+  },
+  {
+   "fala": "É o que ele ganhou sem pedir. Fica até o final."
+  },
+  {
+   "fala": "Salomão era jovem e tinha acabado de virar rei."
+  },
+  {
+   "fala": "Certa noite, o Senhor apareceu a ele num sonho."
+  },
+  {
+   "fala": "Em Primeiro Reis, capítulo três, está escrito:",
+   "tela": "Em 1 Reis, capítulo 3, está escrito:"
+  },
+  {
+   "fala": "E em Gibeom apareceu o Senhor a Salomão de noite em sonhos; e disse-lhe Deus: Pede o que queres que eu te dê.",
+   "tipo": "verso",
+   "verso": "E em Gibeom apareceu o Senhor a Salomão de noite em sonhos; e disse-lhe Deus: Pede o que queres que eu te dê.",
+   "ref": "1 Reis 3:5"
+  },
+  {
+   "fala": "Salomão podia pedir ouro, poder ou uma vida longa."
+  },
+  {
+   "fala": "Mas ele pediu um coração entendido, para julgar bem o seu povo."
+  },
+  {
+   "fala": "E esse pedido agradou ao Senhor."
+  },
+  {
+   "fala": "Deus prometeu um coração tão sábio que antes dele não houve igual, e depois dele não haveria."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Salomão disse três mil provérbios e escreveu mil e cinco cânticos.",
+   "tela": "Salomão disse 3.000 provérbios e escreveu 1.005 cânticos.",
+   "destaque": "3.000 provérbios"
+  },
+  {
+   "fala": "Agora, o que ele ganhou sem pedir."
+  },
+  {
+   "fala": "Deus disse que daria também riquezas e glória."
+  },
+  {
+   "fala": "E que nenhum rei seria igual a ele por todos os seus dias."
+  },
+  {
+   "fala": "Pediu sabedoria e recebeu muito mais."
+  },
+  {
+   "fala": "Comenta aqui o que você teria pedido no lugar dele.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "Close-up of King Solomon asleep on a simple mat under a vast starry night sky, a soft golden heavenly light pouring down on him, dramatic and luminous",
+  "King Solomon standing tall on a hill above ancient Jerusalem at golden hour, city of stone houses and olive trees below",
+  "King Solomon thoughtful, hand on his chin, in a palace courtyard with palm trees and warm sunlight",
+  "King Solomon walking alone on a dusty road between olive trees, a hopeful expression",
+  "King Solomon kneeling in prayer on a high hill, smoke of an offering rising softly into the sky",
+  "Gibeon hilltop at night with stars, King Solomon lying down to sleep near a small fire",
+  "King Solomon dreaming, a beam of warm golden light from the clouds surrounding him, peaceful face",
+  "King Solomon looking up at a radiant sky, eyes wide in awe, golden light on his face",
+  "King Solomon on his knees with open empty hands raised, humble, soft rays of light",
+  "A large wooden chest overflowing with gold coins and jewels beside King Solomon, who turns away from it calmly",
+  "King Solomon seated on a throne listening wisely to two common villagers, sunlit hall with columns",
+  "King Solomon smiling serenely on a terrace at sunset, golden light, ancient city and hills behind him"
+ ],
+ "fx": [
+  [
+   "stars",
+   "dust"
+  ],
+  [
+   "birds"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "birds"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "stars"
+  ],
+  [
+   "stars",
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "birds",
+   "dust"
+  ]
+ ]
+}

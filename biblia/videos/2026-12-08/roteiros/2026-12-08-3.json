@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-08-3",
+ "legenda": "O homem que mais viveu",
+ "hook": "quem foi o homem\nque mais viveu?",
+ "personagem": "Methuselah, a very old man with a very long flowing white beard and long white hair, sand beige robe, sage green mantle, tall wooden staff",
+ "end_ref": "Gênesis 5:21-29; 7:6",
+ "capa_titulo": "Matusalém, o homem que mais viveu",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia existe um homem que viveu quase mil anos?",
+   "tipo": "hook",
+   "tela": "Você sabia que na Bíblia existe um homem que viveu quase 1.000 anos?"
+  },
+  {
+   "fala": "O nome dele era Matusalém, e a história está no livro de Gênesis."
+  },
+  {
+   "fala": "E a data da morte dele esconde um segredo."
+  },
+  {
+   "fala": "Fica até o final, que eu te mostro."
+  },
+  {
+   "fala": "Matusalém era filho de Enoque."
+  },
+  {
+   "fala": "Sim, aquele Enoque que andou com Deus e não morreu."
+  },
+  {
+   "fala": "Com cento e oitenta e sete anos, Matusalém teve um filho chamado Lameque.",
+   "tela": "Com 187 anos, Matusalém teve um filho chamado Lameque."
+  },
+  {
+   "fala": "E continuou vivendo por mais setecentos e oitenta e dois anos.",
+   "tela": "E continuou vivendo por mais 782 anos."
+  },
+  {
+   "fala": "Em Gênesis, capítulo cinco, está escrito:",
+   "tela": "Em Gênesis, capítulo 5, está escrito:"
+  },
+  {
+   "fala": "E foram todos os dias de Matusalém novecentos e sessenta e nove anos, e morreu.",
+   "tipo": "verso",
+   "verso": "E foram todos os dias de Matusalém novecentos e sessenta e nove anos, e morreu.",
+   "ref": "Gênesis 5:27"
+  },
+  {
+   "fala": "Novecentos e sessenta e nove anos.",
+   "tela": "969 anos.",
+   "destaque": "969 anos"
+  },
+  {
+   "fala": "Ninguém na Bíblia viveu tanto."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "O neto de Matusalém foi ninguém menos que Noé."
+  },
+  {
+   "fala": "Agora, o segredo. Vamos fazer as contas."
+  },
+  {
+   "fala": "Lameque tinha cento e oitenta e dois anos quando Noé nasceu.",
+   "tela": "Lameque tinha 182 anos quando Noé nasceu."
+  },
+  {
+   "fala": "E o dilúvio veio quando Noé tinha seiscentos anos.",
+   "tela": "E o dilúvio veio quando Noé tinha 600 anos."
+  },
+  {
+   "fala": "Cento e oitenta e sete, mais cento e oitenta e dois, mais seiscentos.",
+   "tela": "187 + 182 + 600."
+  },
+  {
+   "fala": "Dá novecentos e sessenta e nove. Exatamente a idade de Matusalém.",
+   "tela": "Dá 969. Exatamente a idade de Matusalém."
+  },
+  {
+   "fala": "Ele morreu no mesmo ano do dilúvio."
+  },
+  {
+   "fala": "A vida mais longa da Bíblia terminou junto com o mundo antigo."
+  }
+ ],
+ "cenas": [
+  "Methuselah standing on a hill under a dramatic sky full of stars and a giant glowing moon, his long white beard blowing in the wind, majestic",
+  "Methuselah walking slowly with his staff through an ancient village of mud-brick houses at golden hour",
+  "Methuselah gazing at a starry night sky, thoughtful, a small campfire beside him",
+  "Methuselah as a younger middle-aged man with a dark beard standing beside his father Enoch, an old man with grey beard, in a field",
+  "Enoch walking away into a soft golden light on a hill while Methuselah watches in wonder",
+  "Methuselah holding a newborn baby wrapped in cloth, smiling, in front of a simple tent",
+  "Methuselah tending olive trees in an orchard, seasons passing, autumn leaves and blossoms",
+  "Methuselah, very old, sitting under a huge ancient tree with his staff, peaceful face, soft morning light",
+  "Methuselah with a young boy, his grandson Noah, sitting together on a hill looking at the sky",
+  "Grown Noah, a bearded man, building a huge wooden ark in a valley, Methuselah watching from a distance",
+  "Dark rain clouds gathering over the hills and the large wooden ark, dramatic dusty blue sky",
+  "The great wooden ark floating on calm waters under a breaking sky with soft sunlight rays"
+ ],
+ "fx": [
+  [
+   "stars"
+  ],
+  [
+   "birds",
+   "dust"
+  ],
+  [
+   "stars"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "birds"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "birds"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "birds"
+  ]
+ ]
+}
