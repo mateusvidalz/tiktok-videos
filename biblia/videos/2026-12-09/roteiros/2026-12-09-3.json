@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-09-3",
+ "legenda": "A moeda no peixe",
+ "hook": "um peixe tinha\numa moeda na boca?",
+ "personagem": "the apostle Peter, a sturdy fisherman in his late thirties with short curly dark hair and a full thick dark beard, sun-tanned skin, sand beige tunic with a dusty blue outer cloak and a rope belt",
+ "end_ref": "Mateus 17:24-27",
+ "capa_titulo": "O peixe com uma moeda na boca",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia Jesus mandou pescar um peixe que tinha uma moeda na boca?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O pescador era Pedro, e a história está no Evangelho de Mateus."
+  },
+  {
+   "fala": "E o final dessa história tem um detalhe que quase ninguém percebe."
+  },
+  {
+   "fala": "Fica até o fim."
+  },
+  {
+   "fala": "Jesus e os discípulos chegaram a Cafarnaum."
+  },
+  {
+   "fala": "Ali, os cobradores do imposto procuraram Pedro."
+  },
+  {
+   "fala": "Perguntaram: o vosso mestre não paga as dracmas?"
+  },
+  {
+   "fala": "Pedro disse que sim."
+  },
+  {
+   "fala": "Em casa, Jesus explicou que os filhos do rei são livres do tributo."
+  },
+  {
+   "fala": "Mas, para não escandalizar ninguém, deu uma ordem diferente."
+  },
+  {
+   "fala": "Em Mateus, capítulo dezessete, está escrito:",
+   "tela": "Em Mateus, capítulo 17, está escrito:"
+  },
+  {
+   "fala": "Mas, para que os não escandalizemos, vai ao mar, lança o anzol, tira o primeiro peixe que subir, e abrindo-lhe a boca, encontrarás um estáter; toma-o, e dá-o por mim e por ti.",
+   "tipo": "verso",
+   "verso": "Mas, para que os não escandalizemos, vai ao mar, lança o anzol, tira o primeiro peixe que subir, e abrindo-lhe a boca, encontrarás um estáter; toma-o, e dá-o por mim e por ti.",
+   "ref": "Mateus 17:27"
+  },
+  {
+   "fala": "Uma só moeda pagava por Jesus e por Pedro, os dois juntos.",
+   "destaque": "por mim e por ti"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Pedro era pescador de redes no mar da Galileia."
+  },
+  {
+   "fala": "Mas Jesus mandou usar um anzol. E pegar só o primeiro peixe que subisse."
+  },
+  {
+   "fala": "Agora, o detalhe que quase ninguém percebe."
+  },
+  {
+   "fala": "Mateus não conta Pedro pegando o peixe."
+  },
+  {
+   "fala": "A história termina na ordem de Jesus."
+  },
+  {
+   "fala": "Leia de novo e repare: a última palavra é dele."
+  }
+ ],
+ "cenas": [
+  "Close dramatic view of Peter holding up a silvery fish by the shore, a shining round coin visible in its open mouth, golden sunlight on the water",
+  "Jesus and his disciples walking into an ancient stone fishing village by a lake, palm trees and boats",
+  "Two tax collectors in dark robes approaching Peter at a village corner, Peter listening",
+  "Peter nodding and answering the tax collectors, simple stone houses behind",
+  "Inside a humble stone house, Jesus sitting and speaking gently to Peter, warm lamp light",
+  "Jesus pointing toward the lake through an open doorway, Peter looking surprised",
+  "Peter walking alone to the shore of the Sea of Galilee at morning with a simple fishing line and hook",
+  "Peter casting a fishing line from a rock into calm blue water, hills in the distance",
+  "Underwater view of a single fish rising toward the hook, sunbeams through the water",
+  "Peter kneeling on the shore opening the mouth of the fish with surprised eyes, a glint of light inside",
+  "Peter's fishing nets drying on a wooden boat at the shore, sunset over the lake",
+  "Wide peaceful view of the Sea of Galilee at golden hour, Peter standing on the shore looking at the horizon"
+ ]
+}

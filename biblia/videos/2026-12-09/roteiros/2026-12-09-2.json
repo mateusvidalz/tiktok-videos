@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-09-2",
+ "legenda": "Pedro sobre as águas",
+ "hook": "um homem além de Jesus\nandou sobre a água?",
+ "personagem": "the apostle Peter, a sturdy fisherman in his late thirties with short curly dark hair and a full thick dark beard, sun-tanned skin, sand beige tunic with a dusty blue outer cloak and a rope belt; Jesus with shoulder-length brown hair and short beard in a cream white robe with a soft ochre sash",
+ "end_ref": "Mateus 14:22-33",
+ "capa_titulo": "O dia em que Pedro andou sobre as águas",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um homem, além de Jesus, andou sobre as águas?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dele era Pedro, e a história está no Evangelho de Mateus."
+  },
+  {
+   "fala": "Mas ele não chegou andando até o fim. Por quê?"
+  },
+  {
+   "fala": "A resposta está no final."
+  },
+  {
+   "fala": "Era noite, e os discípulos estavam no meio do mar."
+  },
+  {
+   "fala": "As ondas batiam forte, e o vento era contrário."
+  },
+  {
+   "fala": "Na quarta vigília da noite, eles viram alguém vindo por cima do mar.",
+   "tela": "Na 4ª vigília da noite, eles viram alguém vindo por cima do mar."
+  },
+  {
+   "fala": "Gritaram de medo, achando que era um fantasma."
+  },
+  {
+   "fala": "Mas era Jesus, que disse: tende bom ânimo, sou eu, não temais."
+  },
+  {
+   "fala": "Pedro respondeu: Senhor, se és tu, manda-me ir ter contigo."
+  },
+  {
+   "fala": "Em Mateus, capítulo catorze, está escrito:",
+   "tela": "Em Mateus, capítulo 14, está escrito:"
+  },
+  {
+   "fala": "E ele disse: Vem. E Pedro, descendo do barco, andou sobre as águas para ir ter com Jesus.",
+   "tipo": "verso",
+   "verso": "E ele disse: Vem. E Pedro, descendo do barco, andou sobre as águas para ir ter com Jesus.",
+   "ref": "Mateus 14:29"
+  },
+  {
+   "fala": "De todos no barco, só Pedro saiu.",
+   "destaque": "só Pedro saiu"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Essa mesma noite aparece em Marcos e em João."
+  },
+  {
+   "fala": "Mas só Mateus conta que Pedro andou sobre a água."
+  },
+  {
+   "fala": "Agora, a resposta."
+  },
+  {
+   "fala": "Pedro sentiu o vento forte, teve medo e começou a afundar."
+  },
+  {
+   "fala": "Gritou: Senhor, salva-me! E Jesus logo estendeu a mão e o segurou."
+  },
+  {
+   "fala": "Quando os dois subiram no barco, o vento acalmou."
+  },
+  {
+   "fala": "Comenta aqui se você já conhecia essa história.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "Dramatic scene of Peter standing on the surface of a stormy sea at night, waves around his feet, Jesus a few steps ahead reaching out his hand, moonlight breaking through clouds",
+  "A small wooden fishing boat in the middle of a dark sea at night, waves rising, disciples pulling on the oars",
+  "Close view of Peter in the boat gripping the wet rope, wind blowing his cloak, worried face",
+  "A distant glowing figure of Jesus walking on the water toward the boat in the misty pre-dawn light",
+  "Disciples in the boat pointing and leaning back in fear, Peter in front staring at the figure",
+  "Jesus standing calmly on the water, one hand raised in peace, soft light around him",
+  "Peter leaning over the edge of the boat, one leg stepping out toward the water, hopeful face",
+  "Peter walking on the water with arms slightly open, amazed expression, the boat behind him",
+  "Peter in the middle of the sea looking at a big wave and strong wind, his feet starting to sink",
+  "Peter sinking up to his waist, crying out with one arm raised, Jesus nearby",
+  "Jesus firmly holding Peter's hand and lifting him up from the water, close view, warm light",
+  "Jesus and Peter climbing into the boat as the sea becomes calm, the dawn sky turning soft gold"
+ ]
+}

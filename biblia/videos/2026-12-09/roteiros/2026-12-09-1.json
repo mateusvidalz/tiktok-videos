@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-09-1",
+ "legenda": "Elias e os corvos",
+ "hook": "um profeta foi\nalimentado por corvos?",
+ "personagem": "the prophet Elijah, a lean weathered man in his fifties with long wild grey-streaked dark hair and a long grey-streaked beard, rough brown camel-hair mantle over a sand beige tunic, leather belt, barefoot",
+ "end_ref": "1 Reis 17:1-16",
+ "capa_titulo": "O profeta alimentado por corvos",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um profeta foi alimentado por corvos, todos os dias?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dele era Elias, e a história está no Primeiro Livro dos Reis.",
+   "tela": "O nome dele era Elias, e a história está em 1 Reis."
+  },
+  {
+   "fala": "Mas o detalhe mais estranho vem depois dos corvos."
+  },
+  {
+   "fala": "Fica comigo até o final."
+  },
+  {
+   "fala": "Elias avisou o rei Acabe que não haveria chuva nem orvalho."
+  },
+  {
+   "fala": "Depois disso, Deus mandou ele se esconder."
+  },
+  {
+   "fala": "O lugar era o ribeiro de Querite, diante do rio Jordão."
+  },
+  {
+   "fala": "Ali não havia comida. Mas Deus já tinha um plano."
+  },
+  {
+   "fala": "Em Primeiro Reis, capítulo dezessete, está escrito:",
+   "tela": "Em 1 Reis, capítulo 17, está escrito:"
+  },
+  {
+   "fala": "E os corvos lhe traziam pão e carne pela manhã; como também pão e carne à noite; e bebia do ribeiro.",
+   "tipo": "verso",
+   "verso": "E os corvos lhe traziam pão e carne pela manhã; como também pão e carne à noite; e bebia do ribeiro.",
+   "ref": "1 Reis 17:6"
+  },
+  {
+   "fala": "Pão e carne, duas vezes por dia, sem falhar.",
+   "tela": "Pão e carne, 2 vezes por dia, sem falhar.",
+   "destaque": "2 vezes por dia"
+  },
+  {
+   "fala": "E o curioso: na lei de Moisés, o corvo era uma ave impura."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Dias depois, o ribeiro secou."
+  },
+  {
+   "fala": "Deus mandou Elias para Sarepta, até a casa de uma viúva."
+  },
+  {
+   "fala": "Ela só tinha um punhado de farinha e um pouco de azeite."
+  },
+  {
+   "fala": "E aqui está o detalhe estranho."
+  },
+  {
+   "fala": "A farinha da panela não acabou, e o azeite da botija não faltou."
+  },
+  {
+   "fala": "Até a chuva voltar."
+  },
+  {
+   "fala": "Primeiro os corvos, depois uma viúva pobre. Deus sustentou Elias de onde ninguém esperava."
+  }
+ ],
+ "cenas": [
+  "Dramatic close view of Elijah sitting on a rock beside a small stream in a rocky ravine, two large black ravens swooping down toward him carrying bread and meat in their beaks, golden morning light",
+  "Elijah standing tall before a king's throne in an ancient stone palace hall, pointing upward with a serious face",
+  "Wide view of a dry cracked landscape under a pale cloudless sky, Elijah walking alone with a staff",
+  "Elijah walking down into a narrow rocky ravine with a thin stream at the bottom, olive bushes on the slopes",
+  "Elijah kneeling and drinking water from a clear stream with cupped hands, rocks and ferns around",
+  "Elijah sitting at night by the stream under a starry sky, looking up hopefully",
+  "Three black ravens flying over the ravine at sunrise holding round loaves of bread, Elijah raising his hands to receive them",
+  "Elijah eating bread peacefully on a rock at dusk, a raven perched on a stone nearby",
+  "The stream completely dried up, cracked stones, Elijah standing beside it looking at the empty riverbed",
+  "Elijah arriving at the gate of an ancient village, meeting a thin widow in a dusty blue dress gathering two sticks",
+  "Inside a humble clay house, the widow pouring oil from a small clay jar into a bowl of flour, warm lamp light, Elijah watching",
+  "Rain clouds gathering over green hills, Elijah standing with arms open as the first rain falls, hopeful soft light"
+ ]
+}
