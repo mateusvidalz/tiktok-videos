@@ -1,0 +1,319 @@
+{
+ "id": "2026-12-10-m2",
+ "tema": "A Guerra dos Emus (1932)",
+ "legenda": "A guerra contra emus",
+ "capa_titulo": "O exército perdeu para aves",
+ "frases": [
+  {
+   "fala": "Em mil novecentos e trinta e dois, o exército da Austrália entrou em guerra contra aves. E perdeu.",
+   "tela": "Em 1932, o exército da Austrália entrou em guerra contra aves. E perdeu.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "As aves eram emus, que não voam, mas correm muito."
+  },
+  {
+   "fala": "Como um exército perde para pássaros?"
+  },
+  {
+   "fala": "Depois da Primeira Guerra, muitos ex-soldados viraram fazendeiros no oeste da Austrália."
+  },
+  {
+   "fala": "Eles plantavam trigo numa região chamada Campion."
+  },
+  {
+   "fala": "Até que cerca de vinte mil emus chegaram, comendo e pisoteando as plantações.",
+   "tela": "Até que cerca de 20 mil emus chegaram, comendo e pisoteando as plantações."
+  },
+  {
+   "fala": "Os fazendeiros pediram ajuda ao governo."
+  },
+  {
+   "fala": "O governo mandou o major Meredith, com duas metralhadoras e dez mil balas.",
+   "tela": "O governo mandou o major Meredith, com 2 metralhadoras e 10 mil balas."
+  },
+  {
+   "fala": "No primeiro ataque, os emus se espalharam e fugiram do alcance."
+  },
+  {
+   "fala": "Dias depois, uma emboscada num açude, com mais de mil aves.",
+   "tela": "Dias depois, uma emboscada num açude, com mais de 1.000 aves."
+  },
+  {
+   "fala": "E a metralhadora travou. As aves sumiram."
+  },
+  {
+   "fala": "Então colocaram uma metralhadora em cima de um caminhão."
+  },
+  {
+   "fala": "Mas o caminhão não alcançava os emus e sacudia tanto que ninguém mirava."
+  },
+  {
+   "fala": "Os jornais caíram em cima, e o assunto chegou ao parlamento."
+  },
+  {
+   "fala": "Os soldados saíram, voltaram, e em dezembro desistiram de vez."
+  },
+  {
+   "fala": "O próprio major disse que os emus encaravam metralhadoras como tanques."
+  },
+  {
+   "fala": "E tem mais. Os fazendeiros pediram o exército de volta mais três vezes.",
+   "tela": "E tem mais. Os fazendeiros pediram o exército de volta mais 3 vezes."
+  },
+  {
+   "fala": "E ouviram não todas as vezes."
+  },
+  {
+   "fala": "O que funcionou mesmo foram recompensas e cercas."
+  },
+  {
+   "fala": "Até hoje, o emu está no brasão da Austrália. Invicto."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "21.jpg",
+   "frase": 0,
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 1,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 6,
+   "focus": [
+    0.8,
+    0.6
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ],
+ "creditos": "Imagens em domínio público: Wikimedia Commons",
+ "musica": "../musica/libertybell.mp3",
+ "musica_inicio": 0
+}

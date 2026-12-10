@@ -1,0 +1,342 @@
+{
+ "id": "2026-12-10-m1",
+ "tema": "Polvos têm três corações e sangue azul",
+ "legenda": "Três corações, sangue azul",
+ "capa_titulo": "O bicho de 3 corações",
+ "frases": [
+  {
+   "fala": "O polvo tem três corações, e um deles para de bater quando ele nada.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "E o sangue dele não é vermelho. É azul."
+  },
+  {
+   "fala": "Mas por que um animal precisaria de três corações?"
+  },
+  {
+   "fala": "Tudo começa nas guelras, por onde o polvo respira."
+  },
+  {
+   "fala": "Ele tem duas, e cada uma ganhou um coração só para ela."
+  },
+  {
+   "fala": "Esses dois corações pequenos empurram o sangue pelas guelras."
+  },
+  {
+   "fala": "Só que ele sai de lá quase sem pressão."
+  },
+  {
+   "fala": "Aí entra o terceiro coração, o maior e mais forte."
+  },
+  {
+   "fala": "É ele que bombeia o sangue para o resto do corpo."
+  },
+  {
+   "fala": "E o azul? Vem do cobre."
+  },
+  {
+   "fala": "O nosso sangue usa ferro. O do polvo usa cobre."
+  },
+  {
+   "fala": "E na água fria, com pouco oxigênio, isso funciona melhor."
+  },
+  {
+   "fala": "Agora, o mistério do nado."
+  },
+  {
+   "fala": "Quando o polvo nada, o coração principal para por alguns instantes."
+  },
+  {
+   "fala": "Por isso ele prefere andar pelo fundo, usando os braços."
+  },
+  {
+   "fala": "E tem mais. O polvo tem cerca de quinhentos milhões de neurônios.",
+   "tela": "E tem mais. O polvo tem cerca de 500 milhões de neurônios."
+  },
+  {
+   "fala": "E dois terços deles ficam nos braços, não na cabeça."
+  },
+  {
+   "fala": "Cada braço consegue agir quase sozinho."
+  },
+  {
+   "fala": "E as ventosas sentem o cheiro e o gosto de tudo que tocam."
+  },
+  {
+   "fala": "Três corações, sangue azul e braços que pensam."
+  },
+  {
+   "fala": "O bicho mais alienígena da Terra mora no nosso mar."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "19.jpg",
+   "frase": 0,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 1,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 5,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 7,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 8,
+   "focus": [
+    0.7,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "22.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.2
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 17,
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 19,
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.2
+   ]
+  },
+  {
+   "img": "22.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  }
+ ],
+ "creditos": "Imagens em domínio público: Wikimedia Commons",
+ "musica": "../musica/gymnopedie1.mp3",
+ "musica_inicio": 0
+}

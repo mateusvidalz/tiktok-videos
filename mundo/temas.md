@@ -1,13 +1,13 @@
 # 08. Banco de temas: Curiosidades do Mundo
 
-A rotina diária pega os 4 primeiros PENDENTE, confere os fatos na web antes de escrever e troca o status para POSTADO AAAA-MM-DD. Quando sobrarem menos de 12 PENDENTE, acrescenta 15 temas novos (fatos verificáveis, com boa chance de imagens em domínio público nas 10 bibliotecas aprovadas). Variar as áreas no mesmo dia (história, natureza, ciência, palavras, objetos).
+A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de escrever e troca o status para POSTADO AAAA-MM-DD. Quando sobrarem menos de 10 PENDENTE, acrescenta 15 temas novos (fatos verificáveis, com boa chance de imagens em domínio público nas 10 bibliotecas aprovadas). Variar as áreas no mesmo dia (história, natureza, ciência, palavras, objetos).
 
 | # | Tema | Área | Status |
 |---|---|---|---|
 | 1 | Tratado de Tordesilhas: o mundo dividido ao meio | história, pactos | POSTADO 2026-12-05 |
-| 2 | A Guerra dos Emus: quando a Austrália perdeu para aves (1932) | história | PENDENTE |
-| 3 | O mecanismo de Anticítera, o "computador" da Grécia Antiga | ciência, história | PENDENTE |
-| 4 | Polvos têm três corações e sangue azul | animais | PENDENTE |
+| 2 | A Guerra dos Emus: quando a Austrália perdeu para aves (1932) | história | POSTADO 2026-12-10 |
+| 3 | O mecanismo de Anticítera, o "computador" da Grécia Antiga | ciência, história | ADIADO (quase não há fotos do mecanismo em domínio público ou CC0) |
+| 4 | Polvos têm três corações e sangue azul | animais | POSTADO 2026-12-10 |
 | 5 | A origem da palavra "robô" (Karel Čapek, 1920) | palavras | PENDENTE |
 | 6 | A Pedra de Roseta e como decifraram os hieróglifos | história | PENDENTE |
 | 7 | O ano sem verão (1816) e o vulcão Tambora | ciência, história | PENDENTE |

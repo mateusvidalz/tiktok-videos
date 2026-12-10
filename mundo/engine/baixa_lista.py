@@ -28,7 +28,7 @@ def main():
             if t.startswith("nasa:"):
                 nasa(t[5:], dest)
             else:
-                subprocess.run([sys.executable, os.path.join(HERE, "commons.py"), "baixa", t, dest, "1920"], check=True)
+                subprocess.run([sys.executable, os.path.join(HERE, "commons.py"), "baixa", t, dest, "1280"], check=True)
         except Exception as e:
             print("FALHA", t, e)
         time.sleep(1.2)
