@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-10-1",
+ "legenda": "A sombra de Pedro",
+ "hook": "a sombra de Pedro\ncurava doentes?",
+ "personagem": "the apostle Peter, a sturdy man in his forties with short curly greying dark hair and a full thick greying beard, sun-tanned skin, sand beige tunic with a dusty blue outer cloak and a rope belt",
+ "end_ref": "Atos 5:12-16",
+ "capa_titulo": "A sombra que curava doentes",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia as pessoas esperavam a sombra de Pedro passar para serem curadas?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Isso está no livro de Atos dos Apóstolos, em Jerusalém."
+  },
+  {
+   "fala": "Mas será que a Bíblia diz mesmo que a sombra curava? Fica até o fim."
+  },
+  {
+   "fala": "Depois que Jesus subiu ao céu, os apóstolos ficaram em Jerusalém."
+  },
+  {
+   "fala": "O texto conta que muitos sinais e prodígios eram feitos pelas mãos deles."
+  },
+  {
+   "fala": "Eles se reuniam no alpendre de Salomão."
+  },
+  {
+   "fala": "E a fama se espalhou tanto que o povo teve uma ideia."
+  },
+  {
+   "fala": "Em Atos, capítulo cinco, está escrito:",
+   "tela": "Em Atos, capítulo 5, está escrito:"
+  },
+  {
+   "fala": "De sorte que transportavam os enfermos para as ruas, e os punham em leitos e em camilhas para que ao menos a sombra de Pedro, quando este passasse, cobrisse alguns deles.",
+   "tipo": "verso",
+   "verso": "De sorte que transportavam os enfermos para as ruas, e os punham em leitos e em camilhas para que ao menos a sombra de Pedro, quando este passasse, cobrisse alguns deles.",
+   "ref": "Atos 5:15"
+  },
+  {
+   "fala": "Gente vinha até das cidades vizinhas, trazendo doentes.",
+   "destaque": "todos curados"
+  },
+  {
+   "fala": "E o versículo seguinte diz que todos eram curados."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Anos depois, com Paulo, aconteceu algo parecido."
+  },
+  {
+   "fala": "Em Atos dezenove, lenços e aventais que tocavam o corpo dele eram levados aos enfermos.",
+   "tela": "Em Atos 19, lenços e aventais que tocavam o corpo dele eram levados aos enfermos."
+  },
+  {
+   "fala": "E as doenças iam embora."
+  },
+  {
+   "fala": "Agora, a resposta."
+  },
+  {
+   "fala": "A Bíblia nunca diz que Pedro tinha poder na sombra."
+  },
+  {
+   "fala": "Ela mostra a fé de um povo inteiro, e diz que era Deus quem fazia as maravilhas."
+  }
+ ],
+ "cenas": [
+  "Peter walking along a sunlit ancient Jerusalem street at golden hour, his long shadow stretching across sick people lying on simple mats who look up at him with hope, dramatic warm light",
+  "Wide view of ancient Jerusalem with the temple on the hill, pale stone houses, olive trees and a soft dusty blue sky",
+  "Peter standing large in the foreground on a stone street, looking down thoughtfully at his own shadow on the ground",
+  "The apostles gathered together on a hill outside Jerusalem looking up at bright clouds in the sky",
+  "Peter speaking with open arms to a crowd in a busy stone courtyard of ancient Jerusalem",
+  "Peter gently helping a lame man stand up from the ground, the man amazed, people watching",
+  "The apostles gathered under a tall stone colonnade with columns at the temple, warm light, a crowd around them",
+  "Families carrying sick relatives on wooden stretchers through a narrow ancient street toward the city",
+  "Many sick people lying on mats and simple beds lined along an ancient stone street, waiting in the morning light",
+  "Close view of Peter's shadow falling over an old woman lying on a mat, she smiles with peace, Peter walking past",
+  "Travelers arriving at the gates of Jerusalem from distant villages on donkeys, carrying sick people, desert hills behind",
+  "Peter praying with eyes closed and hands lifted toward a glowing golden sky over Jerusalem rooftops"
+ ]
+}

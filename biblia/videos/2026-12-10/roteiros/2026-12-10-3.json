@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-10-3",
+ "legenda": "Dormiu e caiu",
+ "hook": "um jovem dormiu na pregação\ne caiu da janela?",
+ "personagem": "Eutychus, a slim young man about eighteen with short dark curly hair and no beard, wearing a simple cream tunic with a sage green sash; and the apostle Paul, a lean man in his fifties, balding with a full dark grey beard, sand beige tunic and terracotta red cloak",
+ "end_ref": "Atos 20:7-12",
+ "capa_titulo": "O jovem que caiu da janela",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um jovem dormiu durante a pregação e caiu da janela?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dele era Eutico, e a história está no livro de Atos."
+  },
+  {
+   "fala": "E o que Paulo fez logo depois deixa todo mundo surpreso. Fica até o fim."
+  },
+  {
+   "fala": "Era domingo, o primeiro dia da semana, na cidade de Trôade."
+  },
+  {
+   "fala": "Os discípulos se reuniram para partir o pão."
+  },
+  {
+   "fala": "Paulo ia viajar no dia seguinte."
+  },
+  {
+   "fala": "Então ele falou, falou, e foi até a meia-noite.",
+   "destaque": "meia-noite"
+  },
+  {
+   "fala": "A sala estava cheia de luzes."
+  },
+  {
+   "fala": "Eutico estava sentado na janela."
+  },
+  {
+   "fala": "Em Atos, capítulo vinte, está escrito:",
+   "tela": "Em Atos, capítulo 20, está escrito:"
+  },
+  {
+   "fala": "E, estando um certo jovem, por nome Eutico, assentado numa janela, caiu do terceiro andar, tomado de um sono profundo que lhe sobreveio durante o extenso discurso de Paulo; e foi levantado morto.",
+   "tipo": "verso",
+   "verso": "E, estando um certo jovem, por nome Eutico, assentado numa janela, caiu do terceiro andar, tomado de um sono profundo que lhe sobreveio durante o extenso discurso de Paulo; e foi levantado morto.",
+   "ref": "Atos 20:9"
+  },
+  {
+   "fala": "Paulo desceu, se inclinou e abraçou o rapaz."
+  },
+  {
+   "fala": "E disse: não se perturbem, a vida dele está nele."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Quem conta a história escreve: nós estávamos lá."
+  },
+  {
+   "fala": "Ou seja, foi uma testemunha que viu tudo."
+  },
+  {
+   "fala": "Agora, a resposta."
+  },
+  {
+   "fala": "Paulo subiu de novo, partiu o pão, comeu e continuou falando até o amanhecer."
+  },
+  {
+   "fala": "E o jovem foi levado vivo para casa."
+  },
+  {
+   "fala": "Comenta aqui se você já conhecia essa história.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "Eutychus falling backward asleep from a high open window of an ancient stone house at night, lamplight glowing inside, starry sky, dramatic angle",
+  "Night view of an ancient seaside town with stone houses and flat roofs, boats in the harbor, stars above",
+  "Disciples climbing an outside stone staircase to an upper room at dusk carrying bread",
+  "Paul large in the frame breaking a round loaf of bread with friends around a low wooden table, oil lamps glowing",
+  "Paul speaking passionately to a crowded upper room full of oil lamps late at night",
+  "Many small oil lamps glowing warmly on shelves and tables in a crowded room at night",
+  "Eutychus sitting on a wide window ledge, eyes heavy with sleep, night sky behind him",
+  "Eutychus asleep slumped on the window ledge, head leaning against the stone frame, lamps behind",
+  "People rushing down the outside staircase in the night carrying lamps toward the street below",
+  "Paul kneeling on the ground and embracing the young man Eutychus in the dark street, friends holding lamps around them",
+  "Paul back in the upper room at dawn eating bread and talking, the windows showing a pink sunrise sky",
+  "Eutychus alive and smiling, walking home at sunrise supported by happy friends along a stone street"
+ ]
+}

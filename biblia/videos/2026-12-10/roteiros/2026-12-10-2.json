@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-10-2",
+ "legenda": "Paulo e a víbora",
+ "hook": "uma víbora agarrou\na mão de Paulo?",
+ "personagem": "the apostle Paul, a lean man in his fifties, balding head with short dark grey hair on the sides and a full dark grey beard, olive skin, sand beige tunic with a terracotta red outer cloak",
+ "end_ref": "Atos 27:37 a 28:9",
+ "capa_titulo": "A víbora na mão de Paulo",
+ "capa_cena": 8,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia uma víbora ficou pendurada na mão de Paulo?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "A história está no livro de Atos, na ilha de Malta."
+  },
+  {
+   "fala": "E o que o povo da ilha pensou dele é a parte mais curiosa. Fica até o fim."
+  },
+  {
+   "fala": "Paulo ia preso num navio para Roma."
+  },
+  {
+   "fala": "Veio uma tempestade de vários dias."
+  },
+  {
+   "fala": "O navio encalhou e se partiu com a força das ondas."
+  },
+  {
+   "fala": "Todos chegaram nadando ou agarrados em tábuas a uma ilha."
+  },
+  {
+   "fala": "Chovia e fazia frio."
+  },
+  {
+   "fala": "Os moradores acenderam uma grande fogueira."
+  },
+  {
+   "fala": "Paulo juntou galhos secos e colocou no fogo."
+  },
+  {
+   "fala": "Então uma víbora, fugindo do calor, agarrou-se à mão dele."
+  },
+  {
+   "fala": "Em Atos, capítulo vinte e oito, está escrito:",
+   "tela": "Em Atos, capítulo 28, está escrito:"
+  },
+  {
+   "fala": "Mas, sacudindo ele a víbora no fogo, não sofreu nenhum mal.",
+   "tipo": "verso",
+   "verso": "Mas, sacudindo ele a víbora no fogo, não sofreu nenhum mal.",
+   "ref": "Atos 28:5"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "No navio havia duzentas e setenta e seis pessoas.",
+   "tela": "No navio havia 276 pessoas.",
+   "destaque": "276 pessoas"
+  },
+  {
+   "fala": "E nenhuma morreu no naufrágio."
+  },
+  {
+   "fala": "Depois, Paulo ainda curou o pai de Públio, o homem mais importante da ilha."
+  },
+  {
+   "fala": "Agora, a resposta."
+  },
+  {
+   "fala": "Quando viram a cobra, os moradores disseram: esse homem é um assassino, a justiça não o deixa viver."
+  },
+  {
+   "fala": "Ficaram esperando ele inchar ou cair morto."
+  },
+  {
+   "fala": "Nada aconteceu."
+  },
+  {
+   "fala": "E eles mudaram de ideia na hora: diziam que Paulo era um deus."
+  }
+ ],
+ "cenas": [
+  "Dramatic close view of Paul by a blazing bonfire at night in the rain, a small snake hanging from his hand, orange firelight on his calm face",
+  "An ancient wooden sailing ship tossed by huge stormy waves under a dark dusty blue sky",
+  "Paul standing large on the deck of the ship in the storm, wind blowing his cloak, holding the mast",
+  "The wooden ship run aground on rocks near a beach, waves breaking the back of the ship",
+  "Men swimming and holding wooden planks reaching a rocky shore of an island in the rain",
+  "Wet tired travelers on a beach at dusk, island villagers welcoming them with blankets",
+  "Island villagers lighting a large bonfire on the shore in the rain, sparks rising",
+  "Paul gathering a bundle of dry branches near the fire, rain falling softly",
+  "Paul shaking his hand over the bonfire, a small snake falling into the flames",
+  "Island villagers staring wide eyed at Paul, whispering to each other, firelight on their faces",
+  "Paul sitting peacefully by the fire, unharmed, while the villagers wait and watch him",
+  "Island villagers bowing in amazement before Paul at sunrise on a calm beach, Paul raising his hand to stop them"
+ ]
+}
