@@ -1,0 +1,334 @@
+{
+ "id": "2026-12-11-m2",
+ "tema": "A Pedra de Roseta e como decifraram os hieróglifos",
+ "legenda": "A pedra que falou",
+ "capa_titulo": "A pedra que decifrou o Egito",
+ "creditos": "Imagens em domínio público: The Met e Wikimedia Commons",
+ "musica": "../musica/nocturne_emenor.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Por mais de mil anos, ninguém conseguia ler hieróglifos. Até surgir uma pedra quebrada.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Essa é a Pedra de Roseta, a chave do Egito Antigo."
+  },
+  {
+   "fala": "Mas como uma pedra ensinou a ler uma língua morta?"
+  },
+  {
+   "fala": "Em mil setecentos e noventa e nove, soldados de Napoleão estavam no Egito.",
+   "tela": "Em 1799, soldados de Napoleão estavam no Egito."
+  },
+  {
+   "fala": "Perto da cidade de Roseta, trabalhavam num forte."
+  },
+  {
+   "fala": "Um oficial, Bouchard, achou uma pedra escura cheia de inscrições."
+  },
+  {
+   "fala": "Pesa cerca de setecentos e sessenta quilos.",
+   "tela": "Pesa cerca de 760 quilos."
+  },
+  {
+   "fala": "E traz o mesmo texto três vezes."
+  },
+  {
+   "fala": "Em hieróglifos, em demótico e em grego antigo."
+  },
+  {
+   "fala": "Um decreto do faraó Ptolomeu Quinto, de cento e noventa e seis antes de Cristo.",
+   "tela": "Um decreto do faraó Ptolomeu V, de 196 a.C."
+  },
+  {
+   "fala": "E grego, os estudiosos sabiam ler."
+  },
+  {
+   "fala": "Era só comparar? Não foi tão simples."
+  },
+  {
+   "fala": "Em mil oitocentos e um, os britânicos tomaram a pedra dos franceses.",
+   "tela": "Em 1801, os britânicos tomaram a pedra dos franceses."
+  },
+  {
+   "fala": "O inglês Thomas Young achou o nome Ptolomeu escrito ali."
+  },
+  {
+   "fala": "Mas quem decifrou foi o francês Jean-François Champollion."
+  },
+  {
+   "fala": "Ele viu que os hieróglifos misturavam sons e ideias."
+  },
+  {
+   "fala": "Em mil oitocentos e vinte e dois, anunciou a descoberta.",
+   "tela": "Em 1822, anunciou a descoberta."
+  },
+  {
+   "fala": "E tem mais. Champollion decifrou tudo sem nunca ter pisado no Egito."
+  },
+  {
+   "fala": "E a pedra é só um pedaço de uma placa maior."
+  },
+  {
+   "fala": "Hoje está no Museu Britânico, em Londres."
+  },
+  {
+   "fala": "Uma pedra quebrada devolveu a voz a uma civilização inteira."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "10.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.25,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 9,
+   "focus": [
+    0.4,
+    0.7
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 14,
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 19,
+   "focus": [
+    0.27,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}
