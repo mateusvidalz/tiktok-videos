@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-11-3",
+ "legenda": "Lázaro, quatro dias",
+ "hook": "um homem saiu do túmulo\ndepois de 4 dias?",
+ "personagem": "Jesus, a man in his early thirties with shoulder-length wavy brown hair and a short brown beard, cream white tunic with a soft terracotta mantle over one shoulder, leather sandals",
+ "end_ref": "João 11:1-45",
+ "capa_titulo": "Lázaro, quatro dias no túmulo",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um homem ficou quatro dias morto e saiu andando do túmulo?",
+   "tela": "Você sabia que na Bíblia um homem ficou 4 dias morto e saiu andando do túmulo?",
+   "tipo": "hook",
+   "destaque": "4 dias"
+  },
+  {
+   "fala": "O nome dele era Lázaro, e a história está no Evangelho de João, capítulo onze.",
+   "tela": "O nome dele era Lázaro, e a história está no Evangelho de João, capítulo 11."
+  },
+  {
+   "fala": "Mas Jesus soube da doença e não foi logo. Por quê? Fica até o fim."
+  },
+  {
+   "fala": "Lázaro morava em Betânia, com as irmãs Marta e Maria."
+  },
+  {
+   "fala": "A Bíblia diz que Jesus amava os três."
+  },
+  {
+   "fala": "Mesmo assim, ao receber a notícia, ficou mais dois dias onde estava.",
+   "tela": "Mesmo assim, ao receber a notícia, ficou mais 2 dias onde estava."
+  },
+  {
+   "fala": "Quando chegou, Lázaro já estava havia quatro dias na sepultura.",
+   "tela": "Quando chegou, Lázaro já estava havia 4 dias na sepultura."
+  },
+  {
+   "fala": "Jesus viu Maria chorando. E Jesus chorou."
+  },
+  {
+   "fala": "Na frente do túmulo, mandou tirar a pedra."
+  },
+  {
+   "fala": "Marta avisou: Senhor, já cheira mal."
+  },
+  {
+   "fala": "Então Jesus clamou com grande voz: Lázaro, sai para fora."
+  },
+  {
+   "fala": "Em João, capítulo onze, está escrito:",
+   "tela": "Em João, capítulo 11, está escrito:"
+  },
+  {
+   "fala": "E o defunto saiu, tendo as mãos e os pés ligados com faixas, e o seu rosto envolto num lenço. Disse-lhes Jesus: Desligai-o, e deixai-o ir.",
+   "tipo": "verso",
+   "verso": "E o defunto saiu, tendo as mãos e os pés ligados com faixas, e o seu rosto envolto num lenço. Disse-lhes Jesus: Desligai-o, e deixai-o ir.",
+   "ref": "João 11:44"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Depois disso, os principais sacerdotes decidiram matar também Lázaro."
+  },
+  {
+   "fala": "Porque, por causa dele, muita gente passou a crer em Jesus."
+  },
+  {
+   "fala": "Agora, a resposta."
+  },
+  {
+   "fala": "Jesus mesmo explicou aos discípulos: ele esperou para que eles cressem."
+  },
+  {
+   "fala": "A demora não era descaso. Era o maior sinal que estava por vir."
+  }
+ ],
+ "cenas": [
+  "a man wrapped in white linen burial cloths stepping out of a dark rock tomb into golden light, Jesus standing before the entrance with one arm raised, crowd amazed",
+  "Jesus standing on a hillside path above the small village of Bethany with olive trees, thoughtful",
+  "a messenger in a dusty robe running toward Jesus and his disciples along a desert road",
+  "a simple stone house in Bethany with two sisters in veils, sage green and dusty blue, sitting sadly by a doorway",
+  "Jesus sitting with his disciples under an olive tree, quiet and waiting, evening light",
+  "Jesus walking with his disciples along a dry road toward Bethany, rolling sandy hills",
+  "Martha, a woman in a sage green veil, running out of the village to meet Jesus on the road",
+  "Jesus with a tear on his cheek beside Mary, a woman in a dusty blue veil weeping, mourners behind",
+  "a hillside cave tomb sealed with a large round stone, olive trees and pale sky",
+  "men rolling the large round stone away from the tomb entrance while Jesus watches",
+  "Jesus standing before the open dark tomb, calling out with a strong voice, wind moving his mantle",
+  "Lazarus free of his wrappings embracing his two sisters in front of the tomb, Jesus smiling nearby, warm sunset"
+ ]
+}

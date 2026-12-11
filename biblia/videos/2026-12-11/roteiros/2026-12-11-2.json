@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-11-2",
+ "legenda": "Água em vinho",
+ "hook": "qual foi o primeiro\nmilagre de Jesus?",
+ "personagem": "Jesus, a man in his early thirties with shoulder-length wavy brown hair and a short brown beard, cream white tunic with a soft terracotta mantle over one shoulder, leather sandals",
+ "end_ref": "João 2:1-11",
+ "capa_titulo": "O primeiro milagre de Jesus",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia o primeiro milagre de Jesus aconteceu numa festa de casamento?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Está no Evangelho de João, capítulo dois, numa aldeia chamada Caná da Galileia.",
+   "tela": "Está no Evangelho de João, capítulo 2, numa aldeia chamada Caná da Galileia."
+  },
+  {
+   "fala": "E essa festa guarda um segredo. Fica até o fim."
+  },
+  {
+   "fala": "Jesus, a mãe dele e os discípulos foram convidados."
+  },
+  {
+   "fala": "No meio da celebração, o vinho acabou."
+  },
+  {
+   "fala": "Maria foi até Jesus e disse apenas: Não têm vinho."
+  },
+  {
+   "fala": "Depois falou aos serventes: Fazei tudo quanto ele vos disser."
+  },
+  {
+   "fala": "Ali havia seis talhas de pedra, usadas para a purificação dos judeus.",
+   "tela": "Ali havia 6 talhas de pedra, usadas para a purificação dos judeus.",
+   "destaque": "6 talhas"
+  },
+  {
+   "fala": "Em cada uma cabiam dois ou três almudes. Centenas de litros.",
+   "tela": "Em cada uma cabiam 2 ou 3 almudes. Centenas de litros."
+  },
+  {
+   "fala": "Jesus mandou encher todas de água, até em cima."
+  },
+  {
+   "fala": "Depois mandou levar ao mestre-sala."
+  },
+  {
+   "fala": "Em João, capítulo dois, está escrito:",
+   "tela": "Em João, capítulo 2, está escrito:"
+  },
+  {
+   "fala": "E disse-lhe: Todo o homem põe primeiro o vinho bom e, quando já têm bebido bem, então o inferior; mas tu guardaste até agora o bom vinho.",
+   "tipo": "verso",
+   "verso": "E disse-lhe: Todo o homem põe primeiro o vinho bom e, quando já têm bebido bem, então o inferior; mas tu guardaste até agora o bom vinho.",
+   "ref": "João 2:10"
+  },
+  {
+   "fala": "Agora, o segredo."
+  },
+  {
+   "fala": "O mestre-sala não sabia de onde tinha vindo aquele vinho."
+  },
+  {
+   "fala": "Mas os serventes sabiam, porque tiraram a água."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "João diz que foi assim que Jesus começou os seus sinais. E ali os discípulos creram nele."
+  },
+  {
+   "fala": "O primeiro milagre não foi num templo. Foi numa festa de casamento."
+  }
+ ],
+ "cenas": [
+  "Jesus standing beside six tall stone water jars glowing with deep red wine, warm golden lamplight in a festive courtyard, wonder and celebration",
+  "a joyful village wedding feast in an ancient courtyard with olive trees and hanging lamps, guests dancing, Jesus smiling among them",
+  "a young bridegroom in festive clothes laughing at a long wooden table with guests, Jesus seated nearby",
+  "Jesus sitting at the wedding table with his disciples, bread and clay cups, warm evening light",
+  "a worried servant tilting an empty clay wine jug upside down, nothing pouring out, in a stone storeroom",
+  "Mary, a gentle woman in a dusty blue veil, speaking softly to Jesus beside the feast table",
+  "Mary pointing toward Jesus while talking to three servants in simple tunics",
+  "six tall carved stone water jars standing in a row in a courtyard, sunlight, Jesus standing beside them",
+  "servants pouring water from clay pitchers into the tall stone jars, filling them to the brim, Jesus watching",
+  "a servant dipping a cup into a stone jar, the liquid now deep red wine, Jesus calm beside him",
+  "the master of the feast, an older bearded man in rich robes, tasting wine from a clay cup with surprised delight",
+  "Jesus and his disciples walking away from the village of Cana at sunset, green hills and olive trees"
+ ]
+}

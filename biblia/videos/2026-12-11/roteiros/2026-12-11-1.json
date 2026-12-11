@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-11-1",
+ "legenda": "Os 153 peixes",
+ "hook": "por que a Bíblia conta\nexatamente 153 peixes?",
+ "personagem": "the apostle Peter, a sturdy fisherman in his forties with short curly greying dark hair and a full thick greying beard, sun-tanned skin, sand beige tunic with a dusty blue outer cloak and a rope belt",
+ "end_ref": "João 21:1-14",
+ "capa_titulo": "A rede dos 153 peixes",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia existe uma pesca com exatamente cento e cinquenta e três peixes?",
+   "tela": "Você sabia que na Bíblia existe uma pesca com exatamente 153 peixes?",
+   "tipo": "hook",
+   "destaque": "153 peixes"
+  },
+  {
+   "fala": "Isso está no Evangelho de João, capítulo vinte e um.",
+   "tela": "Isso está no Evangelho de João, capítulo 21."
+  },
+  {
+   "fala": "E essa rede guarda um detalhe. Fica até o fim."
+  },
+  {
+   "fala": "Jesus já tinha ressuscitado."
+  },
+  {
+   "fala": "Pedro e mais seis discípulos estavam no mar de Tiberíades."
+  },
+  {
+   "fala": "Pedro disse: Vou pescar. E todos foram com ele."
+  },
+  {
+   "fala": "Passaram a noite inteira no barco e não pegaram nada."
+  },
+  {
+   "fala": "De manhã, um homem na praia mandou lançar a rede do lado direito."
+  },
+  {
+   "fala": "Obedeceram, e a rede ficou pesada demais para puxar."
+  },
+  {
+   "fala": "Então o discípulo que Jesus amava disse a Pedro: É o Senhor."
+  },
+  {
+   "fala": "Em João, capítulo vinte e um, está escrito:",
+   "tela": "Em João, capítulo 21, está escrito:"
+  },
+  {
+   "fala": "Simão Pedro subiu e puxou a rede para terra, cheia de cento e cinquenta e três grandes peixes e, sendo tantos, não se rompeu a rede.",
+   "tipo": "verso",
+   "verso": "Simão Pedro subiu e puxou a rede para terra, cheia de cento e cinqüenta e três grandes peixes e, sendo tantos, não se rompeu a rede.",
+   "ref": "João 21:11"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "No começo de tudo, Jesus já tinha feito uma pesca parecida com Pedro."
+  },
+  {
+   "fala": "Em Lucas, capítulo cinco, a rede se rompia com tantos peixes.",
+   "tela": "Em Lucas, capítulo 5, a rede se rompia com tantos peixes."
+  },
+  {
+   "fala": "Agora, o detalhe."
+  },
+  {
+   "fala": "Desta vez, com cento e cinquenta e três peixes grandes, a rede não se rompeu.",
+   "tela": "Desta vez, com 153 peixes grandes, a rede não se rompeu.",
+   "destaque": "não se rompeu"
+  },
+  {
+   "fala": "E a Bíblia guardou o número exato, peixe por peixe."
+  },
+  {
+   "fala": "Comenta aqui se você já conhecia essa história.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "Peter standing in a wooden fishing boat at sunrise, both arms straining to pull a huge net overflowing with shining silver fish, golden light on the calm Sea of Galilee",
+  "Peter and six fishermen companions pushing a wooden boat into the lake at dusk, hills of Galilee behind",
+  "Peter casting an empty net from the boat at night under a sky full of stars, dark blue water",
+  "Peter sitting tired in the boat at night beside an empty net, lantern glow, stars above",
+  "dawn mist over the lake, a calm robed figure in white standing far away on the pebble shore beside a small fire, seen from the boat, Peter in the foreground looking",
+  "Peter throwing the net over the right side of the boat in the soft morning light",
+  "Peter and companions pulling hard on a net so full of fish that the boat tilts, water splashing",
+  "Peter in the boat turning his head toward the shore with wide eyes, a companion pointing at the shore",
+  "Peter wading through shallow water toward the shore in the early morning, cloak wet",
+  "Peter dragging the heavy net full of large fish onto the pebble beach, net intact",
+  "close view of a great pile of large silver fish in an unbroken rope net on the beach, morning sun",
+  "Peter sitting by a small charcoal fire on the beach at sunrise with bread and fish, peaceful sea behind"
+ ]
+}
