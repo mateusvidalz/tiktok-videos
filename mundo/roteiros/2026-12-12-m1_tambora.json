@@ -1,0 +1,359 @@
+{
+ "id": "2026-12-12-m1",
+ "tema": "O ano sem verão (1816) e o vulcão Tambora",
+ "legenda": "O verão que sumiu",
+ "capa_titulo": "O ano em que o verão sumiu",
+ "creditos": "Imagens em domínio público: Wikimedia Commons e NASA",
+ "musica": "../musica/morte_aase.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Em mil oitocentos e dezesseis, nevou no verão. Culpa de um vulcão do outro lado do mundo.",
+   "tela": "Em 1816, nevou no verão. Culpa de um vulcão do outro lado do mundo.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Esse é o Tambora, um vulcão na Indonésia."
+  },
+  {
+   "fala": "Mas como uma montanha apagou o verão de outros continentes?"
+  },
+  {
+   "fala": "Em abril de mil oitocentos e quinze, o Tambora acordou.",
+   "tela": "Em abril de 1815, o Tambora acordou."
+  },
+  {
+   "fala": "No dia dez, veio a maior erupção da história registrada.",
+   "tela": "No dia 10, veio a maior erupção da história registrada."
+  },
+  {
+   "fala": "Em Java, soldados ouviram os estrondos e foram atrás de uma batalha."
+  },
+  {
+   "fala": "A montanha perdeu mais de mil e duzentos metros de altura.",
+   "tela": "A montanha perdeu mais de 1.200 metros de altura."
+  },
+  {
+   "fala": "As cinzas subiram uns quarenta quilômetros.",
+   "tela": "As cinzas subiram uns 40 quilômetros."
+  },
+  {
+   "fala": "A nuvem rodou o planeta e bloqueou parte do sol."
+  },
+  {
+   "fala": "No ano seguinte, o verão não veio."
+  },
+  {
+   "fala": "Nos Estados Unidos, nevou em junho."
+  },
+  {
+   "fala": "No dia quatro de julho, a água congelou nas cisternas.",
+   "tela": "No dia 4 de julho, a água congelou nas cisternas."
+  },
+  {
+   "fala": "Plantações morreram e a comida faltou."
+  },
+  {
+   "fala": "E tem mais. Esse frio ajudou a criar um monstro famoso."
+  },
+  {
+   "fala": "Num junho gelado, a jovem Mary Shelley estava no lago de Genebra."
+  },
+  {
+   "fala": "Presos pela chuva, os amigos liam histórias de fantasmas."
+  },
+  {
+   "fala": "Lord Byron desafiou todos a escrever um conto de terror."
+  },
+  {
+   "fala": "Ali, Mary começou a escrever Frankenstein."
+  },
+  {
+   "fala": "Com a aveia cara, cavalos viraram luxo."
+  },
+  {
+   "fala": "Isso pode ter inspirado Karl Drais a criar a avó da bicicleta."
+  },
+  {
+   "fala": "Um vulcão roubou um verão e deu ao mundo um monstro imortal."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.25,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.48,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 12,
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "id": "2026-12-12-m2",
+ "tema": "Mamutes ainda viviam quando as pirâmides foram construídas",
+ "legenda": "Mamutes viram as pirâmides?",
+ "capa_titulo": "Mamutes viveram na era das pirâmides",
+ "creditos": "Imagens em domínio público: Wikimedia Commons e NASA",
+ "musica": "../musica/gymnopedie1.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Quando os egípcios ergueram as pirâmides, ainda existiam mamutes vivos na Terra.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Sim, mamutes. Os gigantes peludos da Era do Gelo."
+  },
+  {
+   "fala": "Mas onde eles se esconderam esse tempo todo?"
+  },
+  {
+   "fala": "A Grande Pirâmide de Gizé ficou pronta por volta de dois mil quinhentos e sessenta antes de Cristo.",
+   "tela": "A Grande Pirâmide de Gizé ficou pronta por volta de 2560 a.C."
+  },
+  {
+   "fala": "Ou seja, há uns quatro mil e quinhentos anos.",
+   "tela": "Ou seja, há uns 4.500 anos."
+  },
+  {
+   "fala": "Na maior parte do mundo, os mamutes já tinham sumido."
+  },
+  {
+   "fala": "Tinham o tamanho de um elefante africano e pelo em duas camadas."
+  },
+  {
+   "fala": "Mas um pequeno grupo ficou preso num lugar improvável."
+  },
+  {
+   "fala": "Há uns dez mil anos, o gelo derreteu e o mar subiu.",
+   "tela": "Há uns 10 mil anos, o gelo derreteu e o mar subiu."
+  },
+  {
+   "fala": "Um pedaço de terra virou ilha, com mamutes em cima."
+  },
+  {
+   "fala": "Talvez só oito deles."
+  },
+  {
+   "fala": "Lá, viraram algumas centenas."
+  },
+  {
+   "fala": "E sobreviveram por mais seis mil anos.",
+   "tela": "E sobreviveram por mais 6 mil anos."
+  },
+  {
+   "fala": "Os últimos sumiram há cerca de quatro mil anos.",
+   "tela": "Os últimos sumiram há cerca de 4 mil anos."
+  },
+  {
+   "fala": "Séculos depois de a pirâmide estar pronta."
+  },
+  {
+   "fala": "E tem mais. Cleópatra viveu mais perto da viagem à Lua do que da construção dessa pirâmide."
+  },
+  {
+   "fala": "Ela nasceu uns dois mil e quinhentos anos depois da obra.",
+   "tela": "Ela nasceu uns 2.500 anos depois da obra."
+  },
+  {
+   "fala": "E morreu menos de dois mil anos antes da Apollo onze.",
+   "tela": "E morreu menos de 2 mil anos antes da Apollo 11."
+  },
+  {
+   "fala": "E o esconderijo dos mamutes?"
+  },
+  {
+   "fala": "A Ilha Wrangel, no Oceano Ártico, perto da Sibéria."
+  },
+  {
+   "fala": "Enquanto faraós empilhavam pedras, mamutes ainda pisavam a neve."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "16.jpg",
+   "frase": 0,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 1,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 3,
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 11,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 15,
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 20,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  }
+ ]
+}

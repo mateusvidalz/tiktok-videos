@@ -10,8 +10,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 4 | Polvos têm três corações e sangue azul | animais | POSTADO 2026-12-10 |
 | 5 | A origem da palavra "robô" (Karel Čapek, 1920) | palavras | POSTADO 2026-12-11 |
 | 6 | A Pedra de Roseta e como decifraram os hieróglifos | história | POSTADO 2026-12-11 |
-| 7 | O ano sem verão (1816) e o vulcão Tambora | ciência, história | PENDENTE |
-| 8 | Mamutes ainda viviam quando as pirâmides foram construídas | animais, história | PENDENTE |
+| 7 | O ano sem verão (1816) e o vulcão Tambora | ciência, história | POSTADO 2026-12-12 |
+| 8 | Mamutes ainda viviam quando as pirâmides foram construídas | animais, história | POSTADO 2026-12-12 |
 | 9 | Como se faz vidro: de areia a janela | objetos | PENDENTE |
 | 10 | A Guerra Anglo-Zanzibar, a mais curta da história | guerras | PENDENTE |
 | 11 | Krakatoa (1883), o som mais alto já registrado | ciência | PENDENTE |
