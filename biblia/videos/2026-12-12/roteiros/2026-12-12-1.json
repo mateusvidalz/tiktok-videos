@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-12-1",
+ "legenda": "A Torre de Babel",
+ "hook": "por que a humanidade\nparou de se entender?",
+ "personagem": "the master builder, a strong middle-aged Mesopotamian man with a short dark curly beard, ochre knee-length tunic, terracotta headband, leather sandals",
+ "end_ref": "Gênesis 11:1-9",
+ "capa_titulo": "A torre que queria tocar o céu",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia existe uma torre que fez a humanidade parar de se entender?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "É a Torre de Babel, em Gênesis, capítulo onze.",
+   "tela": "É a Torre de Babel, em Gênesis, capítulo 11."
+  },
+  {
+   "fala": "E o detalhe mais curioso quase ninguém percebe. Fica até o fim."
+  },
+  {
+   "fala": "Depois do dilúvio, toda a terra falava uma mesma língua."
+  },
+  {
+   "fala": "Os homens chegaram a um vale na terra de Sinar e ali ficaram."
+  },
+  {
+   "fala": "Fizeram tijolos queimados no fogo e usaram betume no lugar de cal."
+  },
+  {
+   "fala": "E decidiram construir uma cidade e uma torre cujo cume tocasse os céus."
+  },
+  {
+   "fala": "Queriam fazer um nome e não ser espalhados."
+  },
+  {
+   "fala": "Em Gênesis, capítulo onze, está escrito:",
+   "tela": "Em Gênesis, capítulo 11, está escrito:"
+  },
+  {
+   "fala": "Eia, desçamos e confundamos ali a sua língua, para que não entenda um a língua do outro.",
+   "tipo": "verso",
+   "verso": "Eia, desçamos e confundamos ali a sua língua, para que não entenda um a língua do outro.",
+   "ref": "Gênesis 11:7"
+  },
+  {
+   "fala": "A obra parou, e o povo foi espalhado por toda a terra."
+  },
+  {
+   "fala": "Por isso o lugar se chamou Babel."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Eles queriam uma torre tão alta que chegasse até o céu."
+  },
+  {
+   "fala": "Mas o texto diz que o Senhor desceu para ver a cidade e a torre."
+  },
+  {
+   "fala": "A torre que queria alcançar o céu, e Deus ainda precisou descer para olhar."
+  },
+  {
+   "fala": "Toda vez que você ouve outro idioma, está ouvindo um eco de Babel."
+  }
+ ],
+ "cenas": [
+  "the master builder standing large in the foreground looking up in awe at a colossal spiral ziggurat tower of baked brick rising into swirling golden clouds, tiny workers on its ramps, dramatic sunset light",
+  "the master builder leading families with camels and donkeys across a wide green river valley at dawn",
+  "the master builder kneeling beside rows of mud bricks drying in the sun, shaping clay with his hands, the flat plain of Shinar behind",
+  "the master builder watching workers fire bricks in a glowing clay kiln at dusk, warm orange glow and smoke",
+  "the master builder spreading dark bitumen between bricks with a wooden trowel on a rising wall",
+  "the master builder pointing up toward the sky with a determined look, the half-built tower behind him reaching the clouds",
+  "workers on wooden scaffolding high on the unfinished tower among the clouds, the wide plain far below",
+  "soft rays of golden light descending from parted clouds onto the tower and the city at twilight",
+  "two builders facing each other with puzzled confused expressions and open hands, the master builder between them scratching his head",
+  "the abandoned unfinished tower with empty wooden scaffolding and tools left on the ground, quiet evening",
+  "families departing in different directions across the plain with donkeys and carts, the lonely tower in the distance",
+  "the master builder on a hilltop looking back at the distant abandoned tower under a starry night sky"
+ ]
+}

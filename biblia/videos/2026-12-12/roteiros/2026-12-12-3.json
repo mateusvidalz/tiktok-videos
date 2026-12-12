@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-12-3",
+ "legenda": "Jacó lutou com Deus",
+ "hook": "quem lutou com Deus\na noite inteira?",
+ "personagem": "Jacob, a middle-aged man with a dark brown beard streaked with grey, brown wool tunic, ochre striped mantle, leather sandals; the mysterious wrestler is a tall man in a plain white robe whose face is hidden in soft glowing light",
+ "end_ref": "Gênesis 32:22-32",
+ "capa_titulo": "Jacó lutou com Deus",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um homem lutou com Deus a noite inteira?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dele era Jacó, e a história está em Gênesis, capítulo trinta e dois.",
+   "tela": "O nome dele era Jacó, e a história está em Gênesis, capítulo 32."
+  },
+  {
+   "fala": "Dessa luta ele saiu com duas marcas que nunca mais perdeu. Fica até o fim."
+  },
+  {
+   "fala": "Jacó voltava para casa com medo do irmão, Esaú."
+  },
+  {
+   "fala": "À noite, passou a família pelo vau de Jaboque e ficou sozinho."
+  },
+  {
+   "fala": "Então um homem apareceu e lutou com ele até o amanhecer."
+  },
+  {
+   "fala": "Vendo que não prevalecia, o homem tocou a juntura da coxa de Jacó."
+  },
+  {
+   "fala": "E a coxa se deslocou."
+  },
+  {
+   "fala": "Mesmo ferido, Jacó não soltou."
+  },
+  {
+   "fala": "Em Gênesis, capítulo trinta e dois, está escrito:",
+   "tela": "Em Gênesis, capítulo 32, está escrito:"
+  },
+  {
+   "fala": "Deixa-me ir, porque já a alva subiu. Porém ele disse: Não te deixarei ir, se não me abençoares.",
+   "tipo": "verso",
+   "verso": "E disse: Deixa-me ir, porque já a alva subiu. Porém ele disse: Não te deixarei ir, se não me abençoares.",
+   "ref": "Gênesis 32:26"
+  },
+  {
+   "fala": "A primeira marca: um nome novo. Jacó virou Israel."
+  },
+  {
+   "fala": "Porque, como príncipe, lutou com Deus e com os homens, e prevaleceu."
+  },
+  {
+   "fala": "Ele chamou o lugar de Peniel, dizendo: tenho visto a Deus face a face."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "A segunda marca ficou no corpo. Ele saiu mancando da coxa."
+  },
+  {
+   "fala": "Por isso, diz o texto, os filhos de Israel não comem o nervo encolhido da coxa."
+  },
+  {
+   "fala": "Um povo inteiro ganhou o nome de uma noite de luta."
+  }
+ ],
+ "cenas": [
+  "Jacob wrestling a tall man in a glowing white robe at night beside a river, both gripping each other's shoulders, moonlight and stars, dramatic",
+  "Jacob with his flocks, camels and family on a journey through rocky hills, worried expression",
+  "Jacob alone at night beside the shallow ford of the river Jabbok, a small campfire, his family's tents across the water",
+  "the mysterious tall figure in white robes approaching Jacob in the dark, soft glowing light",
+  "Jacob and the figure grappling with arms locked, dust rising under the moon",
+  "the figure touching Jacob's hip as Jacob drops to one knee, grimacing",
+  "Jacob holding onto the figure tightly as the first light of dawn appears on the horizon",
+  "the glowing figure placing a hand of blessing on Jacob's head at sunrise",
+  "Jacob kneeling in awe by the river at sunrise, face lifted, golden rays",
+  "Jacob piling a small heap of stones at the place called Peniel at sunrise",
+  "Jacob limping with a wooden staff across the river at sunrise, his family waiting ahead",
+  "Jacob standing on a hill at dawn looking over the tents of his large family and flocks in the valley"
+ ]
+}
