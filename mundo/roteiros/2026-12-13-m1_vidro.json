@@ -1,0 +1,313 @@
+{
+ "id": "2026-12-13-m1",
+ "tema": "Como se faz vidro: de areia a janela",
+ "legenda": "Janela já foi areia",
+ "capa_titulo": "Como areia vira vidro",
+ "creditos": "Imagens em domínio público: Wikimedia Commons, The Met e NASA",
+ "musica": "../musica/hebrides.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "A janela da sua casa já foi areia.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "E tem um segredo: por que o vidro da janela é tão perfeitamente liso?"
+  },
+  {
+   "fala": "A areia é feita de quartzo, um mineral chamado sílica."
+  },
+  {
+   "fala": "Para derreter, ela precisa de uns mil e setecentos graus.",
+   "tela": "Para derreter, ela precisa de uns 1.700 °C."
+  },
+  {
+   "fala": "Então alguém descobriu um truque: misturar soda."
+  },
+  {
+   "fala": "Com ela, a areia derrete perto dos mil graus.",
+   "tela": "Com ela, a areia derrete perto dos 1.000 °C."
+  },
+  {
+   "fala": "E um pouco de calcário deixa o vidro firme."
+  },
+  {
+   "fala": "O primeiro vidro de verdade surgiu provavelmente no Oriente Médio, talvez na Mesopotâmia, há pelo menos quatro mil anos.",
+   "tela": "O primeiro vidro de verdade surgiu provavelmente no Oriente Médio, talvez na Mesopotâmia, há pelo menos 4 mil anos."
+  },
+  {
+   "fala": "O romano Plínio contou uma lenda: marinheiros fenícios acenderam uma fogueira na praia."
+  },
+  {
+   "fala": "Apoiaram a panela em blocos de natrão, um tipo de soda natural."
+  },
+  {
+   "fala": "E a areia embaixo do fogo virou vidro."
+  },
+  {
+   "fala": "Lá pelo século primeiro antes de Cristo, perto do atual Líbano, surgiu o vidro soprado.",
+   "tela": "Lá pelo século 1 a.C., perto do atual Líbano, surgiu o vidro soprado."
+  },
+  {
+   "fala": "Um tubo, um sopro, e o vidro virou coisa barata."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Vidro é duro como pedra, mas seus átomos são bagunçados como os de um líquido."
+  },
+  {
+   "fala": "E o segredo da janela lisa? Em mil novecentos e cinquenta e nove, o britânico Alastair Pilkington mostrou o truque.",
+   "tela": "E o segredo da janela lisa? Em 1959, o britânico Alastair Pilkington mostrou o truque."
+  },
+  {
+   "fala": "Derramar vidro derretido sobre um banho de estanho líquido."
+  },
+  {
+   "fala": "O vidro flutua, fica plano sozinho e vira a janela que você vê agora."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "13.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 5,
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 9,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 12,
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 15,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}

@@ -12,8 +12,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 6 | A Pedra de Roseta e como decifraram os hieróglifos | história | POSTADO 2026-12-11 |
 | 7 | O ano sem verão (1816) e o vulcão Tambora | ciência, história | POSTADO 2026-12-12 |
 | 8 | Mamutes ainda viviam quando as pirâmides foram construídas | animais, história | POSTADO 2026-12-12 |
-| 9 | Como se faz vidro: de areia a janela | objetos | PENDENTE |
-| 10 | A Guerra Anglo-Zanzibar, a mais curta da história | guerras | PENDENTE |
+| 9 | Como se faz vidro: de areia a janela | objetos | POSTADO 2026-12-13 |
+| 10 | A Guerra Anglo-Zanzibar, a mais curta da história | guerras | POSTADO 2026-12-13 |
 | 11 | Krakatoa (1883), o som mais alto já registrado | ciência | PENDENTE |
 | 12 | A Estátua da Liberdade já foi cor de cobre | objetos, química | PENDENTE |
 | 13 | Megalossauro, o primeiro dinossauro a ganhar nome (1824) | dinossauros | PENDENTE |

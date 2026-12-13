@@ -1,0 +1,373 @@
+{
+ "id": "2026-12-13-m2",
+ "tema": "A Guerra Anglo-Zanzibar, a mais curta da história",
+ "legenda": "Guerra de 38 minutos",
+ "capa_titulo": "A guerra que durou 38 minutos",
+ "creditos": "Imagens em domínio público: Wikimedia Commons",
+ "musica": "../musica/libertybell.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Em mil oitocentos e noventa e seis, uma guerra inteira durou trinta e oito minutos.",
+   "tela": "Em 1896, uma guerra inteira durou 38 minutos.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Britânicos contra Zanzibar, uma ilha na costa da África."
+  },
+  {
+   "fala": "E o sultão que começou tudo? Sumiu no meio dela."
+  },
+  {
+   "fala": "Em agosto daquele ano, o sultão de Zanzibar morreu de repente."
+  },
+  {
+   "fala": "Em poucas horas, o primo dele, Khalid, tomou o palácio."
+  },
+  {
+   "fala": "Os britânicos não aprovaram e mandaram cinco navios de guerra."
+  },
+  {
+   "fala": "O ultimato: sair do palácio até as nove da manhã.",
+   "tela": "O ultimato: sair do palácio até as 9h da manhã."
+  },
+  {
+   "fala": "Às oito, Khalid respondeu que não ia baixar a bandeira.",
+   "tela": "Às 8h, Khalid respondeu que não ia baixar a bandeira."
+  },
+  {
+   "fala": "E que duvidava que os britânicos fossem atirar."
+  },
+  {
+   "fala": "Às nove em ponto, eles atiraram.",
+   "tela": "Às 9h em ponto, eles atiraram."
+  },
+  {
+   "fala": "Dois minutos depois, a artilharia do palácio estava quase toda destruída.",
+   "tela": "2 minutos depois, a artilharia do palácio estava quase toda destruída."
+  },
+  {
+   "fala": "E Khalid já tinha escapado por uma saída dos fundos."
+  },
+  {
+   "fala": "Às nove e quarenta, a bandeira do palácio desceu.",
+   "tela": "Às 9h40, a bandeira do palácio desceu."
+  },
+  {
+   "fala": "Fim da guerra. Trinta e oito minutos.",
+   "tela": "Fim da guerra. 38 minutos."
+  },
+  {
+   "fala": "Do lado britânico, um único marinheiro ferido."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Khalid se escondeu no consulado da Alemanha."
+  },
+  {
+   "fala": "Semanas depois, a marinha alemã tirou ele de lá escondido."
+  },
+  {
+   "fala": "Os britânicos só o capturaram vinte anos depois, em mil novecentos e dezesseis.",
+   "tela": "Os britânicos só o capturaram 20 anos depois, em 1916."
+  },
+  {
+   "fala": "E o mandaram para Santa Helena, a ilha do exílio de Napoleão."
+  },
+  {
+   "fala": "A guerra mais curta da história durou menos que uma aula de escola."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 10,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 11,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 13,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 16,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  }
+ ]
+}
