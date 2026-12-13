@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-13-3",
+ "legenda": "Pai aos cem anos",
+ "hook": "um homem foi pai\naos cem anos?",
+ "personagem": "Abraham, a very old man with a long flowing white beard and white hair, sand-coloured robe, olive-green mantle with ochre trim, wooden staff",
+ "end_ref": "Gênesis 21:1-7",
+ "capa_titulo": "Abraão foi pai aos cem anos",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um homem foi pai aos cem anos?",
+   "tela": "Você sabia que na Bíblia um homem foi pai aos 100 anos?",
+   "tipo": "hook",
+   "destaque": "100 anos"
+  },
+  {
+   "fala": "O nome dele era Abraão, e a história está em Gênesis, capítulo vinte e um.",
+   "tela": "O nome dele era Abraão, e a história está em Gênesis, capítulo 21."
+  },
+  {
+   "fala": "E esse nem foi o último filho dele. Fica até o fim."
+  },
+  {
+   "fala": "Deus levou Abraão para fora, numa noite."
+  },
+  {
+   "fala": "Mandou que ele contasse as estrelas do céu."
+  },
+  {
+   "fala": "E disse: Assim será a tua descendência."
+  },
+  {
+   "fala": "Mas os anos passavam e o filho não vinha."
+  },
+  {
+   "fala": "Quando saiu de Harã, ele tinha setenta e cinco anos.",
+   "tela": "Quando saiu de Harã, ele tinha 75 anos.",
+   "destaque": "75 anos"
+  },
+  {
+   "fala": "Deus mudou o nome dele de Abrão para Abraão, pai de muitas nações."
+  },
+  {
+   "fala": "Quando ouviu de novo a promessa, caiu com o rosto em terra e riu."
+  },
+  {
+   "fala": "Pensou: a um homem de cem anos há de nascer um filho?",
+   "tela": "Pensou: a um homem de 100 anos há de nascer um filho?"
+  },
+  {
+   "fala": "Mas Deus cumpriu a palavra."
+  },
+  {
+   "fala": "Em Gênesis, capítulo vinte e um, está escrito:",
+   "tela": "Em Gênesis, capítulo 21, está escrito:"
+  },
+  {
+   "fala": "E era Abraão da idade de cem anos, quando lhe nasceu Isaque seu filho.",
+   "tipo": "verso",
+   "verso": "E era Abraão da idade de cem anos, quando lhe nasceu Isaque seu filho.",
+   "ref": "Gênesis 21:5"
+  },
+  {
+   "fala": "Foram vinte e cinco anos de espera.",
+   "tela": "Foram 25 anos de espera.",
+   "destaque": "25 anos"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Depois, Abraão tomou outra mulher, chamada Quetura."
+  },
+  {
+   "fala": "Com ela, teve mais seis filhos.",
+   "tela": "Com ela, teve mais 6 filhos.",
+   "destaque": "6 filhos"
+  },
+  {
+   "fala": "E viveu cento e setenta e cinco anos.",
+   "tela": "E viveu 175 anos.",
+   "destaque": "175 anos"
+  },
+  {
+   "fala": "A promessa demorou, mas não falhou."
+  },
+  {
+   "fala": "Comenta aqui se você já conhecia essa história.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "very old Abraham standing on a desert hill at night with arms raised toward a sky full of countless bright stars, majestic and luminous",
+  "very old Abraham smiling with a newborn baby in his arms in front of a tent, warm golden light",
+  "Abraham, younger with a grey beard, leading a caravan of camels, sheep and family away from a walled town toward the desert",
+  "Abraham walking alone outside his tent at night, looking up at the starry sky in wonder",
+  "Abraham sitting at his tent entrance at sunset, looking at the empty horizon, waiting, sheep resting nearby",
+  "Abraham kneeling with his face to the ground on a sandy hillside, a soft golden light from heaven above",
+  "Abraham sitting on the ground and laughing in disbelief, hands on his knees, under an oak tree",
+  "very old Sarah and very old Abraham together at the tent, Sarah holding a baby wrapped in cream cloth",
+  "very old Abraham lifting the baby gently toward the sky in joy, desert sunrise",
+  "a boy Isaac playing near the tents while very old Abraham watches proudly leaning on his staff",
+  "very old Abraham at a peaceful camp with many tents, several young sons and flocks around him",
+  "very old Abraham resting peacefully under a great oak tree at sunset, looking at the stars beginning to appear"
+ ]
+}

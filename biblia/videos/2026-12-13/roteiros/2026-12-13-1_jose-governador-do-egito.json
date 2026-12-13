@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-13-1",
+ "legenda": "José governador do Egito",
+ "hook": "um escravo virou\ngovernador do Egito?",
+ "personagem": "Joseph, a young Hebrew man with short dark curly hair and a short dark beard, wearing a long tunic of many colours with ochre, terracotta and dusty blue stripes; later in Egypt he wears white fine linen robes and a gold collar necklace",
+ "end_ref": "Gênesis 37 a 41",
+ "capa_titulo": "De escravo a governador do Egito",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um escravo virou governador do Egito?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dele era José, e a história está em Gênesis, capítulo quarenta e um.",
+   "tela": "O nome dele era José, e a história está em Gênesis, capítulo 41."
+  },
+  {
+   "fala": "E o tempo que isso levou vai te surpreender. Fica até o fim."
+  },
+  {
+   "fala": "José era o filho amado de Jacó."
+  },
+  {
+   "fala": "O pai fez para ele uma túnica de várias cores."
+  },
+  {
+   "fala": "Com inveja, os irmãos jogaram José numa cova."
+  },
+  {
+   "fala": "Depois, venderam o próprio irmão por vinte moedas de prata.",
+   "tela": "Depois, venderam o próprio irmão por 20 moedas de prata.",
+   "destaque": "20 moedas de prata"
+  },
+  {
+   "fala": "No Egito, ele virou escravo na casa de Potifar."
+  },
+  {
+   "fala": "Foi acusado injustamente e acabou na prisão."
+  },
+  {
+   "fala": "Anos depois, Faraó teve sonhos que ninguém sabia explicar."
+  },
+  {
+   "fala": "José explicou: sete anos de fartura e sete anos de fome.",
+   "tela": "José explicou: 7 anos de fartura e 7 anos de fome."
+  },
+  {
+   "fala": "Em Gênesis, capítulo quarenta e um, está escrito:",
+   "tela": "Em Gênesis, capítulo 41, está escrito:"
+  },
+  {
+   "fala": "Disse mais Faraó a José: Vês aqui te tenho posto sobre toda a terra do Egito.",
+   "tipo": "verso",
+   "verso": "Disse mais Faraó a José: Vês aqui te tenho posto sobre toda a terra do Egito.",
+   "ref": "Gênesis 41:41"
+  },
+  {
+   "fala": "Faraó pôs o seu anel na mão de José e um colar de ouro no seu pescoço."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Quando foi vendido, José tinha dezessete anos.",
+   "tela": "Quando foi vendido, José tinha 17 anos.",
+   "destaque": "17 anos"
+  },
+  {
+   "fala": "Quando ficou diante de Faraó, tinha trinta.",
+   "tela": "Quando ficou diante de Faraó, tinha 30.",
+   "destaque": "30 anos"
+  },
+  {
+   "fala": "Foram cerca de treze anos entre a cova e o palácio.",
+   "tela": "Foram cerca de 13 anos entre a cova e o palácio.",
+   "destaque": "13 anos"
+  },
+  {
+   "fala": "Faraó ainda lhe deu um nome novo: Zafenate-Panéia."
+  },
+  {
+   "fala": "O menino vendido pelos irmãos virou o homem que alimentou o Egito na fome."
+  }
+ ],
+ "cenas": [
+  "Joseph in white linen robes and a gold collar standing tall in a grand Egyptian palace hall with tall painted columns, golden light, dramatic and majestic",
+  "young Joseph in his colourful striped tunic among sheep on green hills near Canaan, his old father Jacob smiling beside him",
+  "old Jacob placing the colourful striped tunic on young Joseph's shoulders inside a tent",
+  "Joseph's jealous older brothers whispering together in a group, frowning, watching him from a distance in the fields",
+  "the brothers lowering Joseph into a dry empty stone pit in the desert, seen from above, Joseph looking up",
+  "a camel caravan of traders crossing the desert, Joseph walking with them, a brother holding a small pouch of silver coins",
+  "Joseph working as a servant in the courtyard of a rich Egyptian house, carrying a water jar, palm trees",
+  "Joseph sitting sadly in a dim stone prison cell lit by a small high window, a few other prisoners nearby",
+  "Pharaoh asleep in a royal bed dreaming, above him seven fat cows and seven thin cows by the Nile river in a soft dream cloud",
+  "Joseph standing before Pharaoh on his throne, explaining with open hands, courtiers watching",
+  "Pharaoh placing his ring on Joseph's hand in the palace, warm golden light",
+  "Joseph in white linen opening full granaries of wheat to crowds of people, sunlit storehouses"
+ ]
+}
