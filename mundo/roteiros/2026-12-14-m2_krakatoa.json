@@ -1,0 +1,337 @@
+{
+ "id": "2026-12-14-m2",
+ "tema": "Krakatoa (1883), o som mais alto já registrado",
+ "legenda": "O som mais alto",
+ "capa_titulo": "O som que deu a volta na Terra",
+ "creditos": "Imagens em domínio público: Wikimedia Commons e NASA Image Library",
+ "musica": "../musica/morte_aase.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Em mil oitocentos e oitenta e três, um vulcão fez o som mais alto já registrado.",
+   "tela": "Em 1883, um vulcão fez o som mais alto já registrado.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Era o Krakatoa, uma ilha entre Java e Sumatra, na Indonésia."
+  },
+  {
+   "fala": "Até onde vai um som tão forte? Guarda essa pergunta."
+  },
+  {
+   "fala": "Em vinte e sete de agosto, às dez e dois da manhã, a ilha explodiu.",
+   "tela": "Em 27 de agosto, às 10h02 da manhã, a ilha explodiu."
+  },
+  {
+   "fala": "Mais de setenta por cento dela sumiu do mapa.",
+   "tela": "Mais de 70% dela sumiu do mapa."
+  },
+  {
+   "fala": "Os tsunamis depois mataram mais de trinta e seis mil pessoas.",
+   "tela": "Os tsunamis depois mataram mais de 36 mil pessoas."
+  },
+  {
+   "fala": "Um navio britânico estava a sessenta e quatro quilômetros.",
+   "tela": "Um navio britânico estava a 64 km."
+  },
+  {
+   "fala": "O capitão anotou: mais da metade da tripulação teve os tímpanos estourados."
+  },
+  {
+   "fala": "Na ilha Rodrigues, no Oceano Índico, ouviram um estrondo."
+  },
+  {
+   "fala": "Parecia o rugido de canhões distantes."
+  },
+  {
+   "fala": "Só que Rodrigues fica a quatro mil e oitocentos quilômetros do vulcão.",
+   "tela": "Só que Rodrigues fica a 4.800 km do vulcão."
+  },
+  {
+   "fala": "A resposta é ainda mais estranha."
+  },
+  {
+   "fala": "A onda de pressão não parou por aí."
+  },
+  {
+   "fala": "Barômetros do mundo todo registraram a onda passar sete vezes, em cinco dias.",
+   "tela": "Barômetros do mundo todo registraram a onda passar 7 vezes, em 5 dias."
+  },
+  {
+   "fala": "Ela deu a volta na Terra mais de três vezes.",
+   "tela": "Ela deu a volta na Terra mais de 3 vezes."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "As cinzas tingiram o céu por meses."
+  },
+  {
+   "fala": "Os pores do sol ficaram tão vermelhos que, em Nova York, bombeiros saíram achando que era incêndio."
+  },
+  {
+   "fala": "E onde a ilha sumiu, nasceu um vulcão novo."
+  },
+  {
+   "fala": "Anak Krakatoa, o filho do Krakatoa."
+  },
+  {
+   "fala": "E ele continua acordado até hoje."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.6,
+    0.8
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 3,
+   "focus": [
+    0.35,
+    0.8
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 7,
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 8,
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 11,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 12,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 18,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}

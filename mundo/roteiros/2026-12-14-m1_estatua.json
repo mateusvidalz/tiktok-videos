@@ -1,0 +1,345 @@
+{
+ "id": "2026-12-14-m1",
+ "tema": "A Estátua da Liberdade já foi cor de cobre",
+ "legenda": "Ela já foi marrom",
+ "capa_titulo": "A Estátua da Liberdade não nasceu verde",
+ "creditos": "Imagens em domínio público: Wikimedia Commons, Library of Congress e New York Public Library",
+ "musica": "../musica/gymnopedie1.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "A Estátua da Liberdade nem sempre foi verde: ela nasceu cor de moeda nova.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Inaugurada em mil oitocentos e oitenta e seis, ela brilhava num marrom avermelhado.",
+   "tela": "Inaugurada em 1886, ela brilhava num marrom avermelhado."
+  },
+  {
+   "fala": "Então por que ela ficou verde? Guarda essa pergunta."
+  },
+  {
+   "fala": "Ela foi um presente da França para os Estados Unidos."
+  },
+  {
+   "fala": "Por dentro, um esqueleto de ferro projetado por Gustave Eiffel."
+  },
+  {
+   "fala": "Por fora, trezentas placas de cobre, finas como duas moedas.",
+   "tela": "Por fora, 300 placas de cobre, finas como duas moedas."
+  },
+  {
+   "fala": "E o cobre não fica parado."
+  },
+  {
+   "fala": "Com a chuva e o ar salgado de Nova York, ele começa a reagir."
+  },
+  {
+   "fala": "Oxigênio, água e gases do ar criam uma camada nova sobre o metal."
+  },
+  {
+   "fala": "Em mil novecentos e três, surgiram as primeiras manchas verdes.",
+   "tela": "Em 1903, surgiram as primeiras manchas verdes."
+  },
+  {
+   "fala": "Em mil novecentos e dez, estava metade cobre, metade verde-azulada.",
+   "tela": "Em 1910, estava metade cobre, metade verde-azulada."
+  },
+  {
+   "fala": "Lá por mil novecentos e vinte, a transformação estava completa.",
+   "tela": "Lá por 1920, a transformação estava completa."
+  },
+  {
+   "fala": "Essa camada verde tem nome: pátina."
+  },
+  {
+   "fala": "E aqui está a resposta: ela não estraga a estátua, protege."
+  },
+  {
+   "fala": "A pátina funciona como uma armadura contra a corrosão."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Em mil novecentos e seis, muita gente achou o verde feio.",
+   "tela": "Em 1906, muita gente achou o verde feio."
+  },
+  {
+   "fala": "O Congresso americano chegou a reservar sessenta e dois mil dólares para pintá-la.",
+   "tela": "O Congresso americano chegou a reservar US$ 62 mil para pintá-la."
+  },
+  {
+   "fala": "O povo chamou a ideia de sacrilégio, e o plano foi abandonado."
+  },
+  {
+   "fala": "Ou seja: o verde mais famoso do mundo é só cobre que envelheceu bem."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "03.jpg",
+   "frase": 0,
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 2,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 11,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 12,
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 15,
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  }
+ ]
+}

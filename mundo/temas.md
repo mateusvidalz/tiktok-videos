@@ -14,8 +14,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 8 | Mamutes ainda viviam quando as pirâmides foram construídas | animais, história | POSTADO 2026-12-12 |
 | 9 | Como se faz vidro: de areia a janela | objetos | POSTADO 2026-12-13 |
 | 10 | A Guerra Anglo-Zanzibar, a mais curta da história | guerras | POSTADO 2026-12-13 |
-| 11 | Krakatoa (1883), o som mais alto já registrado | ciência | PENDENTE |
-| 12 | A Estátua da Liberdade já foi cor de cobre | objetos, química | PENDENTE |
+| 11 | Krakatoa (1883), o som mais alto já registrado | ciência | POSTADO 2026-12-14 |
+| 12 | A Estátua da Liberdade já foi cor de cobre | objetos, química | POSTADO 2026-12-14 |
 | 13 | Megalossauro, o primeiro dinossauro a ganhar nome (1824) | dinossauros | PENDENTE |
 | 14 | O Tratado de Kadesh, o acordo de paz mais antigo conhecido | pactos, antiguidade | PENDENTE |
 | 15 | Marie Curie e os cadernos que ainda são radioativos | ciência | PENDENTE |
