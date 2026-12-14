@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-14-1",
+ "legenda": "Por que o arco-íris",
+ "hook": "existe um motivo para\no arco-íris aparecer?",
+ "personagem": "Noah, an old man about 600 years old with a long flowing white beard and long white hair, wearing a simple sand-beige wool robe with a terracotta sash and a brown cloak",
+ "end_ref": "Gênesis 9:8-17",
+ "capa_titulo": "A promessa escondida no arco-íris",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia existe um motivo para o arco-íris aparecer no céu?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Essa história está em Gênesis, capítulo nove, logo depois do dilúvio de Noé.",
+   "tela": "Essa história está em Gênesis, capítulo 9, logo depois do dilúvio de Noé."
+  },
+  {
+   "fala": "E o detalhe mais bonito fica para o final."
+  },
+  {
+   "fala": "Noé saiu da arca com a família e os animais."
+  },
+  {
+   "fala": "Ele construiu um altar e adorou a Deus."
+  },
+  {
+   "fala": "Então Deus fez uma promessa a Noé."
+  },
+  {
+   "fala": "Nunca mais as águas viriam como dilúvio para destruir toda a vida."
+  },
+  {
+   "fala": "E Deus escolheu um sinal para essa promessa."
+  },
+  {
+   "fala": "Em Gênesis, capítulo nove, está escrito:",
+   "tela": "Em Gênesis, capítulo 9, está escrito:"
+  },
+  {
+   "fala": "O meu arco tenho posto nas nuvens; este será por sinal da aliança entre mim e a terra.",
+   "tipo": "verso",
+   "verso": "O meu arco tenho posto nas nuvens; este será por sinal da aliança entre mim e a terra.",
+   "ref": "Gênesis 9:13"
+  },
+  {
+   "fala": "Ou seja, cada arco-íris lembra uma aliança."
+  },
+  {
+   "fala": "E essa aliança não foi feita só com as pessoas."
+  },
+  {
+   "fala": "Foi com toda alma vivente: as aves, o gado e os animais da terra."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "No versículo dezesseis, Deus diz que Ele mesmo vai olhar o arco.",
+   "tela": "No versículo 16, Deus diz que Ele mesmo vai olhar o arco.",
+   "destaque": "Gênesis 9:16"
+  },
+  {
+   "fala": "E diz: eu o verei, para me lembrar da aliança eterna."
+  },
+  {
+   "fala": "O arco-íris não é só um sinal para nós olharmos."
+  },
+  {
+   "fala": "Na Bíblia, é o próprio Deus olhando para a sua promessa."
+  },
+  {
+   "fala": "Da próxima vez que ver um arco-íris, lembra disso."
+  },
+  {
+   "fala": "Comenta aqui se você já conhecia essa história.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "a huge vivid rainbow arching across a dramatic sky over green hills after the flood, Noah small but clear in the foreground raising his hands in awe, the great wooden ark resting on a mountain behind",
+  "Noah and his family stepping out of the large wooden ark onto a rocky mountain slope, pairs of animals walking down beside them",
+  "elephants, giraffes, lions, sheep and birds leaving the ark and spreading over fresh green valleys",
+  "the land drying under soft morning light, puddles and fresh grass, Noah walking with a staff",
+  "Noah kneeling and praying beside a simple stone altar on a hillside, smoke rising gently to the sky",
+  "Noah looking up at soft golden light breaking through grey clouds, peaceful expression",
+  "close view of Noah with dark rain clouds parting behind him and sunlight streaming down",
+  "a bright rainbow forming in the clouds above Noah, who points upward smiling",
+  "doves, sparrows, cattle and deer gathered on a meadow under a rainbow, Noah standing among them",
+  "Noah with his wife and three sons and their wives on a hill watching the rainbow together",
+  "Noah sitting peacefully on a rock at sunset looking at a faint rainbow over a valley of olive trees",
+  "a gentle rainbow over an ancient village of clay houses and fields, Noah walking home with a staff"
+ ]
+}

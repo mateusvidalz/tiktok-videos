@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-14-2",
+ "legenda": "A harpa de Davi",
+ "hook": "a música de Davi\nacalmava o rei Saul?",
+ "personagem": "young David, a teenage shepherd boy with short reddish-brown curly hair, no beard, wearing a simple sage-green tunic with a brown leather belt, holding a small wooden harp (lyre)",
+ "end_ref": "1 Samuel 16:14-23; 18:10-11",
+ "capa_titulo": "A harpa que acalmava um rei",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia a música de um jovem pastor acalmava um rei?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O pastor era Davi, e o rei era Saul.",
+   "tela": "O pastor era Davi, e o rei era Saul."
+  },
+  {
+   "fala": "A história está em Primeiro Samuel, capítulo dezesseis.",
+   "tela": "A história está em 1 Samuel, capítulo 16."
+  },
+  {
+   "fala": "E o que aconteceu depois vai te surpreender. Fica até o fim."
+  },
+  {
+   "fala": "O rei Saul vivia atormentado e não tinha paz."
+  },
+  {
+   "fala": "Os servos tiveram uma ideia."
+  },
+  {
+   "fala": "Buscar um homem que soubesse tocar harpa."
+  },
+  {
+   "fala": "Um dos moços lembrou de um filho de Jessé, de Belém."
+  },
+  {
+   "fala": "Ele sabia tocar e era valente."
+  },
+  {
+   "fala": "Era Davi, o jovem que cuidava das ovelhas do pai."
+  },
+  {
+   "fala": "Davi foi ao palácio, e Saul gostou muito dele."
+  },
+  {
+   "fala": "Em Primeiro Samuel, capítulo dezesseis, está escrito:",
+   "tela": "Em 1 Samuel, capítulo 16, está escrito:"
+  },
+  {
+   "fala": "Davi tomava a harpa, e a tocava com a sua mão; então Saul sentia alívio, e se achava melhor.",
+   "tipo": "verso",
+   "verso": "Davi tomava a harpa, e a tocava com a sua mão; então Saul sentia alívio, e se achava melhor",
+   "ref": "1 Samuel 16:23"
+  },
+  {
+   "fala": "Uma harpa, nas mãos de um pastor, trazendo alívio a um rei."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Tempos depois, Davi tocava a harpa diante de Saul."
+  },
+  {
+   "fala": "Mas dessa vez o rei tinha uma lança na mão."
+  },
+  {
+   "fala": "Saul atirou a lança contra Davi."
+  },
+  {
+   "fala": "E Davi se desviou dele por duas vezes.",
+   "tela": "E Davi se desviou dele por duas vezes.",
+   "destaque": "2 vezes"
+  },
+  {
+   "fala": "O mesmo jovem que acalmava o rei virou o alvo dele."
+  },
+  {
+   "fala": "E esse pastor com a harpa, um dia, seria o próprio rei de Israel."
+  }
+ ],
+ "cenas": [
+  "young David sitting on a stone step playing his small wooden harp inside a royal palace hall, golden light around him, King Saul on his throne behind him listening with closed eyes",
+  "King Saul, a tall bearded king with dark hair and a gold crown and dusty blue royal robe, sitting troubled and restless on his throne in a dim stone hall",
+  "two palace servants in plain tunics talking quietly together in a stone corridor with oil lamps",
+  "young beardless teenage David, a boy of about fifteen with no beard, playing his small wooden harp sitting on a green hillside among sheep near Bethlehem",
+  "young David playing his harp under an olive tree while sheep graze around him at sunset",
+  "a royal messenger on a donkey arriving at a small village house in Bethlehem where old Jesse greets him",
+  "young David walking on a dusty road toward a palace leading a donkey loaded with bread and a wineskin",
+  "young David bowing before King Saul in the palace hall, the king smiling warmly at him",
+  "close view of young David's hands playing the wooden harp, soft golden light, musical calm",
+  "King Saul resting peacefully on his throne with relaxed face while young David plays nearby",
+  "King Saul alone, a tall bearded king with gold crown and dusty blue robe, standing tense in the palace hall gripping a long spear, dramatic shadows",
+  "young David standing on a hill at sunrise holding his harp, a distant view of a royal city behind him, hopeful"
+ ]
+}

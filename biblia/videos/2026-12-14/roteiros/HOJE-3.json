@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-14-3",
+ "legenda": "O corvo de Noé",
+ "hook": "Noé soltou um corvo\nantes da pomba?",
+ "personagem": "Noah, an old man about 600 years old with a long flowing white beard and long white hair, wearing a simple sand-beige wool robe with a terracotta sash and a brown cloak",
+ "end_ref": "Gênesis 8:6-14",
+ "capa_titulo": "O corvo que Noé soltou primeiro",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia Noé soltou um corvo antes de soltar a pomba?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Está em Gênesis, capítulo oito, no fim do dilúvio.",
+   "tela": "Está em Gênesis, capítulo 8, no fim do dilúvio."
+  },
+  {
+   "fala": "E quanto tempo Noé ficou na arca? A resposta vem no final."
+  },
+  {
+   "fala": "A arca já tinha parado nos montes de Ararate."
+  },
+  {
+   "fala": "Quarenta dias depois, Noé abriu a janela.",
+   "tela": "40 dias depois, Noé abriu a janela.",
+   "destaque": "40 dias"
+  },
+  {
+   "fala": "Primeiro, ele soltou um corvo."
+  },
+  {
+   "fala": "O corvo ficou indo e voltando, até as águas secarem."
+  },
+  {
+   "fala": "Depois, Noé soltou uma pomba."
+  },
+  {
+   "fala": "Ela não achou lugar para pousar e voltou para a arca."
+  },
+  {
+   "fala": "Noé estendeu a mão e recolheu a pomba."
+  },
+  {
+   "fala": "Esperou mais sete dias e soltou a pomba de novo.",
+   "tela": "Esperou mais 7 dias e soltou a pomba de novo."
+  },
+  {
+   "fala": "Em Gênesis, capítulo oito, está escrito:",
+   "tela": "Em Gênesis, capítulo 8, está escrito:"
+  },
+  {
+   "fala": "E a pomba voltou a ele à tarde; e eis, arrancada, uma folha de oliveira no seu bico.",
+   "tipo": "verso",
+   "verso": "E a pomba voltou a ele à tarde; e eis, arrancada, uma folha de oliveira no seu bico",
+   "ref": "Gênesis 8:11"
+  },
+  {
+   "fala": "Mais sete dias, e a pomba não voltou mais.",
+   "tela": "Mais 7 dias, e a pomba não voltou mais."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "A chuva durou quarenta dias e quarenta noites.",
+   "tela": "A chuva durou 40 dias e 40 noites."
+  },
+  {
+   "fala": "Mas Noé entrou na arca no ano seiscentos da sua vida.",
+   "tela": "Mas Noé entrou na arca no ano 600 da sua vida."
+  },
+  {
+   "fala": "E a terra só ficou seca no ano seiscentos e um.",
+   "tela": "E a terra só ficou seca no ano 601."
+  },
+  {
+   "fala": "Noé passou mais de um ano dentro da arca.",
+   "tela": "Noé passou mais de 1 ano dentro da arca.",
+   "destaque": "mais de 1 ano"
+  },
+  {
+   "fala": "E a folha de oliveira no bico da pomba virou símbolo de paz até hoje."
+  }
+ ],
+ "cenas": [
+  "Noah leaning out of a square wooden window high on the great ark, releasing a black raven into a vast stormy sky above endless water, dramatic light",
+  "the great wooden ark resting on the peak of a mountain surrounded by calm water, mountain tops just appearing",
+  "Noah opening a wooden window of the ark, looking out over a wide sea at dawn",
+  "a black raven flying back and forth over endless water under a grey sky",
+  "Noah gently releasing a white dove from his hands through the ark window",
+  "a white dove flying over water with no land anywhere, searching",
+  "Noah stretching his hand out of the ark window to receive the tired white dove",
+  "Noah sitting inside the wooden ark with animals around him, waiting patiently, warm lamp light",
+  "a white dove flying back toward the ark at golden sunset holding a green olive leaf in its beak",
+  "close view of Noah holding the white dove with an olive leaf in its beak, his face full of joy",
+  "a white dove flying away over green hills and olive trees, not returning, Noah watching from the ark",
+  "Noah and his family standing on dry green land beside the ark looking at the open sky, peaceful"
+ ]
+}
