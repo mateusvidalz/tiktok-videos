@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-15-2",
+ "legenda": "A coragem de Ester",
+ "hook": "uma rainha arriscou\na vida pelo seu povo?",
+ "personagem": "Queen Esther, a young woman about twenty with long dark hair, a slim golden crown, a dusty-blue royal gown with gold embroidery and a sheer cream veil",
+ "end_ref": "Ester 4 e 5",
+ "capa_titulo": "A rainha que arriscou tudo",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia uma rainha arriscou a própria vida para salvar o seu povo?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dela era Ester, e a história está no livro de Ester."
+  },
+  {
+   "fala": "E esse livro tem um segredo que quase ninguém percebe."
+  },
+  {
+   "fala": "Ester era órfã e foi criada pelo primo, Mardoqueu."
+  },
+  {
+   "fala": "Ela se tornou rainha da Pérsia."
+  },
+  {
+   "fala": "Mas um homem chamado Hamã planejou destruir todos os judeus."
+  },
+  {
+   "fala": "Só a rainha podia pedir ajuda ao rei."
+  },
+  {
+   "fala": "Quem entrasse diante do rei sem ser chamado podia morrer."
+  },
+  {
+   "fala": "A não ser que o rei estendesse o cetro de ouro."
+  },
+  {
+   "fala": "Ester pediu que o povo jejuasse por três dias.",
+   "tela": "Ester pediu que o povo jejuasse por 3 dias.",
+   "destaque": "3 dias"
+  },
+  {
+   "fala": "Em Ester, capítulo quatro, está escrito:",
+   "tela": "Em Ester, capítulo 4, está escrito:"
+  },
+  {
+   "fala": "E assim irei ter com o rei, ainda que não seja segundo a lei; e se perecer, pereci.",
+   "tipo": "verso",
+   "verso": "E assim irei ter com o rei, ainda que não seja segundo a lei; e se perecer, pereci.",
+   "ref": "Ester 4:16"
+  },
+  {
+   "fala": "Ela entrou, e o rei estendeu para Ester o cetro de ouro."
+  },
+  {
+   "fala": "O povo foi salvo, e o plano de Hamã se voltou contra ele."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "No livro de Ester, a palavra Deus não aparece nenhuma vez."
+  },
+  {
+   "fala": "Mesmo assim, a história inteira mostra um cuidado silencioso."
+  },
+  {
+   "fala": "Mardoqueu disse a ela: quem sabe se para tal tempo como este chegaste a este reino?"
+  },
+  {
+   "fala": "Comenta aqui se você já conhecia essa história.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "Queen Esther large in the foreground walking bravely through a vast Persian palace hall with tall columns and golden light, her blue gown flowing",
+  "young Esther as an orphan girl beside her cousin Mordecai, a kind middle-aged man with a grey-streaked beard and turban, in a simple courtyard with fig trees",
+  "Esther being crowned queen in a splendid Persian throne room, King Ahasuerus in purple robes seated on a golden throne",
+  "Haman, a proud man in a red robe and tall hat, scheming in a dark palace corridor lit by oil lamps",
+  "Mordecai sitting sadly at the palace gate in rough sackcloth, people of the city around him",
+  "Queen Esther at a palace window at night looking out over the city of Susa, worried and thoughtful, oil lamp beside her",
+  "Queen Esther kneeling in prayer with her maidservants in a candle-lit room, heads bowed",
+  "Queen Esther standing alone before tall closed golden doors of the inner court, gathering courage",
+  "King Ahasuerus on his throne extending a golden scepter toward Queen Esther, who reaches out to touch its tip",
+  "Queen Esther hosting a banquet for the king in a garden pavilion with lanterns, fruit and wine on the table",
+  "joyful people in the streets of the ancient Persian city celebrating, colorful banners and palm branches, sunset",
+  "Queen Esther on a palace balcony at golden dawn, calm and peaceful, gazing over the city"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-15-3",
+ "legenda": "As muralhas de Jericó",
+ "hook": "uma muralha caiu\nsó com um grito?",
+ "personagem": "Joshua, a strong middle-aged man with a short dark-brown beard, wearing a sand-colored tunic, a sage-green mantle and a leather belt",
+ "end_ref": "Josué 6:1-25",
+ "capa_titulo": "O grito que derrubou Jericó",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia as muralhas de uma cidade caíram depois de um grito?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "A cidade era Jericó, e a história está no livro de Josué."
+  },
+  {
+   "fala": "Mas por que o povo ficou em silêncio por seis dias?",
+   "tela": "Mas por que o povo ficou em silêncio por 6 dias?"
+  },
+  {
+   "fala": "Jericó estava toda fechada. Ninguém saía, ninguém entrava."
+  },
+  {
+   "fala": "Deus deu a Josué uma estratégia muito estranha."
+  },
+  {
+   "fala": "Nada de escadas ou máquinas contra o muro."
+  },
+  {
+   "fala": "Sete sacerdotes iam na frente da arca, com sete buzinas de chifre de carneiro.",
+   "tela": "7 sacerdotes iam na frente da arca, com 7 buzinas de chifre de carneiro."
+  },
+  {
+   "fala": "O povo dava uma volta na cidade por dia, durante seis dias.",
+   "tela": "O povo dava uma volta na cidade por dia, durante 6 dias."
+  },
+  {
+   "fala": "No sétimo dia, deram sete voltas.",
+   "tela": "No 7º dia, deram 7 voltas.",
+   "destaque": "7 voltas"
+  },
+  {
+   "fala": "Então as buzinas tocaram e o povo gritou."
+  },
+  {
+   "fala": "Em Josué, capítulo seis, está escrito:",
+   "tela": "Em Josué, capítulo 6, está escrito:"
+  },
+  {
+   "fala": "Gritou, pois, o povo, tocando os sacerdotes as buzinas; e sucedeu que, ouvindo o povo o sonido da buzina, gritou o povo com grande brado; e o muro caiu abaixo.",
+   "tipo": "verso",
+   "verso": "Gritou, pois, o povo, tocando os sacerdotes as buzinas; e sucedeu que, ouvindo o povo o sonido da buzina, gritou o povo com grande brado; e o muro caiu abaixo",
+   "ref": "Josué 6:20"
+  },
+  {
+   "fala": "E o silêncio? Foi uma ordem de Josué."
+  },
+  {
+   "fala": "Ninguém podia dizer uma palavra até o dia em que ele dissesse: gritai."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Ao todo, foram treze voltas ao redor da cidade.",
+   "tela": "Ao todo, foram 13 voltas ao redor da cidade.",
+   "destaque": "13 voltas"
+  },
+  {
+   "fala": "E uma família da cidade foi salva: a de Raabe, a mulher do cordão vermelho."
+  },
+  {
+   "fala": "Seis dias de silêncio. Um grito. E o muro veio abaixo.",
+   "tela": "6 dias de silêncio. Um grito. E o muro veio abaixo."
+  }
+ ],
+ "cenas": [
+  "the massive ancient stone walls of Jericho crumbling down in a huge cloud of golden dust, Joshua large in the foreground with his arms raised, dramatic sky",
+  "the great walled city of Jericho with its gates shut tight, palm trees around it on a sunny desert plain, Joshua looking at it from a hill",
+  "Joshua kneeling alone at dawn on a rocky hill near Jericho, listening in prayer, soft golden light",
+  "seven priests in white robes carrying long curved ram's horn trumpets walking in a line, the golden ark of the covenant carried behind them",
+  "a long silent procession of people walking around the tall walls of Jericho, Joshua leading with a finger to his lips",
+  "the camp of tents at night near Jericho, Joshua standing under the stars looking at the dark city walls",
+  "the procession circling the walls of Jericho again under a different morning sky, dust rising from their feet",
+  "on the seventh day at sunrise, the procession circling the city walls many times, priests in front with ram's horns",
+  "priests lifting their ram's horn trumpets to the sky and blowing them loudly, Joshua beside them raising his staff",
+  "the crowd of people shouting together with arms raised toward the walls of Jericho, golden dust in the air",
+  "Rahab with her family walking safely out toward the camp, a scarlet cord in her hand, Joshua welcoming them",
+  "Joshua standing on a hill at sunset looking over the open plain where the walls of Jericho once stood, peaceful sky"
+ ]
+}
