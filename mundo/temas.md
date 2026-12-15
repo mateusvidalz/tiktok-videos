@@ -16,8 +16,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 10 | A Guerra Anglo-Zanzibar, a mais curta da história | guerras | POSTADO 2026-12-13 |
 | 11 | Krakatoa (1883), o som mais alto já registrado | ciência | POSTADO 2026-12-14 |
 | 12 | A Estátua da Liberdade já foi cor de cobre | objetos, química | POSTADO 2026-12-14 |
-| 13 | Megalossauro, o primeiro dinossauro a ganhar nome (1824) | dinossauros | PENDENTE |
-| 14 | O Tratado de Kadesh, o acordo de paz mais antigo conhecido | pactos, antiguidade | PENDENTE |
+| 13 | Megalossauro, o primeiro dinossauro a ganhar nome (1824) | dinossauros | POSTADO 2026-12-15 |
+| 14 | O Tratado de Kadesh, o acordo de paz mais antigo conhecido | pactos, antiguidade | POSTADO 2026-12-15 |
 | 15 | Marie Curie e os cadernos que ainda são radioativos | ciência | PENDENTE |
 | 16 | A Grande Muralha da China não é visível a olho nu do espaço | ciência | PENDENTE |
 | 17 | Aníbal atravessou os Alpes com elefantes | guerras da antiguidade | PENDENTE |

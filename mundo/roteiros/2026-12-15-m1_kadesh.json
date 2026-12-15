@@ -1,0 +1,291 @@
+{
+ "id": "2026-12-15-m1",
+ "tema": "O Tratado de Kadesh, o acordo de paz mais antigo conhecido",
+ "legenda": "O acordo mais antigo",
+ "capa_titulo": "O acordo de paz mais antigo do mundo",
+ "creditos": "Imagens em domínio público: Wikimedia Commons, Rijksmuseum (via Europeana) e Library of Congress",
+ "musica": "../musica/nocturne_emenor.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "O acordo de paz mais antigo conhecido tem mais de três mil e duzentos anos.",
+   "tela": "O acordo de paz mais antigo conhecido tem mais de 3.200 anos.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Foi feito entre o Egito de Ramsés Segundo e os hititas.",
+   "tela": "Foi feito entre o Egito de Ramsés II e os hititas."
+  },
+  {
+   "fala": "Como a gente sabe o que ele dizia? Guarda essa pergunta."
+  },
+  {
+   "fala": "Em mil duzentos e setenta e quatro antes de Cristo, os dois se enfrentaram em Kadesh, na Síria.",
+   "tela": "Em 1274 a.C., os dois se enfrentaram em Kadesh, na Síria."
+  },
+  {
+   "fala": "Acredita-se que foi a maior batalha de carros de guerra da história."
+  },
+  {
+   "fala": "Entre cinco e seis mil carros puxados por cavalos.",
+   "tela": "Entre 5 e 6 mil carros puxados por cavalos."
+  },
+  {
+   "fala": "Ramsés caiu numa emboscada e quase perdeu tudo."
+  },
+  {
+   "fala": "Ninguém venceu de verdade, mas cada lado jurou que tinha ganhado."
+  },
+  {
+   "fala": "A briga ainda durou uns quinze anos.",
+   "tela": "A briga ainda durou uns 15 anos."
+  },
+  {
+   "fala": "Até que Ramsés e o novo rei hitita, Hatusil Terceiro, decidiram fazer as pazes.",
+   "tela": "Até que Ramsés e o novo rei hitita, Hatusil III, decidiram fazer as pazes."
+  },
+  {
+   "fala": "O acordo foi gravado em placas de prata."
+  },
+  {
+   "fala": "Os dois prometiam nunca se atacar, se ajudar contra inimigos e devolver fugitivos."
+  },
+  {
+   "fala": "As placas de prata sumiram, mas o texto sobreviveu duas vezes."
+  },
+  {
+   "fala": "Em hieróglifos, nas paredes de Karnak, no Egito."
+  },
+  {
+   "fala": "E em tábuas de argila achadas em mil novecentos e seis, na capital hitita.",
+   "tela": "E em tábuas de argila achadas em 1906, na capital hitita."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Uma cópia dele fica hoje na ONU, em Nova York, perto do Conselho de Segurança."
+  },
+  {
+   "fala": "O acordo de paz mais antigo do mundo agora vigia a porta de quem decide as guerras."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 3,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 5,
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 6,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 9,
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 11,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 15,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  }
+ ]
+}

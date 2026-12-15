@@ -1,0 +1,320 @@
+{
+ "id": "2026-12-15-m2",
+ "tema": "Megalossauro, o primeiro dinossauro a ganhar nome (1824)",
+ "legenda": "O primeiro dinossauro",
+ "capa_titulo": "O primeiro dinossauro com nome",
+ "creditos": "Imagens em domínio público: Wikimedia Commons",
+ "musica": "../musica/hebrides.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "O primeiro dinossauro da história ganhou nome antes mesmo de existir a palavra dinossauro.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele se chama Megalossauro e foi batizado em mil oitocentos e vinte e quatro.",
+   "tela": "Ele se chama Megalossauro e foi batizado em 1824."
+  },
+  {
+   "fala": "E qual foi o nome mais estranho que um osso desses ganhou? Guarda essa pergunta."
+  },
+  {
+   "fala": "Os ossos saíram de uma pedreira perto de Oxford, na Inglaterra."
+  },
+  {
+   "fala": "Entre eles, um pedaço de mandíbula cheio de dentes afiados."
+  },
+  {
+   "fala": "William Buckland achou que era um lagarto gigante."
+  },
+  {
+   "fala": "Megalossauro quer dizer justamente isso: grande lagarto."
+  },
+  {
+   "fala": "Na verdade, tinha uns seis metros e comia carne.",
+   "tela": "Na verdade, tinha uns 6 metros e comia carne."
+  },
+  {
+   "fala": "Só em mil oitocentos e quarenta e dois surgiu a palavra dinossauro.",
+   "tela": "Só em 1842 surgiu a palavra dinossauro."
+  },
+  {
+   "fala": "Em mil oitocentos e cinquenta e quatro, ele ganhou uma estátua gigante em Londres.",
+   "tela": "Em 1854, ele ganhou uma estátua gigante em Londres."
+  },
+  {
+   "fala": "De quatro patas, meio urso, meio crocodilo."
+  },
+  {
+   "fala": "Errado: ele andava sobre duas pernas."
+  },
+  {
+   "fala": "A estátua continua lá até hoje."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Em mil seiscentos e setenta e seis, um pedaço de fêmur enorme saiu da mesma pedreira.",
+   "tela": "Em 1676, um pedaço de fêmur enorme saiu da mesma pedreira."
+  },
+  {
+   "fala": "Acharam que era o osso de um humano gigante."
+  },
+  {
+   "fala": "Em mil setecentos e sessenta e três, pelo formato, o osso virou Scrotum humanum.",
+   "tela": "Em 1763, pelo formato, o osso virou Scrotum humanum."
+  },
+  {
+   "fala": "Isso mesmo: escroto humano."
+  },
+  {
+   "fala": "Foi o primeiro nome dado a um osso de dinossauro, e ninguém sabia."
+  },
+  {
+   "fala": "O primeiro dinossauro quase entrou para a história com o pior nome possível."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 1,
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 6,
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 7,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 10,
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 11,
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 14,
+   "focus": [
+    0.2,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 16,
+   "focus": [
+    0.22,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 19,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  }
+ ]
+}
