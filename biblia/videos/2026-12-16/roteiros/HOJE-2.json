@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-16-2",
+ "legenda": "Rute e Noemi",
+ "hook": "o teu povo\né o meu povo?",
+ "personagem": "Ruth, a young Moabite woman in her twenties with long dark wavy hair under a dusty-blue headscarf, wearing a sand-colored linen dress with a terracotta sash; Naomi, an older woman with grey hair, a sage-green shawl and a brown robe",
+ "end_ref": "Rute 1 a 4",
+ "capa_titulo": "Rute, a estrangeira que mudou a história",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia uma das frases de amor mais famosas foi dita por uma nora à sua sogra?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dela era Rute. E a história está no livro de Rute."
+  },
+  {
+   "fala": "Rute era moabita, estrangeira."
+  },
+  {
+   "fala": "E no final você vai descobrir quem nasceu da família dela."
+  },
+  {
+   "fala": "Houve uma fome em Belém."
+  },
+  {
+   "fala": "Noemi foi morar em Moabe com o marido e os dois filhos."
+  },
+  {
+   "fala": "Um dos filhos se casou com Rute."
+  },
+  {
+   "fala": "Anos depois, o marido e os filhos de Noemi morreram."
+  },
+  {
+   "fala": "Noemi decidiu voltar para Belém."
+  },
+  {
+   "fala": "E pediu às noras que voltassem para suas mães."
+  },
+  {
+   "fala": "Orfa voltou."
+  },
+  {
+   "fala": "Mas Rute se apegou a ela."
+  },
+  {
+   "fala": "Em Rute, capítulo um, está escrito:",
+   "tela": "Em Rute, capítulo 1, está escrito:"
+  },
+  {
+   "fala": "Aonde quer que tu fores irei eu, e onde quer que pousares, ali pousarei eu; o teu povo é o meu povo, o teu Deus é o meu Deus.",
+   "tipo": "verso",
+   "verso": "aonde quer que tu fores irei eu, e onde quer que pousares, ali pousarei eu; o teu povo é o meu povo, o teu Deus é o meu Deus",
+   "ref": "Rute 1:16"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Rute foi colher espigas no campo de Boaz."
+  },
+  {
+   "fala": "Boaz se casou com ela, e eles tiveram um filho: Obede."
+  },
+  {
+   "fala": "E a Bíblia diz que Obede é o pai de Jessé, pai de Davi."
+  },
+  {
+   "fala": "Ou seja, Rute, a estrangeira, foi bisavó do rei Davi.",
+   "destaque": "bisavó de Davi"
+  },
+  {
+   "fala": "Ela só não quis abandonar a sogra. E virou parte da história de Israel."
+  }
+ ],
+ "cenas": [
+  "Ruth embracing old Naomi on a dusty road at golden sunset, both large in frame, wind in their scarves, wide desert hills behind, emotional and cinematic",
+  "Ruth standing alone in a wheat field in the land of Moab, rolling hills and a dusty blue sky",
+  "a dry cracked field and empty baskets outside the small stone village of Bethlehem, a family with two sons leaving on a donkey",
+  "Naomi with her husband and two young sons arriving at the green fields of Moab, tents and hills",
+  "a simple village wedding scene in Moab, Ruth smiling beside a young man, olive trees and lamps",
+  "Naomi sitting sadly in a small house doorway, Ruth and another young woman kneeling to comfort her",
+  "Naomi, Ruth and Orpah walking together on a long road through the hills with bundles on their backs",
+  "Orpah turning back down the road waving goodbye, while Ruth holds Naomi's hand tightly",
+  "Ruth and Naomi arriving at the gates of Bethlehem at the start of the barley harvest, golden fields",
+  "Ruth gleaning barley stalks behind harvesters in a sunlit golden field, holding a bundle in her arms",
+  "Boaz, a kind middle-aged man with a short dark beard and an ochre robe, speaking gently to Ruth in the barley field",
+  "Naomi holding a newborn baby on her lap, smiling, Ruth and Boaz beside her in a warm lamp-lit home"
+ ]
+}

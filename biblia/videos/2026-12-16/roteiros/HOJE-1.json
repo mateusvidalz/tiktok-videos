@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-16-1",
+ "legenda": "Salmo 23 e Davi",
+ "hook": "quem escreveu\no Salmo 23?",
+ "personagem": "David as a young shepherd, about seventeen, ruddy face, curly reddish-brown hair, no beard, wearing a simple cream wool tunic with an ochre sash, a brown leather shepherd's bag and a wooden staff",
+ "end_ref": "Salmos 23 e 1 Samuel 17:34-35",
+ "capa_titulo": "O pastor que escreveu o Salmo 23",
+ "capa_cena": 7,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia o salmo mais famoso de todos foi escrito por um pastor de ovelhas?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele está no livro de Salmos. É o Salmo vinte e três.",
+   "tela": "Ele está no livro de Salmos. É o Salmo 23.",
+   "destaque": "Salmo 23"
+  },
+  {
+   "fala": "E o título dele diz: Salmo de Davi."
+  },
+  {
+   "fala": "Mas por que um rei escreveria como se fosse uma ovelha?"
+  },
+  {
+   "fala": "Antes da coroa, Davi era o filho mais novo de Jessé."
+  },
+  {
+   "fala": "Ele estava no campo, cuidando das ovelhas do pai."
+  },
+  {
+   "fala": "Ali aprendeu a guiar, alimentar e defender o rebanho."
+  },
+  {
+   "fala": "Em Salmos, capítulo vinte e três, está escrito:",
+   "tela": "Em Salmos, capítulo 23, está escrito:"
+  },
+  {
+   "fala": "O Senhor é o meu pastor, nada me faltará. Deitar-me faz em verdes pastos, guia-me mansamente a águas tranquilas.",
+   "tipo": "verso",
+   "verso": "O SENHOR é o meu pastor, nada me faltará. Deitar-me faz em verdes pastos, guia-me mansamente a águas tranqüilas.",
+   "ref": "Salmos 23:1-2"
+  },
+  {
+   "fala": "Repare: quem fala no salmo é a ovelha."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Davi contou ao rei Saul que livrava as ovelhas da boca de leões e ursos."
+  },
+  {
+   "fala": "Isso está em primeiro Samuel, capítulo dezessete.",
+   "tela": "Isso está em 1 Samuel, capítulo 17."
+  },
+  {
+   "fala": "Por isso o salmo fala da vara e do cajado."
+  },
+  {
+   "fala": "Eram as ferramentas do pastor para guiar e proteger."
+  },
+  {
+   "fala": "O rei escreveu como ovelha porque sabia o que é ser um bom pastor."
+  },
+  {
+   "fala": "São só seis versículos, e até hoje está entre os mais lidos da Bíblia.",
+   "tela": "São só 6 versículos, e até hoje está entre os mais lidos da Bíblia.",
+   "destaque": "6 versículos"
+  },
+  {
+   "fala": "Da próxima vez que ler o Salmo vinte e três, lembre do menino com as ovelhas.",
+   "tela": "Da próxima vez que ler o Salmo 23, lembre do menino com as ovelhas."
+  }
+ ],
+ "cenas": [
+  "David the young shepherd standing on a green hilltop at golden sunset, holding his wooden staff high, a flock of white sheep around him, glowing sky, very cinematic",
+  "David sitting on a rock playing a small wooden harp among resting sheep on a gentle green hillside",
+  "a royal crown resting on soft cloth beside a simple wooden shepherd staff, warm lamplight, symbolic still life",
+  "an old stone house in ancient Bethlehem with seven older brothers standing in a row and an elderly prophet with a white beard and a horn of oil",
+  "David walking alone in wide green fields with his flock in the morning mist, olive trees in the distance",
+  "David leading the sheep down to a calm blue stream, sheep drinking from still waters",
+  "David guiding the flock through lush green pastures between gentle hills, wildflowers",
+  "David holding a small lamb in his arms, protecting it, soft warm light",
+  "sheep lying down peacefully in tall green grass beside quiet still water, David resting under an olive tree",
+  "David with his staff driving away a large brown bear from the flock in a rocky valley, dynamic but not violent, sheep running to safety",
+  "David walking through a deep shadowed valley at dusk with the flock close behind him, staff and rod in hand",
+  "David as an older king in a purple robe looking out of a palace window at shepherds and sheep on distant hills, peaceful evening"
+ ]
+}

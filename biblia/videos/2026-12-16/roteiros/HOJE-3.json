@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-16-3",
+ "legenda": "Jó recebeu o dobro",
+ "hook": "um homem perdeu tudo\ne recebeu o dobro?",
+ "personagem": "Job, a dignified man around sixty with a long grey-brown beard and kind eyes, wearing an ochre robe with a deep forest-green mantle and a simple cloth head covering",
+ "end_ref": "Jó 1, 2 e 42",
+ "capa_titulo": "Jó perdeu tudo e recebeu o dobro",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um homem perdeu tudo e depois recebeu o dobro?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dele era Jó, e o livro tem o nome dele."
+  },
+  {
+   "fala": "Vivia na terra de Uz e era o maior homem do oriente."
+  },
+  {
+   "fala": "Tinha sete mil ovelhas e três mil camelos.",
+   "tela": "Tinha 7.000 ovelhas e 3.000 camelos.",
+   "destaque": "7.000 ovelhas"
+  },
+  {
+   "fala": "E tinha sete filhos e três filhas.",
+   "tela": "E tinha 7 filhos e 3 filhas."
+  },
+  {
+   "fala": "Mas tem um detalhe no fim que quase ninguém percebe."
+  },
+  {
+   "fala": "Num só dia, Jó perdeu os rebanhos, os servos e os filhos."
+  },
+  {
+   "fala": "Mesmo assim, ele adorou a Deus."
+  },
+  {
+   "fala": "Depois, perdeu também a saúde."
+  },
+  {
+   "fala": "Três amigos ficaram sentados com ele, em silêncio, sete dias e sete noites.",
+   "tela": "Três amigos ficaram sentados com ele, em silêncio, 7 dias e 7 noites.",
+   "destaque": "7 dias"
+  },
+  {
+   "fala": "Em Jó, capítulo quarenta e dois, está escrito:",
+   "tela": "Em Jó, capítulo 42, está escrito:"
+  },
+  {
+   "fala": "E o Senhor virou o cativeiro de Jó, quando orava pelos seus amigos; e o Senhor acrescentou, em dobro, a tudo quanto Jó antes possuía.",
+   "tipo": "verso",
+   "verso": "E o Senhor virou o cativeiro de Jó, quando orava pelos seus amigos; e o Senhor acrescentou, em dobro, a tudo quanto Jó antes possuía.",
+   "ref": "Jó 42:10"
+  },
+  {
+   "fala": "Passou a ter catorze mil ovelhas e seis mil camelos.",
+   "tela": "Passou a ter 14.000 ovelhas e 6.000 camelos.",
+   "destaque": "14.000 ovelhas"
+  },
+  {
+   "fala": "Exatamente o dobro."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Mas os filhos não dobraram. Ele teve de novo sete filhos e três filhas.",
+   "tela": "Mas os filhos não dobraram. Ele teve de novo 7 filhos e 3 filhas."
+  },
+  {
+   "fala": "As filhas se chamavam Jemima, Quezia e Quéren-Hapuque."
+  },
+  {
+   "fala": "Não havia mulheres tão formosas em toda a terra, e elas receberam herança como os irmãos."
+  },
+  {
+   "fala": "Depois, Jó ainda viveu cento e quarenta anos.",
+   "tela": "Depois, Jó ainda viveu 140 anos.",
+   "destaque": "140 anos"
+  },
+  {
+   "fala": "Comenta aqui se você já conhecia essa história.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "Job kneeling on the bare earth with arms raised to a dramatic stormy sky breaking into golden light, wide desert land of Uz, very cinematic",
+  "Job standing proudly before huge flocks of sheep and many camels on wide golden plains, his large stone house behind",
+  "Job sitting at a long festive table outdoors with seven sons and three daughters under olive trees, warm lamps",
+  "Job on a hill looking at the far horizon, a single storm cloud gathering over the plains",
+  "empty grazing fields with an abandoned shepherd's crook and an overturned basket, dust blowing, no people",
+  "Job kneeling with his face to the ground in worship beside his torn mantle, quiet evening light",
+  "Job sitting alone on a heap of ashes outside the town, wrapped in a plain grey cloth, tired and sad",
+  "three older friends in colorful robes sitting silently on the ground around Job under the night stars",
+  "Job standing with eyes closed praying for his three friends at dawn, hands open, soft golden light",
+  "Job standing among an even larger flock of sheep and many camels on green plains, smiling, bright morning",
+  "three beautiful young sisters in sage, dusty blue and terracotta dresses standing together in a blooming garden",
+  "an elderly Job with a long white beard sitting under a large olive tree, surrounded by children and grandchildren, peaceful golden sunset"
+ ]
+}
