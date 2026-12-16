@@ -1,0 +1,288 @@
+{
+ "id": "2026-12-16-m1",
+ "tema": "Aníbal atravessou os Alpes com elefantes",
+ "legenda": "Elefantes contra os Alpes",
+ "capa_titulo": "Ele cruzou os Alpes com elefantes",
+ "creditos": "Imagens em domínio público: Wikimedia Commons e NASA Image Library",
+ "musica": "../musica/morte_aase.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Há mais de dois mil anos, um general atravessou os Alpes com trinta e sete elefantes de guerra.",
+   "tela": "Há mais de 2 mil anos, um general atravessou os Alpes com 37 elefantes de guerra.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dele era Aníbal, e ele queria destruir Roma."
+  },
+  {
+   "fala": "Mas como um elefante sobrevive a montanhas cobertas de neve? Guarda essa pergunta."
+  },
+  {
+   "fala": "Era o ano de duzentos e dezoito antes de Cristo.",
+   "tela": "Era o ano 218 a.C."
+  },
+  {
+   "fala": "Aníbal era de Cartago, rival de Roma no norte da África."
+  },
+  {
+   "fala": "Os romanos esperavam um ataque pelo mar, mas ele foi por terra, pelo caminho mais absurdo."
+  },
+  {
+   "fala": "Segundo o historiador romano Tito Lívio, a travessia levou uns dezesseis dias.",
+   "tela": "Segundo o historiador romano Tito Lívio, a travessia levou uns 16 dias."
+  },
+  {
+   "fala": "Neve, trilhas estreitas e despenhadeiros."
+  },
+  {
+   "fala": "Lívio conta que uma rocha gigante bloqueou o caminho."
+  },
+  {
+   "fala": "Os soldados teriam aquecido a pedra com fogo e jogado vinho azedo até ela rachar."
+  },
+  {
+   "fala": "Milhares de homens morreram no caminho."
+  },
+  {
+   "fala": "Mesmo assim, ele chegou à Itália."
+  },
+  {
+   "fala": "Em Canas, deu a Roma uma das piores derrotas da sua história."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Ninguém sabe ao certo por onde ele passou."
+  },
+  {
+   "fala": "Mas num passo chamado Traversette, cientistas acharam uma camada antiga de esterco de animais."
+  },
+  {
+   "fala": "E um estudo de dois mil e vinte e seis calculou que, na subida, os elefantes perderam bem menos gordura que os homens.",
+   "tela": "E um estudo de 2026 calculou que, na subida, os elefantes perderam bem menos gordura que os homens."
+  },
+  {
+   "fala": "Ou seja: na travessia mais louca da história, quem mais sofreu não foram os elefantes."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 1,
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.15,
+    1.25
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 10,
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 13,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 15,
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 16,
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  }
+ ]
+}

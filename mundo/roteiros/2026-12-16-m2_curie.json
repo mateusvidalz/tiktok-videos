@@ -1,0 +1,300 @@
+{
+ "id": "2026-12-16-m2",
+ "tema": "Marie Curie e os cadernos que ainda são radioativos",
+ "legenda": "Cadernos que ainda brilham",
+ "capa_titulo": "Os cadernos que ainda são radioativos",
+ "creditos": "Imagens em domínio público: Wikimedia Commons",
+ "musica": "../musica/gymnopedie1.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Os cadernos de Marie Curie ainda são radioativos, quase cem anos depois da morte dela.",
+   "tela": "Os cadernos de Marie Curie ainda são radioativos, quase 100 anos depois da morte dela.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Para ler, é preciso assinar um termo de responsabilidade e usar proteção."
+  },
+  {
+   "fala": "Mas como um papel vira radioativo? Guarda essa pergunta."
+  },
+  {
+   "fala": "Marie nasceu na Polônia, em mil oitocentos e sessenta e sete.",
+   "tela": "Marie nasceu na Polônia, em 1867."
+  },
+  {
+   "fala": "Estudou numa universidade secreta, que ensinava mulheres escondido."
+  },
+  {
+   "fala": "Depois foi para Paris."
+  },
+  {
+   "fala": "Lá, com o marido Pierre, estudou um fenômeno novo: a radioatividade."
+  },
+  {
+   "fala": "Os dois descobriram dois elementos químicos: o polônio e o rádio."
+  },
+  {
+   "fala": "O rádio brilhava no escuro. Ela chamava os tubinhos de luzes de fada."
+  },
+  {
+   "fala": "Ela carregava frascos no bolso e guardava outros na gaveta."
+  },
+  {
+   "fala": "Ganhou dois Nobel, em Física e em Química, a única mulher a conseguir isso."
+  },
+  {
+   "fala": "Mas a radiação cobrou o preço: ela morreu em mil novecentos e trinta e quatro.",
+   "tela": "Mas a radiação cobrou o preço: ela morreu em 1934."
+  },
+  {
+   "fala": "Essa é a resposta: tudo o que ela tocava ficou contaminado com rádio."
+  },
+  {
+   "fala": "E o rádio leva cerca de mil e seiscentos anos para perder metade da radiação.",
+   "tela": "E o rádio leva cerca de 1.600 anos para perder metade da radiação."
+  },
+  {
+   "fala": "Por isso os cadernos ficam em caixas de chumbo, na Biblioteca Nacional da França."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Até os móveis e os livros de receitas dela exigem proteção."
+  },
+  {
+   "fala": "A cientista se foi, mas a radioatividade dela vai durar mais que qualquer um de nós."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 1,
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 3,
+   "focus": [
+    0.35,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 5,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 6,
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 7,
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.85
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 8,
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 10,
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 12,
+   "focus": [
+    0.75,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 15,
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}
