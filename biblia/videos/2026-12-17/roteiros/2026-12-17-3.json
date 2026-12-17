@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-17-3",
+ "legenda": "Daniel e os leões",
+ "hook": "como Daniel sobreviveu\nna cova dos leões?",
+ "personagem": "Daniel, an elderly man about eighty, long white beard and white hair, kind calm face, wearing a dusty blue robe with an ochre gold mantle and a simple sash",
+ "end_ref": "Daniel 6:3-23",
+ "capa_titulo": "Uma noite na cova dos leões",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um homem passou a noite numa cova de leões e saiu sem nenhum ferimento?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dele era Daniel, e a história está no livro de Daniel, capítulo seis.",
+   "tela": "O nome dele era Daniel, e a história está no livro de Daniel, capítulo 6."
+  },
+  {
+   "fala": "Mas quem passou aquela noite sem dormir não foi ele."
+  },
+  {
+   "fala": "Daniel servia ao rei Dario."
+  },
+  {
+   "fala": "O rei pensava em colocá-lo sobre todo o reino."
+  },
+  {
+   "fala": "Os outros governantes ficaram com inveja."
+  },
+  {
+   "fala": "Fizeram o rei assinar uma lei: por trinta dias, pedidos só ao rei.",
+   "tela": "Fizeram o rei assinar uma lei: por 30 dias, pedidos só ao rei.",
+   "destaque": "30 dias"
+  },
+  {
+   "fala": "Daniel soube da lei e foi para casa."
+  },
+  {
+   "fala": "Com as janelas abertas para Jerusalém, orou três vezes no dia.",
+   "tela": "Com as janelas abertas para Jerusalém, orou 3 vezes no dia."
+  },
+  {
+   "fala": "Foi denunciado e lançado na cova dos leões."
+  },
+  {
+   "fala": "Uma pedra fechou a entrada, selada com o anel do rei."
+  },
+  {
+   "fala": "O rei passou a noite em jejum, sem conseguir dormir."
+  },
+  {
+   "fala": "De manhã, correu até a cova e chamou Daniel com voz triste."
+  },
+  {
+   "fala": "Em Daniel, capítulo seis, está escrito:",
+   "tela": "Em Daniel, capítulo 6, está escrito:"
+  },
+  {
+   "fala": "O meu Deus enviou o seu anjo, e fechou a boca dos leões, para que não me fizessem dano.",
+   "tipo": "verso",
+   "verso": "O meu Deus enviou o seu anjo, e fechou a boca dos leões, para que não me fizessem dano,",
+   "ref": "Daniel 6:22"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Quando tiraram Daniel da cova, não acharam nele nenhum ferimento."
+  },
+  {
+   "fala": "E a Bíblia diz o motivo: porque ele confiou no seu Deus."
+  },
+  {
+   "fala": "Na cova estavam os leões. Mas quem perdeu o sono foi o rei."
+  }
+ ],
+ "cenas": [
+  "Daniel standing calmly with hands folded in prayer inside a stone pit at night, several large calm lions lying around him, a shaft of soft golden light from above, very cinematic",
+  "Daniel in his blue and ochre robe walking in a grand ancient Persian palace hall with tall columns, dignified",
+  "a king with a dark curled beard and a golden crown lying awake on a royal bed at night, worried, oil lamp",
+  "Daniel bowing respectfully before a king with a dark curled beard and golden crown on a throne, palace columns",
+  "Daniel standing over a wide ancient city with palace towers at golden hour, looking thoughtful",
+  "three jealous officials in rich robes whispering together in a shadowy palace corridor",
+  "the king seated on his throne pressing his royal signet ring onto a clay seal, officials around him",
+  "Daniel walking home through ancient city streets at dusk, calm face",
+  "Daniel kneeling in prayer at an open window of his upper room, looking toward distant hills, warm sunlight streaming in",
+  "soldiers in ancient armor leading Daniel calmly toward the stone opening of a pit at night, not violent",
+  "a large round stone placed over the opening of a pit at night, the king sealing it with his ring, torches",
+  "the king running at dawn toward the stone pit, sky pink and gold, Daniel stepping out safely with calm lions behind him"
+ ]
+}

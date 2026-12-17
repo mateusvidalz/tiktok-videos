@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-17-2",
+ "legenda": "Zaqueu na árvore",
+ "hook": "por que Zaqueu\nsubiu na árvore?",
+ "personagem": "Zacchaeus, a short middle-aged man about forty-five, small round face, neat short black beard, wearing a rich ochre gold robe with a terracotta embroidered sash and a small dusty blue head cloth",
+ "end_ref": "Lucas 19:1-10",
+ "capa_titulo": "Zaqueu, o homem na árvore",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um homem baixinho subiu numa árvore só para ver Jesus passar?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dele era Zaqueu, e a história está em Lucas, capítulo dezenove.",
+   "tela": "O nome dele era Zaqueu, e a história está em Lucas, capítulo 19."
+  },
+  {
+   "fala": "E Jesus fez algo que ninguém esperava."
+  },
+  {
+   "fala": "Mas por que a cidade inteira começou a murmurar naquele dia?"
+  },
+  {
+   "fala": "Jesus estava passando por Jericó."
+  },
+  {
+   "fala": "Zaqueu era chefe dos publicanos, os cobradores de impostos. E era rico."
+  },
+  {
+   "fala": "Ele queria ver quem era Jesus, mas não conseguia."
+  },
+  {
+   "fala": "A multidão era grande, e ele era de pequena estatura."
+  },
+  {
+   "fala": "Então correu na frente e subiu numa figueira brava."
+  },
+  {
+   "fala": "Quando Jesus chegou ali, olhou para cima."
+  },
+  {
+   "fala": "Em Lucas, capítulo dezenove, está escrito:",
+   "tela": "Em Lucas, capítulo 19, está escrito:"
+  },
+  {
+   "fala": "Viu-o e disse-lhe: Zaqueu, desce depressa, porque hoje me convém pousar em tua casa.",
+   "tipo": "verso",
+   "verso": "viu-o e disse-lhe: Zaqueu, desce depressa, porque hoje me convém pousar em tua casa.",
+   "ref": "Lucas 19:5"
+  },
+  {
+   "fala": "Jesus chamou Zaqueu pelo nome."
+  },
+  {
+   "fala": "Ele desceu depressa e recebeu Jesus com alegria."
+  },
+  {
+   "fala": "Só que todos murmuravam: ele entrou na casa de um homem pecador."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Ali mesmo, Zaqueu se levantou e fez uma promessa."
+  },
+  {
+   "fala": "Daria metade dos seus bens aos pobres.",
+   "destaque": "metade dos bens"
+  },
+  {
+   "fala": "E, se tivesse enganado alguém, devolveria quatro vezes mais.",
+   "tela": "E, se tivesse enganado alguém, devolveria 4 vezes mais.",
+   "destaque": "4 vezes mais"
+  },
+  {
+   "fala": "Jesus respondeu: Hoje veio a salvação a esta casa."
+  },
+  {
+   "fala": "Zaqueu subiu para ver Jesus. E quem foi encontrado foi ele."
+  }
+ ],
+ "cenas": [
+  "Zacchaeus sitting on a thick branch high in a big sycamore fig tree with broad green leaves, peering down eagerly, sunny sky, a crowd far below, very cinematic",
+  "Jesus in a white robe with a dusty blue mantle walking through the gate of ancient Jericho with a crowd, palm trees and stone walls",
+  "a crowd of people in a dusty street turning their heads in surprise, palm trees, warm afternoon light",
+  "Zacchaeus counting coins at a wooden table under an awning in an ancient market, people looking at him with disapproval",
+  "Zacchaeus standing on tiptoe behind a wall of tall people in a crowded street, unable to see",
+  "Zacchaeus running ahead along a dusty road lined with palm trees, holding up his robe",
+  "Zacchaeus climbing the trunk of a large sycamore fig tree, determined face",
+  "Jesus standing under the sycamore fig tree looking up kindly and calling, Zacchaeus in the branches above",
+  "Zacchaeus climbing down the tree joyfully toward Jesus, crowd watching",
+  "Zacchaeus welcoming Jesus at the door of a large stone house with arches and potted plants, happy face",
+  "Zacchaeus standing in his courtyard opening his hands generously toward poor people in simple robes, baskets of bread",
+  "Jesus and Zacchaeus sitting together at a low table at sunset in a courtyard, lamps glowing, peaceful"
+ ]
+}

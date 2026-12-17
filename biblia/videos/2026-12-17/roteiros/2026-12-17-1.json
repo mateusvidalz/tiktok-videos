@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-17-1",
+ "legenda": "A mulher do manto",
+ "hook": "quem foi a mulher que\ntocou no manto de Jesus?",
+ "personagem": "a woman in her forties, thin and tired face, long dark brown hair under a dusty blue head veil, wearing a worn sand beige linen robe with a faded terracotta sash, barefoot",
+ "end_ref": "Marcos 5:25-34",
+ "capa_titulo": "Ela só tocou no manto",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia uma mulher foi curada só de tocar na roupa de Jesus?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "A história está no livro de Marcos, capítulo cinco.",
+   "tela": "A história está no livro de Marcos, capítulo 5."
+  },
+  {
+   "fala": "E Jesus parou tudo para fazer uma pergunta."
+  },
+  {
+   "fala": "Mas por que ele quis saber quem tocou nele?"
+  },
+  {
+   "fala": "Essa mulher estava doente havia doze anos.",
+   "tela": "Essa mulher estava doente havia 12 anos.",
+   "destaque": "12 anos"
+  },
+  {
+   "fala": "Gastou tudo o que tinha com médicos."
+  },
+  {
+   "fala": "E, em vez de melhorar, só piorava."
+  },
+  {
+   "fala": "Então ela ouviu falar de Jesus."
+  },
+  {
+   "fala": "Chegou por trás, no meio da multidão, e tocou na veste dele."
+  },
+  {
+   "fala": "Em Marcos, capítulo cinco, está escrito:",
+   "tela": "Em Marcos, capítulo 5, está escrito:"
+  },
+  {
+   "fala": "Porque dizia: Se tão somente tocar nas suas vestes, sararei.",
+   "tipo": "verso",
+   "verso": "Porque dizia: Se tão-somente tocar nas suas vestes, sararei.",
+   "ref": "Marcos 5:28"
+  },
+  {
+   "fala": "Na mesma hora, ela sentiu no corpo que estava curada."
+  },
+  {
+   "fala": "Jesus perguntou: Quem tocou nas minhas vestes?"
+  },
+  {
+   "fala": "Os discípulos estranharam, a multidão apertava Jesus."
+  },
+  {
+   "fala": "Mas ele olhava em volta, procurando."
+  },
+  {
+   "fala": "Ela veio tremendo, se ajoelhou e contou toda a verdade."
+  },
+  {
+   "fala": "E Jesus disse: Filha, a tua fé te salvou; vai em paz."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Jesus estava indo curar a filha de Jairo, uma menina de doze anos.",
+   "tela": "Jesus estava indo curar a filha de Jairo, uma menina de 12 anos."
+  },
+  {
+   "fala": "Doze anos de doença para uma, doze anos de vida para a outra.",
+   "tela": "12 anos de doença para uma, 12 anos de vida para a outra."
+  },
+  {
+   "fala": "Jesus não perguntou para expor aquela mulher. Perguntou para chamá-la de filha."
+  },
+  {
+   "fala": "Comenta aqui se você já conhecia essa história.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "the woman kneeling in a dusty crowded street, her hand reaching out to touch the hem of Jesus' flowing white and dusty blue robe, golden light glowing where her fingers touch, very cinematic",
+  "a large crowd walking along a dusty road by the Sea of Galilee, Jesus in a white robe with a dusty blue mantle in the middle, fishing boats and hills behind",
+  "Jesus stopping in the middle of the crowd and turning around, a gentle questioning look, people pressing around him",
+  "the woman alone, sitting tired on a stone step in an ancient village, her head bowed, holding an empty small cloth purse",
+  "the woman waiting in a small stone room of an ancient healer, clay jars and dried herbs on shelves, soft lamplight",
+  "the woman walking slowly with a walking stick along an olive tree path at dusk, looking weak",
+  "the woman standing at the edge of a village well listening to other women talking, hope appearing on her face",
+  "the woman squeezing between people in a busy crowd, seen from behind, her hand stretched toward the edge of a robe",
+  "close view of the woman's hand touching the tassel of a dusty blue robe hem, warm golden glow, soft dust in the air",
+  "the woman standing still in the crowd with her hands on her chest, eyes closed, peaceful smile, warm light around her",
+  "the woman kneeling before Jesus in the road, Jesus bending down kindly toward her, disciples watching, crowd behind",
+  "Jesus walking with a father in a simple robe toward a small stone house on a hill at sunset, olive trees, peaceful sky"
+ ]
+}
