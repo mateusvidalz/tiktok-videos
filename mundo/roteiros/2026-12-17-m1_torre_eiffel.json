@@ -1,0 +1,309 @@
+{
+ "id": "2026-12-17-m1",
+ "tema": "A Torre Eiffel era para ser temporária",
+ "legenda": "Era para ser desmontada",
+ "capa_titulo": "A Torre Eiffel ia virar ferro velho",
+ "creditos": "Imagens em domínio público: Library of Congress",
+ "musica": "../musica/libertybell.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "A Torre Eiffel foi feita para durar só vinte anos.",
+   "tela": "A Torre Eiffel foi feita para durar só 20 anos.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Depois, seria desmontada e vendida como ferro velho."
+  },
+  {
+   "fala": "Então, como ela escapou?"
+  },
+  {
+   "fala": "A torre foi erguida para a Exposição Universal de Paris, em mil oitocentos e oitenta e nove.",
+   "tela": "A torre foi erguida para a Exposição Universal de Paris, em 1889."
+  },
+  {
+   "fala": "A festa marcava os cem anos da Revolução Francesa.",
+   "tela": "A festa marcava os 100 anos da Revolução Francesa."
+  },
+  {
+   "fala": "Gustave Eiffel só tinha licença para usar o terreno por vinte anos.",
+   "tela": "Gustave Eiffel só tinha licença para usar o terreno por 20 anos."
+  },
+  {
+   "fala": "E muita gente odiou a ideia."
+  },
+  {
+   "fala": "Antes de ficar pronta, cerca de trezentos artistas assinaram um protesto num jornal.",
+   "tela": "Antes de ficar pronta, cerca de 300 artistas assinaram um protesto num jornal."
+  },
+  {
+   "fala": "Chamaram a torre de inútil, monstruosa e de chaminé gigante de fábrica."
+  },
+  {
+   "fala": "Eiffel precisava tornar a torre útil."
+  },
+  {
+   "fala": "Então abriu as portas para a ciência."
+  },
+  {
+   "fala": "Em mil oitocentos e noventa e oito, dela saiu uma mensagem em código Morse até o Panteão.",
+   "tela": "Em 1898, dela saiu uma mensagem em código Morse até o Panteão."
+  },
+  {
+   "fala": "Dez anos depois, os sinais de rádio da torre já chegavam a seis mil quilômetros.",
+   "tela": "10 anos depois, os sinais de rádio da torre já chegavam a 6 mil quilômetros."
+  },
+  {
+   "fala": "O exército viu o valor daquela antena, e a torre ganhou mais setenta anos.",
+   "tela": "O exército viu o valor daquela antena, e a torre ganhou mais 70 anos."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Na Primeira Guerra, a antena da torre interceptou mensagens do inimigo."
+  },
+  {
+   "fala": "Com trezentos metros, ela foi a construção mais alta do mundo por cerca de quarenta anos.",
+   "tela": "Com 300 metros, ela foi a construção mais alta do mundo por cerca de 40 anos."
+  },
+  {
+   "fala": "E a torre temporária ganha pintura nova a cada sete anos.",
+   "tela": "E a torre temporária ganha pintura nova a cada 7 anos."
+  },
+  {
+   "fala": "No fim, quem salvou o símbolo de Paris foi o rádio."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}

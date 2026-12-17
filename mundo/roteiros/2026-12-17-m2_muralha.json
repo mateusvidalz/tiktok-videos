@@ -1,0 +1,306 @@
+{
+ "id": "2026-12-17-m2",
+ "tema": "A Grande Muralha não é visível do espaço",
+ "legenda": "Dá pra ver do espaço?",
+ "capa_titulo": "A Muralha some vista do espaço",
+ "creditos": "Imagens em domínio público: Library of Congress e NASA Image Library",
+ "musica": "../musica/nocturne_emenor.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "A Grande Muralha da China não pode ser vista a olho nu lá do espaço.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Mesmo assim, por décadas, livros repetiram o contrário."
+  },
+  {
+   "fala": "Então, de onde saiu essa ideia?"
+  },
+  {
+   "fala": "Em mil novecentos e trinta e dois, um almanaque famoso disse que ela seria visível até da Lua.",
+   "tela": "Em 1932, um almanaque famoso disse que ela seria visível até da Lua."
+  },
+  {
+   "fala": "Ninguém tinha ido ao espaço para conferir."
+  },
+  {
+   "fala": "A Lua fica a uns trezentos e oitenta mil quilômetros daqui.",
+   "tela": "A Lua fica a uns 380 mil quilômetros daqui."
+  },
+  {
+   "fala": "E nem bem mais perto funciona."
+  },
+  {
+   "fala": "A Estação Espacial voa a cerca de quatrocentos quilômetros de altura.",
+   "tela": "A Estação Espacial voa a cerca de 400 quilômetros de altura."
+  },
+  {
+   "fala": "A muralha tem, em muitos trechos, uns seis metros de largura.",
+   "tela": "A muralha tem, em muitos trechos, uns 6 metros de largura."
+  },
+  {
+   "fala": "E foi feita com pedra e terra do lugar, quase da cor do chão."
+  },
+  {
+   "fala": "Ela simplesmente some na paisagem."
+  },
+  {
+   "fala": "Em dois mil e três, o primeiro astronauta chinês, Yang Liwei, voltou do espaço.",
+   "tela": "Em 2003, o primeiro astronauta chinês, Yang Liwei, voltou do espaço."
+  },
+  {
+   "fala": "Disse que a vista era linda, mas que não viu a muralha."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Em dois mil e quatro, o astronauta Leroy Chiao fotografou o norte da China lá de cima.",
+   "tela": "Em 2004, o astronauta Leroy Chiao fotografou o norte da China lá de cima."
+  },
+  {
+   "fala": "Especialistas acharam um trecho da muralha na foto."
+  },
+  {
+   "fala": "Mas nem o próprio Chiao tinha certeza."
+  },
+  {
+   "fala": "A muralha mede mais de vinte mil quilômetros somando os trechos, e mesmo assim some lá de cima.",
+   "tela": "A muralha mede mais de 20 mil quilômetros somando os trechos, e mesmo assim some lá de cima."
+  },
+  {
+   "fala": "Às vezes, ser enorme não é o mesmo que ser visível."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "18.jpg",
+   "frase": 0,
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 4,
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 16,
+   "focus": [
+    0.25,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}

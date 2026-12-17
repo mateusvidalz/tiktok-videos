@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Baixa uma lista de imagens (Commons ou NASA) numa pasta, numeradas, e monta a folha de contato.
 uso: baixa_lista.py lista.txt pasta
-lista.txt: uma por linha, "File:..." (Commons) ou "nasa:<nasa_id>" (NASA Image Library)."""
+lista.txt: uma por linha, "File:..." (Commons), "nasa:<nasa_id>" (NASA Image Library)
+ou "loc:<id do item>" (Library of Congress, so itens com direitos livres)."""
 import json, os, subprocess, sys, time, urllib.parse, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 UA = "ArenaNeonBot/1.0 (github.com/mateusvidalz/tiktok-videos)"
@@ -16,6 +17,26 @@ def nasa(nid, dest):
     print(f"ok {dest} <- NASA {nid} [Public domain] https://images.nasa.gov/details/{nid}")
 
 
+def loc(iid, dest, maxw=6000):
+    """Library of Congress: baixa o maior JPEG ate maxw de largura e mostra o aviso de direitos."""
+    raw = subprocess.run(["curl", "-s", "--max-time", "90", f"https://www.loc.gov/item/{iid}/?fo=json"],
+                         capture_output=True, check=True).stdout
+    d = json.loads(raw)
+    it = d.get("item", {})
+    r = it.get("rights_advisory") or it.get("rights") or ""
+    r = r[0] if isinstance(r, list) and r else r
+    fs = [f for grp in d["resources"][0]["files"] for f in grp if f.get("mimetype") == "image/jpeg" and f.get("width")]
+    ok = [f for f in fs if f["width"] <= maxw] or fs
+    f = max(ok, key=lambda x: x["width"])
+    subprocess.run(["curl", "-s", "--max-time", "180", "-o", dest, f["url"]], check=True)
+    from PIL import Image
+    im = Image.open(dest).convert("RGB")
+    if max(im.size) > 2400:
+        im.thumbnail((2400, 2400))
+    im.save(dest, quality=92)
+    print(f"ok {dest} <- LoC {iid} {f['width']}x{f['height']} [{str(r)[:70]}] https://www.loc.gov/item/{iid}/")
+
+
 def main():
     lista, pasta = sys.argv[1], sys.argv[2]
     os.makedirs(pasta, exist_ok=True)
@@ -27,6 +48,8 @@ def main():
         try:
             if t.startswith("nasa:"):
                 nasa(t[5:], dest)
+            elif t.startswith("loc:"):
+                loc(t[4:], dest)
             else:
                 subprocess.run([sys.executable, os.path.join(HERE, "commons.py"), "baixa", t, dest, "1280"], check=True)
         except Exception as e:

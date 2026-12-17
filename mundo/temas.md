@@ -19,10 +19,10 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 13 | Megalossauro, o primeiro dinossauro a ganhar nome (1824) | dinossauros | POSTADO 2026-12-15 |
 | 14 | O Tratado de Kadesh, o acordo de paz mais antigo conhecido | pactos, antiguidade | POSTADO 2026-12-15 |
 | 15 | Marie Curie e os cadernos que ainda são radioativos | ciência | POSTADO 2026-12-16 |
-| 16 | A Grande Muralha da China não é visível a olho nu do espaço | ciência | PENDENTE |
+| 16 | A Grande Muralha da China não é visível a olho nu do espaço | ciência | POSTADO 2026-12-17 |
 | 17 | Aníbal atravessou os Alpes com elefantes | guerras da antiguidade | POSTADO 2026-12-16 |
 | 18 | Baleias descendem de animais com pernas | biologia | PENDENTE |
-| 19 | A Torre Eiffel era para ser temporária | objetos, história | PENDENTE |
+| 19 | A Torre Eiffel era para ser temporária | objetos, história | POSTADO 2026-12-17 |
 | 20 | Os vikings chegaram à América antes de Colombo | história | PENDENTE |
 | 21 | A praga da dança de Estrasburgo (1518) | humanidade | PENDENTE |
 | 22 | A Grande Pirâmide foi a construção mais alta por quase 4 mil anos | antiguidade | PENDENTE |
