@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-18-1",
+ "legenda": "Água da rocha",
+ "hook": "Moisés bateu numa rocha\ne saiu água?",
+ "personagem": "Moses, an old man around eighty with a long white beard and white hair, weathered tan skin, wearing a sand beige robe with a dusty blue mantle and a brown leather belt, holding a long wooden shepherd's staff",
+ "end_ref": "Êxodo 17:1-7",
+ "capa_titulo": "A rocha que deu água",
+ "capa_cena": 8,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia Moisés bateu numa rocha e dela saiu água para um povo inteiro?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "A história está no livro de Êxodo, capítulo dezessete.",
+   "tela": "A história está no livro de Êxodo, capítulo 17."
+  },
+  {
+   "fala": "Mas existe um detalhe nessa história que custou caro a Moisés. Qual foi?"
+  },
+  {
+   "fala": "O povo de Israel acampou em Refidim, no meio do deserto."
+  },
+  {
+   "fala": "E ali não havia água para beber."
+  },
+  {
+   "fala": "O povo reclamou e brigou com Moisés."
+  },
+  {
+   "fala": "Então Deus mandou ele pegar a vara e ir até uma rocha, em Horebe."
+  },
+  {
+   "fala": "Em Êxodo, capítulo dezessete, está escrito:",
+   "tela": "Em Êxodo, capítulo 17, está escrito:"
+  },
+  {
+   "fala": "Eis que eu estarei ali diante de ti sobre a rocha, em Horebe, e tu ferirás a rocha, e dela sairão águas e o povo beberá.",
+   "tipo": "verso",
+   "verso": "Eis que eu estarei ali diante de ti sobre a rocha, em Horebe, e tu ferirás a rocha, e dela sairão águas e o povo beberá.",
+   "ref": "Êxodo 17:6"
+  },
+  {
+   "fala": "E da pedra seca saiu água para o povo inteiro."
+  },
+  {
+   "fala": "Aquele lugar ganhou o nome de Massá e Meribá, por causa da briga do povo."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Muitos anos depois, em Cades, faltou água de novo."
+  },
+  {
+   "fala": "Dessa vez, Deus mandou Moisés falar com a rocha."
+  },
+  {
+   "fala": "Mas Moisés levantou a mão e bateu nela duas vezes.",
+   "destaque": "2 vezes"
+  },
+  {
+   "fala": "A água saiu do mesmo jeito."
+  },
+  {
+   "fala": "Só que, por causa disso, Moisés não entrou na terra prometida."
+  },
+  {
+   "fala": "Uma rocha, duas ordens diferentes, e um detalhe que mudou o fim da história dele."
+  }
+ ],
+ "cenas": [
+  "Moses striking a huge red sandstone rock with his wooden staff, a powerful burst of clear sparkling water gushing out of the rock, dramatic golden desert light, very cinematic",
+  "a vast dry desert camp of tents at Rephidim under a blazing pale sky, cracked earth, Moses standing large in the foreground looking at the horizon",
+  "Moses standing in the desert, worried expression, holding his staff, empty clay water jars at his feet",
+  "a thirsty crowd of Israelite men and women with empty clay jars gathered around Moses in a desert camp, Moses large in the center raising his hands",
+  "Moses kneeling alone in prayer on a desert hill at dusk, staff beside him, soft ochre sky",
+  "Moses walking with his staff toward tall rocky mountains of Horeb, a few elders with grey beards following him",
+  "Moses standing before a giant smooth boulder at the foot of a mountain, staff raised high, elders watching behind him",
+  "close view of Moses, wise face, white beard, both hands on his staff, golden rays of light from the sky behind him",
+  "clear water streaming down from a split rock into a pool in the desert, people and sheep drinking happily, Moses watching in the background",
+  "a sunset desert landscape with a quiet stream flowing from a rock between sand dunes, Moses small figure resting under palm trees",
+  "Moses older and tired, standing before another large rock in the wilderness of Kadesh, a crowd behind him, his staff raised high in the air, tense moment",
+  "Moses on a mountain top at golden sunset looking far away at a green promised land with rivers and hills, staff in hand, gentle melancholy"
+ ]
+}

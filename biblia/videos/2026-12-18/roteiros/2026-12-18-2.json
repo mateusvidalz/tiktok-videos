@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-18-2",
+ "legenda": "A sarça ardente",
+ "hook": "um fogo que queimava\nsem destruir nada?",
+ "personagem": "Moses, an old man around eighty with a long white beard and white hair, weathered tan skin, wearing a sand beige robe with a dusty blue mantle and a brown leather belt, holding a long wooden shepherd's staff",
+ "end_ref": "Êxodo 3:1-14",
+ "capa_titulo": "O fogo que não queimava",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia existe um fogo que queimava sem destruir nada?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Isso aconteceu com Moisés, no livro de Êxodo, capítulo três.",
+   "tela": "Isso aconteceu com Moisés, no livro de Êxodo, capítulo 3."
+  },
+  {
+   "fala": "E o que saiu daquele fogo mudou a vida dele para sempre. Mas o quê?"
+  },
+  {
+   "fala": "Moisés tinha fugido do Egito e vivia em Midiã."
+  },
+  {
+   "fala": "Cuidava das ovelhas de Jetro, o seu sogro."
+  },
+  {
+   "fala": "Um dia, levou o rebanho até o monte Horebe."
+  },
+  {
+   "fala": "E viu algo estranho."
+  },
+  {
+   "fala": "Em Êxodo, capítulo três, está escrito:",
+   "tela": "Em Êxodo, capítulo 3, está escrito:"
+  },
+  {
+   "fala": "E apareceu-lhe o anjo do Senhor em uma chama de fogo do meio duma sarça; e olhou, e eis que a sarça ardia no fogo, e a sarça não se consumia.",
+   "tipo": "verso",
+   "verso": "E apareceu-lhe o anjo do Senhor em uma chama de fogo do meio duma sarça; e olhou, e eis que a sarça ardia no fogo, e a sarça não se consumia.",
+   "ref": "Êxodo 3:2"
+  },
+  {
+   "fala": "Moisés chegou perto para ver."
+  },
+  {
+   "fala": "Então Deus o chamou pelo nome, do meio da sarça."
+  },
+  {
+   "fala": "E mandou tirar os sapatos, porque aquele lugar era terra santa."
+  },
+  {
+   "fala": "Ali, Deus chamou Moisés para libertar o seu povo."
+  },
+  {
+   "fala": "E revelou o seu nome: Eu sou o que sou."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Moisés não era nenhum jovem."
+  },
+  {
+   "fala": "Ele passou quarenta anos no deserto cuidando de ovelhas.",
+   "tela": "Ele passou 40 anos no deserto cuidando de ovelhas.",
+   "destaque": "40 anos"
+  },
+  {
+   "fala": "E quando falou com o Faraó, já tinha oitenta anos.",
+   "tela": "E quando falou com o Faraó, já tinha 80 anos.",
+   "destaque": "80 anos"
+  },
+  {
+   "fala": "Para Deus, nunca é tarde para começar a maior missão da sua vida."
+  },
+  {
+   "fala": "Comenta aqui se você já conhecia essa história.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "Moses standing in awe before a desert bush wrapped in bright glowing golden and orange flames, the green leaves intact and unburnt, dramatic warm light on his face, very cinematic",
+  "Moses as a shepherd leading a flock of white sheep across a wide golden desert of Midian, soft morning light",
+  "Moses sitting on a rock watching his sheep near a desert well, palm trees, calm afternoon",
+  "Moses walking with his staff and sheep up the rocky slopes of a tall mountain, Horeb, under a dusty blue sky",
+  "Moses stopping on the mountain path, shading his eyes with his hand, a distant golden glow among the rocks",
+  "a small green desert bush burning with soft golden flames on a mountain slope, leaves untouched, sheep grazing nearby",
+  "Moses walking closer to the glowing burning bush, curious, holding his staff, warm light around",
+  "Moses kneeling and taking off his leather sandals in front of the flaming bush, head bowed, holy atmosphere",
+  "Moses on his knees with his face hidden in his hands before the bright burning bush, rays of golden light",
+  "Moses standing and listening, one hand on his chest, the burning bush glowing beside him, starry evening sky",
+  "Moses walking down the mountain with his staff at sunset, determined look, sheep behind him",
+  "Moses standing before a grand Egyptian palace with tall columns, small and brave, staff in hand, golden evening light"
+ ]
+}

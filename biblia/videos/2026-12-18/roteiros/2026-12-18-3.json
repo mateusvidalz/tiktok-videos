@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-18-3",
+ "legenda": "O mar se abriu",
+ "hook": "o mar se abriu e o povo\natravessou a pé?",
+ "personagem": "Moses, an old man around eighty with a long white beard and white hair, weathered tan skin, wearing a sand beige robe with a dusty blue mantle and a brown leather belt, holding a long wooden shepherd's staff",
+ "end_ref": "Êxodo 14:5-29",
+ "capa_titulo": "O dia em que o mar se abriu",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia o mar se abriu e um povo inteiro atravessou a pé, em terra seca?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "A história está em Êxodo, capítulo catorze, com Moisés.",
+   "tela": "A história está em Êxodo, capítulo 14, com Moisés."
+  },
+  {
+   "fala": "Mas o que impediu o exército do Egito de alcançar o povo à noite?"
+  },
+  {
+   "fala": "Israel tinha acabado de sair do Egito."
+  },
+  {
+   "fala": "Eram cerca de seiscentos mil homens a pé, sem contar as crianças.",
+   "tela": "Eram cerca de 600 mil homens a pé, sem contar as crianças.",
+   "destaque": "600 mil"
+  },
+  {
+   "fala": "Mas o Faraó mudou de ideia e foi atrás deles."
+  },
+  {
+   "fala": "Com seiscentos carros escolhidos e todos os carros do Egito.",
+   "tela": "Com 600 carros escolhidos e todos os carros do Egito."
+  },
+  {
+   "fala": "Na frente, o mar. Atrás, o exército."
+  },
+  {
+   "fala": "Em Êxodo, capítulo catorze, está escrito:",
+   "tela": "Em Êxodo, capítulo 14, está escrito:"
+  },
+  {
+   "fala": "Então Moisés estendeu a sua mão sobre o mar, e o Senhor fez retirar o mar por um forte vento oriental toda aquela noite; e o mar tornou-se em seco, e as águas foram partidas.",
+   "tipo": "verso",
+   "verso": "Então Moisés estendeu a sua mão sobre o mar, e o Senhor fez retirar o mar por um forte vento oriental toda aquela noite; e o mar tornou-se em seco, e as águas foram partidas.",
+   "ref": "Êxodo 14:21"
+  },
+  {
+   "fala": "As águas ficaram como um muro, à direita e à esquerda."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Lembra da pergunta? A resposta é uma nuvem."
+  },
+  {
+   "fala": "A coluna de nuvem que ia na frente do povo passou para trás."
+  },
+  {
+   "fala": "Para os egípcios, ela era escuridão."
+  },
+  {
+   "fala": "Para Israel, ela iluminava a noite."
+  },
+  {
+   "fala": "Por isso, a noite inteira, um não chegou perto do outro."
+  },
+  {
+   "fala": "A mesma nuvem foi trevas para um lado e luz para o outro."
+  }
+ ],
+ "cenas": [
+  "Moses standing on a rock with his arms and staff raised high as the Red Sea splits into two gigantic towering walls of deep blue water, a dry path in the middle, dramatic sky, very cinematic",
+  "a long caravan of Israelite families with tents, donkeys and sheep leaving Egypt across the desert, pyramids far behind, Moses large leading at the front",
+  "Moses walking at the head of a huge crowd of families in the desert at sunrise, staff in hand",
+  "Pharaoh, a stern Egyptian king in a blue and gold striped headdress, standing on a palace terrace pointing toward the desert, no text",
+  "many Egyptian horse-drawn war chariots racing across the desert raising clouds of dust, seen from far away, no violence",
+  "the Israelite camp on the shore of a wide sea at dusk, worried families, Moses large in the foreground looking at the water",
+  "Moses stretching his hand and staff over the sea at night, a strong wind blowing his robe and beard, waves rising",
+  "families with children and sheep walking on a dry seabed between two tall glassy walls of blue water with fish visible inside, Moses guiding them",
+  "a giant pillar of soft white cloud standing between two camps in the desert night, one side dark, the other side glowing with warm light",
+  "the Israelite camp at night lit by a soft golden glow from a tall cloud pillar, people resting peacefully, Moses watching",
+  "Moses standing on the far shore at sunrise with his staff, the sea calm behind him, people arriving safe",
+  "Moses and his sister Miriam with a tambourine and joyful families celebrating on the beach at dawn, golden light"
+ ]
+}
