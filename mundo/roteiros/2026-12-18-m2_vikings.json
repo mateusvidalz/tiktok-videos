@@ -1,0 +1,290 @@
+{
+ "id": "2026-12-18-m2",
+ "tema": "Os vikings chegaram à América antes de Colombo",
+ "legenda": "Vikings antes de Colombo?",
+ "capa_titulo": "Vikings na América antes de Colombo",
+ "creditos": "Imagens em domínio público: Wikimedia Commons, NASA Image Library e Library of Congress",
+ "musica": "../musica/hebrides.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Quase quinhentos anos antes de Colombo, os vikings já tinham pisado na América.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Mas como alguém descobriu o ano exato dessa viagem?"
+  },
+  {
+   "fala": "As sagas islandesas, escritas séculos depois, falavam de Leif Erikson."
+  },
+  {
+   "fala": "Por volta do ano mil, ele teria navegado da Groenlândia para o oeste.",
+   "tela": "Por volta do ano 1000, ele teria navegado da Groenlândia para o oeste."
+  },
+  {
+   "fala": "E chegou a uma terra que chamou de Vinlândia."
+  },
+  {
+   "fala": "Por muito tempo, muita gente achou que era só lenda."
+  },
+  {
+   "fala": "Em mil novecentos e sessenta, o casal Ingstad achou ruínas na Terra Nova, no Canadá.",
+   "tela": "Em 1960, o casal Ingstad achou ruínas na Terra Nova, no Canadá."
+  },
+  {
+   "fala": "Eram casas de turfa iguais às dos vikings da Islândia."
+  },
+  {
+   "fala": "Tinha até pregos de ferro e uma oficina de ferreiro."
+  },
+  {
+   "fala": "Em dois mil e vinte e um, cientistas examinaram a madeira cortada pelos vikings.",
+   "tela": "Em 2021, cientistas examinaram a madeira cortada pelos vikings."
+  },
+  {
+   "fala": "Nos anéis das árvores, acharam a marca de uma tempestade solar do ano novecentos e noventa e três.",
+   "tela": "Nos anéis das árvores, acharam a marca de uma tempestade solar do ano 993."
+  },
+  {
+   "fala": "Contando os anéis a partir dela, chegaram à data exata."
+  },
+  {
+   "fala": "A madeira foi cortada no ano mil e vinte e um.",
+   "tela": "A madeira foi cortada no ano 1021."
+  },
+  {
+   "fala": "Quatrocentos e setenta e um anos antes de Colombo chegar.",
+   "tela": "471 anos antes de Colombo chegar."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Os cortes foram feitos com lâminas de metal, que os povos da região não usavam."
+  },
+  {
+   "fala": "É o único povoado viking confirmado em toda a América."
+  },
+  {
+   "fala": "O céu marcou a data, e as árvores guardaram o segredo por mil anos."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 4,
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 14,
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 15,
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  }
+ ]
+}

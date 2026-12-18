@@ -1,0 +1,301 @@
+{
+ "id": "2026-12-18-m1",
+ "tema": "Baleias descendem de animais com pernas",
+ "legenda": "Baleias já tiveram patas?",
+ "capa_titulo": "A baleia já andou em terra",
+ "creditos": "Imagens em domínio público: Wikimedia Commons, NASA Image Library e Library of Congress",
+ "musica": "../musica/gymnopedie1.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "As baleias descendem de um animal de quatro patas que andava em terra firme.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Como um bicho de patas virou o maior animal do planeta?"
+  },
+  {
+   "fala": "Há cerca de cinquenta milhões de anos, no atual Paquistão, vivia o Pakicetus.",
+   "tela": "Há cerca de 50 milhões de anos, no atual Paquistão, vivia o Pakicetus."
+  },
+  {
+   "fala": "Ele era do tamanho de um lobo e caminhava perto dos rios."
+  },
+  {
+   "fala": "Mas tinha um detalhe escondido dentro do crânio."
+  },
+  {
+   "fala": "Um osso do ouvido com o mesmo formato do ouvido das baleias de hoje."
+  },
+  {
+   "fala": "Depois veio o Ambulocetus, cujo nome quer dizer baleia que anda e nada."
+  },
+  {
+   "fala": "Ele caçava na beira da água, parecido com um crocodilo."
+  },
+  {
+   "fala": "Geração após geração, as patas da frente viraram nadadeiras."
+  },
+  {
+   "fala": "E as de trás foram encolhendo."
+  },
+  {
+   "fala": "O Basilossauro, de uns quarenta milhões de anos atrás, tinha mais de quinze metros.",
+   "tela": "O Basilossauro, de uns 40 milhões de anos atrás, tinha mais de 15 metros."
+  },
+  {
+   "fala": "E ainda carregava pernas traseiras minúsculas, que já não serviam para andar."
+  },
+  {
+   "fala": "Até hoje, muitas baleias guardam pequenos ossos de quadril dentro do corpo."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "O parente vivo mais próximo das baleias não é nenhum peixe."
+  },
+  {
+   "fala": "É o hipopótamo."
+  },
+  {
+   "fala": "O DNA mostra que os dois vêm de um mesmo ancestral."
+  },
+  {
+   "fala": "A resposta para a pergunta é tempo: milhões de anos de pequenas mudanças."
+  },
+  {
+   "fala": "Da próxima vez que vir uma baleia, lembre que ela já teve patas."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 4,
+   "focus": [
+    0.75,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 5,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 10,
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 12,
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 17,
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 18,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}
