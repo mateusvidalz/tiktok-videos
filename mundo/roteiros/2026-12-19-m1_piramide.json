@@ -1,0 +1,348 @@
+{
+ "id": "2026-12-19-m1",
+ "tema": "A Grande Pirâmide foi a construção mais alta por quase 4 mil anos",
+ "legenda": "Quase 4 milênios invicta",
+ "capa_titulo": "A pirâmide que reinou 4 mil anos",
+ "creditos": "Imagens em domínio público: Wikimedia Commons e NASA Image Library",
+ "musica": "../musica/nocturne_emenor.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Durante quase quatro mil anos, a construção mais alta do mundo foi uma pirâmide.",
+   "tela": "Durante quase 4 mil anos, a construção mais alta do mundo foi uma pirâmide.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "A Grande Pirâmide de Gizé, no Egito."
+  },
+  {
+   "fala": "E o que finalmente passou a altura dela?"
+  },
+  {
+   "fala": "Ela foi erguida por volta de dois mil quinhentos e sessenta antes de Cristo, para o faraó Quéops.",
+   "tela": "Ela foi erguida por volta de 2560 a.C., para o faraó Quéops."
+  },
+  {
+   "fala": "A obra levou cerca de vinte anos.",
+   "tela": "A obra levou cerca de 20 anos."
+  },
+  {
+   "fala": "Foram uns dois milhões e trezentos mil blocos de pedra.",
+   "tela": "Foram uns 2,3 milhões de blocos de pedra."
+  },
+  {
+   "fala": "Em média, cada bloco pesava mais que um carro."
+  },
+  {
+   "fala": "No fim, ela chegou a cento e quarenta e seis metros de altura.",
+   "tela": "No fim, ela chegou a 146 metros de altura."
+  },
+  {
+   "fala": "É como um prédio de quase cinquenta andares.",
+   "tela": "É como um prédio de quase 50 andares."
+  },
+  {
+   "fala": "E ela nem era cor de areia."
+  },
+  {
+   "fala": "Era coberta de calcário branco, que brilhava ao sol."
+  },
+  {
+   "fala": "Quase todo foi arrancado para construir o Cairo."
+  },
+  {
+   "fala": "Os lados apontam certinho para os quatro pontos cardeais."
+  },
+  {
+   "fala": "E não foi feita por escravos, mas por trabalhadores pagos."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Cleópatra viveu mais perto da chegada do homem à Lua do que da construção dessa pirâmide."
+  },
+  {
+   "fala": "Para ela, a pirâmide já era uma antiguidade."
+  },
+  {
+   "fala": "Agora, a resposta."
+  },
+  {
+   "fala": "Só no começo dos anos mil e trezentos uma torre passou a pirâmide.",
+   "tela": "Só no começo dos anos 1300 uma torre passou a pirâmide."
+  },
+  {
+   "fala": "Era a torre da Catedral de Lincoln, na Inglaterra."
+  },
+  {
+   "fala": "Quase quarenta séculos no topo, e quem tirou o recorde foi uma igreja."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "03.jpg",
+   "frase": 0,
+   "focus": [
+    0.65,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 3,
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 6,
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 7,
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 8,
+   "focus": [
+    0.7,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 10,
+   "focus": [
+    0.75,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.8
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 14,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 15,
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 17,
+   "focus": [
+    0.7,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 18,
+   "focus": [
+    0.47,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 19,
+   "focus": [
+    0.38,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 20,
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  }
+ ]
+}

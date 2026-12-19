@@ -35,8 +35,8 @@ def dur_of(p):
     return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p]).strip())
 
 
-def speech_segments(p):
-    log = subprocess.run(["ffmpeg", "-i", p, "-af", "silencedetect=noise=-35dB:d=0.15", "-f", "null", "-"],
+def speech_segments(p, noise=-35):
+    log = subprocess.run(["ffmpeg", "-i", p, "-af", f"silencedetect=noise={noise}dB:d=0.15", "-f", "null", "-"],
                          capture_output=True, text=True).stderr
     st = [float(x) for x in re.findall(r"silence_start: ([0-9.]+)", log)]
     en = [float(x) for x in re.findall(r"silence_end: ([0-9.]+)", log)]
@@ -90,6 +90,8 @@ def prepara_voz(voz, work, rid, nfr):
     vr = os.path.join(work, rid + "_voz_final.wav")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", voz, "-af", f"atempo={tempo:.4f}", "-ar", "44100", vr], check=True)
     segs, vdur = speech_segments(vr)
+    if len(segs) < nfr * 0.6:  # piso de ruido mais alto: tenta limiar menos sensivel
+        segs, vdur = speech_segments(vr, -30)
     if vdur > DUR - 1.2 or vdur < 50 or len(segs) < nfr * 0.6:
         sys.exit(f"ERRO VOZ: voz final {vdur:.1f}s, {len(segs)} trechos para {nfr} frases")
     print(f"voz bruta {raw:.1f}s, tempo {tempo:.3f}, final {vdur:.1f}s, {len(segs)} trechos")

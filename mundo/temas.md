@@ -24,8 +24,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 18 | Baleias descendem de animais com pernas | biologia | POSTADO 2026-12-18 |
 | 19 | A Torre Eiffel era para ser temporária | objetos, história | POSTADO 2026-12-17 |
 | 20 | Os vikings chegaram à América antes de Colombo | história | POSTADO 2026-12-18 |
-| 21 | A praga da dança de Estrasburgo (1518) | humanidade | PENDENTE |
-| 22 | A Grande Pirâmide foi a construção mais alta por quase 4 mil anos | antiguidade | PENDENTE |
+| 21 | A praga da dança de Estrasburgo (1518) | humanidade | POSTADO 2026-12-19 |
+| 22 | A Grande Pirâmide foi a construção mais alta por quase 4 mil anos | antiguidade | POSTADO 2026-12-19 |
 | 23 | Por que o céu é azul | física | PENDENTE |
 | 24 | Tardígrados sobreviveram ao vácuo do espaço | animais, ciência | PENDENTE |
 | 25 | A invenção do lápis e a mina de grafite de Borrowdale | objetos | PENDENTE |

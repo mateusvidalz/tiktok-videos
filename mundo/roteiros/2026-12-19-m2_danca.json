@@ -1,0 +1,347 @@
+{
+ "id": "2026-12-19-m2",
+ "tema": "A praga da dança de Estrasburgo (1518)",
+ "legenda": "A cidade que dançou",
+ "capa_titulo": "A epidemia de dança de 1518",
+ "creditos": "Imagens em domínio público: Wikimedia Commons",
+ "musica": "../musica/morte_aase.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Em mil quinhentos e dezoito, uma cidade inteira foi tomada por uma epidemia de dança.",
+   "tela": "Em 1518, uma cidade inteira foi tomada por uma epidemia de dança.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Foi em Estrasburgo, hoje na França, em julho."
+  },
+  {
+   "fala": "E ninguém sabia responder: por que eles não paravam?"
+  },
+  {
+   "fala": "Começou com uma mulher chamada Frau Troffea."
+  },
+  {
+   "fala": "Ela saiu na rua e começou a dançar, sozinha, sem música."
+  },
+  {
+   "fala": "Dançou por dias, parando só para dormir."
+  },
+  {
+   "fala": "Em poucos dias, mais de trinta dançavam com ela.",
+   "tela": "Em poucos dias, mais de 30 dançavam com ela."
+  },
+  {
+   "fala": "Em agosto, alguns relatos falavam em até quatrocentos.",
+   "tela": "Em agosto, alguns relatos falavam em até 400."
+  },
+  {
+   "fala": "Os médicos da época culparam o sangue superaquecido."
+  },
+  {
+   "fala": "A receita foi estranha: dançar ainda mais."
+  },
+  {
+   "fala": "A cidade abriu salões e contratou músicos."
+  },
+  {
+   "fala": "Deu errado, e mais gente entrou na roda."
+  },
+  {
+   "fala": "Então proibiram a dança em público, e depois até a música."
+  },
+  {
+   "fala": "Os dançarinos foram levados a um santuário de São Vito."
+  },
+  {
+   "fala": "Lá, calçaram sapatos vermelhos molhados com água benta."
+  },
+  {
+   "fala": "Em setembro, a epidemia finalmente acabou."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Não foi a única: a região teve outros surtos de dança na Idade Média."
+  },
+  {
+   "fala": "E dança de São Vito virou, séculos depois, apelido de uma doença dos nervos."
+  },
+  {
+   "fala": "Mas por que não paravam? A explicação mais aceita hoje é a histeria coletiva."
+  },
+  {
+   "fala": "A região vivia anos de fome, doença e medo."
+  },
+  {
+   "fala": "O corpo dançava o que a mente não aguentava mais."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.4,
+    0.62
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 3,
+   "focus": [
+    0.78,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 8,
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 11,
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 15,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 19,
+   "focus": [
+    0.35,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 21,
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  }
+ ]
+}
