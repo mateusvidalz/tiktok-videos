@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-19-1",
+ "legenda": "A idade de Noé",
+ "hook": "Noé tinha 600 anos\nquando veio\no dilúvio?",
+ "personagem": "Noah, a very old man with a long flowing white beard and long white hair, weathered tan skin, wearing a sand beige robe with a sage green mantle and a brown rope belt",
+ "end_ref": "Gênesis 5:32; 7:6; 9:28-29",
+ "capa_titulo": "A idade de Noé no dilúvio",
+ "capa_cena": 0,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia Noé já tinha seiscentos anos quando o dilúvio começou?",
+   "tela": "Você sabia que na Bíblia Noé já tinha 600 anos quando o dilúvio começou?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "A história está no livro de Gênesis, capítulo sete.",
+   "tela": "A história está no livro de Gênesis, capítulo 7."
+  },
+  {
+   "fala": "Mas a idade dele esconde uma surpresa maior. Quantos anos Noé viveu no total?"
+  },
+  {
+   "fala": "Naquele tempo, a terra estava cheia de violência."
+  },
+  {
+   "fala": "Mas Noé achou graça aos olhos do Senhor."
+  },
+  {
+   "fala": "Deus mandou que ele construísse uma arca de madeira."
+  },
+  {
+   "fala": "Ela tinha trezentos côvados de comprimento.",
+   "tela": "Ela tinha 300 côvados de comprimento.",
+   "destaque": "300 côvados"
+  },
+  {
+   "fala": "Com cinquenta de largura e trinta de altura.",
+   "tela": "Com 50 de largura e 30 de altura."
+  },
+  {
+   "fala": "Isso dá mais de cento e trinta metros.",
+   "tela": "Isso dá mais de 130 metros."
+  },
+  {
+   "fala": "E Noé fez tudo o que Deus mandou."
+  },
+  {
+   "fala": "Quando Noé tinha quinhentos anos, nasceram seus filhos Sem, Cão e Jafé.",
+   "tela": "Quando Noé tinha 500 anos, nasceram seus filhos Sem, Cão e Jafé."
+  },
+  {
+   "fala": "E cem anos depois, vieram as águas.",
+   "tela": "E 100 anos depois, vieram as águas."
+  },
+  {
+   "fala": "Em Gênesis, capítulo sete, está escrito:",
+   "tela": "Em Gênesis, capítulo 7, está escrito:"
+  },
+  {
+   "fala": "E era Noé da idade de seiscentos anos, quando o dilúvio das águas veio sobre a terra.",
+   "tipo": "verso",
+   "verso": "E era Noé da idade de seiscentos anos, quando o dilúvio das águas veio sobre a terra.",
+   "ref": "Gênesis 7:6"
+  },
+  {
+   "fala": "Choveu quarenta dias e quarenta noites.",
+   "tela": "Choveu 40 dias e 40 noites.",
+   "destaque": "40 dias"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Depois do dilúvio, Noé ainda viveu trezentos e cinquenta anos.",
+   "tela": "Depois do dilúvio, Noé ainda viveu 350 anos.",
+   "destaque": "350 anos"
+  },
+  {
+   "fala": "Ele viu o mundo antes e depois das águas."
+  },
+  {
+   "fala": "No total, foram novecentos e cinquenta anos de vida.",
+   "tela": "No total, foram 950 anos de vida.",
+   "destaque": "950 anos"
+  },
+  {
+   "fala": "Isso é quase um milênio inteiro."
+  },
+  {
+   "fala": "Da próxima vez que alguém disser que está velho demais para recomeçar, lembra de Noé."
+  }
+ ],
+ "cenas": [
+  "Noah standing tall on the deck of the huge wooden ark under a dramatic stormy sky, heavy rain, giant waves, a single beam of golden light breaking through the clouds onto him",
+  "Noah sitting peacefully under an olive tree in an ancient village at golden hour, hands resting on his knees",
+  "close portrait of Noah looking up thoughtfully at a starry night sky over rolling hills",
+  "a wide view of an ancient land with dark clouds gathering over rocky hills and small stone villages, moody sky",
+  "Noah kneeling in prayer on a green hill, warm golden light falling on him from the sky",
+  "Noah with his three adult sons cutting large wooden beams in a forest clearing, sawdust in the sunlight",
+  "the enormous unfinished wooden ark frame rising high above Noah, who looks tiny beside it, wide view, sunny sky",
+  "Noah walking along the side of the finished ark, showing its gigantic length stretching into the distance",
+  "Noah with his three adult sons and their wives standing together in front of their stone house, family portrait, warm light",
+  "pairs of animals, elephants, giraffes, lions and sheep, walking up a wooden ramp into the ark while Noah guides them",
+  "the ark floating alone on an endless calm sea under a soft rainbow sky after the rain",
+  "old Noah standing on a green mountainside beside the resting ark, a white dove flying toward him, sunrise"
+ ]
+}

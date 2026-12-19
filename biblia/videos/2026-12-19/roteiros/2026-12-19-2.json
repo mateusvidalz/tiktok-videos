@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-19-2",
+ "legenda": "Cinco pães, dois peixes",
+ "hook": "o lanche de um menino\nalimentou 5 mil\nhomens?",
+ "personagem": "Jesus, a man in his thirties with shoulder-length brown hair and a short brown beard, wearing a cream white robe with a dusty blue mantle; and a boy of about ten with curly dark hair in a simple ochre tunic carrying a small woven basket",
+ "end_ref": "João 6:5-13",
+ "capa_titulo": "Cinco pães para uma multidão",
+ "capa_cena": 11,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia o lanche de um menino alimentou quase cinco mil homens?",
+   "tela": "Você sabia que na Bíblia o lanche de um menino alimentou quase 5 mil homens?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Essa história está no Evangelho de João, capítulo seis.",
+   "tela": "Essa história está no Evangelho de João, capítulo 6."
+  },
+  {
+   "fala": "E no final, Jesus fez um pedido curioso. Qual foi?"
+  },
+  {
+   "fala": "Uma grande multidão seguia Jesus perto do mar da Galileia."
+  },
+  {
+   "fala": "Eles tinham visto os sinais que ele fazia nos doentes."
+  },
+  {
+   "fala": "Era perto da Páscoa."
+  },
+  {
+   "fala": "Jesus perguntou a Filipe onde comprariam pão para tanta gente."
+  },
+  {
+   "fala": "Mas Jesus já sabia o que ia fazer."
+  },
+  {
+   "fala": "Filipe respondeu que nem duzentos dinheiros de pão bastariam.",
+   "tela": "Filipe respondeu que nem 200 dinheiros de pão bastariam."
+  },
+  {
+   "fala": "Então André, irmão de Pedro, falou de um rapaz."
+  },
+  {
+   "fala": "Em João, capítulo seis, está escrito:",
+   "tela": "Em João, capítulo 6, está escrito:"
+  },
+  {
+   "fala": "Está aqui um rapaz que tem cinco pães de cevada e dois peixinhos; mas que é isto para tantos?",
+   "tipo": "verso",
+   "verso": "Está aqui um rapaz que tem cinco pães de cevada e dois peixinhos; mas que é isto para tantos?",
+   "ref": "João 6:9"
+  },
+  {
+   "fala": "Jesus mandou o povo sentar na relva."
+  },
+  {
+   "fala": "Deu graças e repartiu os pães e os peixes."
+  },
+  {
+   "fala": "E cada um comeu quanto quis."
+  },
+  {
+   "fala": "Eram quase cinco mil homens.",
+   "tela": "Eram quase 5 mil homens.",
+   "destaque": "5 mil homens"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Fora a ressurreição, esse é o único milagre de Jesus contado nos quatro evangelhos.",
+   "tela": "Fora a ressurreição, esse é o único milagre de Jesus contado nos 4 evangelhos."
+  },
+  {
+   "fala": "E o pedido curioso? Jesus mandou recolher os pedaços que sobraram, para que nada se perca."
+  },
+  {
+   "fala": "Encheram doze cestos.",
+   "tela": "Encheram 12 cestos.",
+   "destaque": "12 cestos"
+  },
+  {
+   "fala": "Sobrou muito mais do que tinha no começo. Pouco nas mãos de Jesus vira muito."
+  }
+ ],
+ "cenas": [
+  "Jesus on a green hillside lifting five round loaves of bread toward a glowing golden sky, a huge crowd seated on the grass below, warm sunlight rays",
+  "a great crowd of people in simple robes walking along the shore of the blue Sea of Galilee toward green hills",
+  "close portrait of Jesus smiling gently, looking thoughtful, olive trees behind him",
+  "Jesus standing on a grassy hill looking at a crowd stretching to the horizon, sea in the background",
+  "Jesus talking with a bearded disciple in a brown robe, both standing among olive trees",
+  "the bearded disciple spreading empty hands with a worried expression, crowd behind him on the hills",
+  "another disciple with a short dark beard bringing the boy with his small basket to Jesus",
+  "the boy holding up his little woven basket with five round barley loaves and two small fish, close view, soft light",
+  "hundreds of people sitting in groups on lush green grass on a hillside, wide view, golden afternoon",
+  "Jesus breaking bread and handing it to disciples who carry baskets to the seated crowd",
+  "happy families sitting on the grass eating bread and fish together, children smiling, sunset light",
+  "twelve large woven baskets full of bread pieces lined up on the grass, Jesus and the boy standing beside them smiling"
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-19-3",
+ "legenda": "Vale dos ossos secos",
+ "hook": "um vale cheio\nde ossos secos\nvoltou à vida?",
+ "personagem": "Ezekiel, a man in his forties with a dark brown beard and dark hair, wearing a dusty blue robe with an ochre gold mantle and a brown belt",
+ "end_ref": "Ezequiel 37:1-10",
+ "capa_titulo": "O vale dos ossos secos",
+ "capa_cena": 11,
+ "frases": [
+  {
+   "fala": "Você sabia que na Bíblia um vale cheio de ossos secos voltou à vida?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Isso aconteceu numa visão do profeta Ezequiel, no capítulo trinta e sete do livro dele.",
+   "tela": "Isso aconteceu numa visão do profeta Ezequiel, no capítulo 37 do livro dele."
+  },
+  {
+   "fala": "E no final, aqueles ossos viraram algo que ninguém esperava. O quê?"
+  },
+  {
+   "fala": "Deus levou Ezequiel no Espírito até um vale."
+  },
+  {
+   "fala": "O chão estava coberto de ossos. Eram muitos, e estavam sequíssimos."
+  },
+  {
+   "fala": "Então Deus fez uma pergunta: porventura viverão estes ossos?"
+  },
+  {
+   "fala": "Ezequiel respondeu: Senhor Deus, tu o sabes."
+  },
+  {
+   "fala": "Deus prometeu: porei em vós o espírito, e vivereis."
+  },
+  {
+   "fala": "Deus mandou que ele profetizasse sobre os ossos. E ele obedeceu."
+  },
+  {
+   "fala": "Em Ezequiel, capítulo trinta e sete, está escrito:",
+   "tela": "Em Ezequiel, capítulo 37, está escrito:"
+  },
+  {
+   "fala": "E houve um ruído, enquanto eu profetizava; e eis que se fez um rebuliço, e os ossos se achegaram, cada osso ao seu osso.",
+   "tipo": "verso",
+   "verso": "E houve um ruído, enquanto eu profetizava; e eis que se fez um rebuliço, e os ossos se achegaram, cada osso ao seu osso.",
+   "ref": "Ezequiel 37:7"
+  },
+  {
+   "fala": "Cada osso encontrou o seu lugar."
+  },
+  {
+   "fala": "Depois vieram nervos, cresceu a carne e a pele cobriu tudo."
+  },
+  {
+   "fala": "Mas ainda não havia espírito neles."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Deus mandou chamar o espírito dos quatro ventos.",
+   "tela": "Deus mandou chamar o espírito dos 4 ventos.",
+   "destaque": "4 ventos"
+  },
+  {
+   "fala": "O espírito entrou neles, e eles se puseram em pé."
+  },
+  {
+   "fala": "Aqueles ossos viraram um exército grande em extremo.",
+   "destaque": "um exército"
+  },
+  {
+   "fala": "Onde só havia ossos secos, Deus fez nascer vida."
+  },
+  {
+   "fala": "Comenta aqui se você já conhecia essa história.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "Ezekiel standing on a rock with arms raised in a vast valley, a great crowd of people rising up and standing on the valley floor, powerful golden wind swirling across the sky",
+  "Ezekiel walking alone through a wide dry desert valley at dawn, soft dusty light",
+  "close portrait of Ezekiel looking amazed and wondering, wind in his hair, golden sky behind",
+  "Ezekiel carried by a soft glowing wind of light over desert hills, robes flowing",
+  "a wide quiet valley floor covered with old pale weathered bones half buried in sand, storybook style, gentle and not scary, Ezekiel small in the distance",
+  "Ezekiel kneeling at the edge of the dry valley looking up at bright clouds in the sky",
+  "Ezekiel with his hands open, speaking humbly toward the sky, warm light on his face",
+  "Ezekiel standing on a rock with one arm stretched out over the valley, speaking boldly",
+  "Ezekiel walking among the pale bones as golden dust swirls in the air around him",
+  "swirls of golden light and dust moving across the valley floor, shapes of bones gathering together, soft and gentle, Ezekiel watching in awe",
+  "many motionless figures wrapped in simple cloth lying peacefully on the valley floor at twilight, seen from far away, Ezekiel watching",
+  "a great army of people in simple robes standing tall in the valley at sunrise, Ezekiel in front with arms open, golden wind and light"
+ ]
+}
