@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-20-1",
+ "dur": 40,
+ "molde": "B",
+ "legenda": "O menino que espirrou",
+ "hook": "o menino que\nespirrou 7 vezes",
+ "capa_titulo": "O menino que espirrou sete vezes",
+ "personagem": "Elisha, a bald elderly prophet with a short white beard, brown wool robe and rope belt; a small boy about eight years old with dark curly hair in a pale linen tunic; his mother, a woman with a dusty-blue headscarf and terracotta dress",
+ "end_ref": "2 Reis 4:8-37",
+ "frases": [
+  {
+   "fala": "Não acredito que isso está na Bíblia: um menino morto espirrou sete vezes.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele passou mal e morreu no colo da mãe, ao meio-dia."
+  },
+  {
+   "fala": "A mãe deitou o filho na cama do profeta e saiu."
+  },
+  {
+   "fala": "O profeta se chamava Eliseu, e a história está em Segundo Reis."
+  },
+  {
+   "fala": "Eliseu fechou a porta e orou ao Senhor."
+  },
+  {
+   "fala": "Depois se deitou sobre o menino, e o corpo esquentou."
+  },
+  {
+   "fala": "Em Segundo Reis, capítulo quatro, está escrito:"
+  },
+  {
+   "fala": "Então o menino espirrou sete vezes, e abriu os olhos.",
+   "tipo": "verso",
+   "verso": "então o menino espirrou sete vezes, e abriu os olhos.",
+   "ref": "2 Reis 4:35"
+  },
+  {
+   "fala": "E tem mais: era o filho que Eliseu tinha prometido a uma mulher sem filhos."
+  },
+  {
+   "fala": "Comenta se você já sabia disso.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "the small boy lying on a simple bed in a lamp-lit upper room, eyes just opening as he sneezes, the bald prophet kneeling beside him in wonder, warm golden light",
+  "the mother in a stone house at noon holding her limp young son on her lap, sunlight through a small window, quiet grief",
+  "the mother laying the boy gently on a small bed in a rooftop room, the wooden door open behind her",
+  "the bald prophet Elisha walking on a dusty road toward a village house, wooden staff in hand, afternoon light",
+  "the prophet kneeling in prayer beside the bed with the closed wooden door behind him, oil lamp glow",
+  "the prophet bent over the still boy on the bed, a soft warm golden glow spreading over the boy",
+  "the boy sitting up on the bed with eyes open, the prophet smiling beside him, golden light filling the room",
+  "the mother embracing her living son at the door of the house, the prophet standing behind them, joyful warm light"
+ ],
+ "capa_cena": 0
+}

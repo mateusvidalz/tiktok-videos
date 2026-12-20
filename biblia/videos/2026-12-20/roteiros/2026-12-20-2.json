@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-20-2",
+ "dur": 40,
+ "molde": "C",
+ "legenda": "Os anjos de seis asas",
+ "hook": "por que ninguém\nme contou isso?",
+ "capa_titulo": "Os anjos que cobrem o rosto",
+ "personagem": "seraphim: tall luminous angelic beings made of soft golden light, each with six large white and gold feathered wings; their faces are NEVER visible, always completely covered by two wings, no human face shown; the prophet Isaiah, a middle-aged man with a dark beard, ochre robe and brown mantle",
+ "end_ref": "Isaías 6:1-3",
+ "frases": [
+  {
+   "fala": "Por que ninguém me contou que na Bíblia existem anjos de seis asas?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Seis asas, e eles voam em volta do trono de Deus.",
+   "tela": "6 asas, e eles voam em volta do trono de Deus.",
+   "destaque": "6 asas"
+  },
+  {
+   "fala": "E usam essas asas de um jeito estranho."
+  },
+  {
+   "fala": "Quem viu foi o profeta Isaías, no ano em que morreu o rei Uzias."
+  },
+  {
+   "fala": "Esses seres se chamam serafins."
+  },
+  {
+   "fala": "Em Isaías, capítulo seis, está escrito:"
+  },
+  {
+   "fala": "Cada um tinha seis asas; com duas cobriam os seus rostos, e com duas cobriam os seus pés, e com duas voavam.",
+   "tipo": "verso",
+   "verso": "cada um tinha seis asas; com duas cobriam os seus rostos, e com duas cobriam os seus pés, e com duas voavam.",
+   "ref": "Isaías 6:2"
+  },
+  {
+   "fala": "Diante de Deus, até eles cobriam o rosto."
+  },
+  {
+   "fala": "E tem mais: eles clamavam uns aos outros, Santo, Santo, Santo é o Senhor dos Exércitos."
+  }
+ ],
+ "cenas": [
+  "a single luminous seraph with six huge feathered white and gold wings hovering in golden light, its face completely hidden behind two crossed wings, two wings covering its feet, two spread wide in flight",
+  "several six-winged seraphim with faces hidden behind their wings flying in a circle high above a tall throne veiled in brilliant light and soft smoke, ancient temple columns",
+  "close view of six glowing feathered wings around a seraph of light: two crossed over where the face would be, two over the feet, two spread wide",
+  "the prophet Isaiah standing small in a vast ancient temple, looking up in awe at bright light above, the temple filling with soft smoke",
+  "two six-winged seraphim hovering face to face above a throne of pure light, both faces fully covered by their wings, soft golden rays",
+  "the prophet Isaiah kneeling on the stone temple floor, head bowed, overwhelmed by golden light from above",
+  "seraphim with faces hidden behind their wings calling to one another across the temple, light and smoke swirling",
+  "a wide landscape of hills and fields glowing with golden light under a radiant sky, tiny six-winged seraphim of light high above"
+ ],
+ "capa_cena": 0
+}

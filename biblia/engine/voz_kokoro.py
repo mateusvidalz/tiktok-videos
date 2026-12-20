@@ -4,15 +4,14 @@
 Uso: python3 voz_kokoro.py roteiro.json saida_tts.mp3 [--voz pm_santa]
 
 Gera cada frase separada e junta com pausas (o motor usa as pausas para alinhar
-as legendas). Ajusta a velocidade para a voz bruta ficar perto de 70s, que o
-produz_biblia.py acelera de leve (atempo ~1.05) para caber nos 70s do video.
+as legendas). Ajusta a velocidade para a voz bruta ficar perto da duracao do video
+(roteiro["dur"], padrao 40s), que o produz_biblia.py acelera de leve para caber.
 Baixa o modelo (~310 MB) da Hugging Face na primeira vez, em ~/tts.
 Requer: pip install kokoro-onnx soundfile
 """
-import json, os, subprocess, sys, urllib.request
+import json, os, subprocess, sys
 import numpy as np, soundfile as sf
 
-ALVO = 70.0
 HF = "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/"
 DIR = os.path.expanduser("~/tts")
 
@@ -37,10 +36,10 @@ def carrega(voz):
 
 def sintetiza(k, frases, voz, speed):
     partes, sr = [], 24000
-    for f in frases:
+    for i, f in enumerate(frases):
         a, sr = k.create(f["fala"], voice=voz, speed=speed, lang="pt-br")
         a = np.trim_zeros(a, "fb") if a.size else a
-        pausa = 0.75 if f.get("tipo") in ("hook", "verso") else 0.5
+        pausa = 0.6 if f.get("tipo") in ("hook", "verso") else 0.4
         partes += [a.astype(np.float32), np.zeros(int(sr * pausa), np.float32)]
     return np.concatenate(partes), sr
 
@@ -51,13 +50,15 @@ def main():
     if "--voz" in sys.argv:
         args.remove(voz)
     roteiro, saida = args[0], args[1]
-    frases = json.load(open(roteiro, encoding="utf-8"))["frases"]
+    r = json.load(open(roteiro, encoding="utf-8"))
+    frases = r["frases"]
+    alvo = float(r.get("dur", 40)) - 1.5
     k = carrega(voz)
     speed = 1.0
     a, sr = sintetiza(k, frases, voz, speed)
     dur = len(a) / sr
-    if not 67.0 <= dur <= 73.0:
-        speed = max(0.72, min(1.1, speed * dur / ALVO))
+    if not alvo * 0.96 <= dur <= alvo * 1.04:
+        speed = max(0.9, min(1.15, speed * dur / alvo))
         a, sr = sintetiza(k, frases, voz, speed)
         dur = len(a) / sr
     a = 0.9 * a / max(1e-6, float(np.abs(a).max()))
@@ -65,7 +66,7 @@ def main():
     sf.write(wav, a, sr)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-ac", "1", "-b:a", "128k", saida], check=True)
     os.remove(wav)
-    print(f"voz kokoro {voz}: {dur:.1f}s, speed {speed:.2f}, {len(frases)} frases -> {saida}")
+    print(f"voz kokoro {voz}: {dur:.1f}s (alvo {alvo:.1f}s), speed {speed:.2f}, {len(frases)} frases -> {saida}")
 
 
 if __name__ == "__main__":

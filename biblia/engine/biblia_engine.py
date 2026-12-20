@@ -1,19 +1,22 @@
 #!/usr/bin/env python3
 """Motor de video "Sabia que na Biblia" (TikTok 9:16, soft).
 
-Uso: python3 biblia_engine.py spec.json saida.mp4 [--preview 2,15,30]
+Uso: python3 biblia_engine.py spec.json saida.mp4 [--preview 0,2,15,30]
+
+Desde 20/12/2026 (formato curto): o primeiro frame ja mostra ilustracao, topo e gancho
+(sem fade de entrada), para o gancho ser lido no primeiro segundo, mesmo sem som.
 
 spec.json:
 {
   "audio": "voz.mp3",            # locucao
-  "duration": 50.0,              # duracao total (s)
-  "scenes": [ {"img": "s1.png", "start": 0, "end": 6, "zoom": [1.0, 1.07], "pan": [0, -10], "fx": ["stars"|"rays"|"birds"|"dust"]} ],
+  "duration": 40.0,              # duracao total (s)
+  "scenes": [ {"img": "s1.png", "start": 0, "end": 5, "zoom": [1.0, 1.07], "pan": [0, -10], "fx": ["stars"|"rays"|"birds"|"dust"]} ],
   "captions": [ {"t0": 0.0, "t1": 3.2, "text": "..."} ],
-  "hook": {"t0": 0, "t1": 5.4, "text": "existe um homem\nque nunca morreu?"},
-  "verse": {"t0": 23.2, "t1": 28.3, "text": "...", "ref": "Gênesis 5:24"},
-  "highlights": [ {"t0": 28.7, "t1": 33.7, "text": "365 anos"} ],
-  "end_ref": "Gênesis 5:21-27",
-  "cta": null | {"t0": 47, "t1": 50, "text": "..."}
+  "hook": {"t0": 0, "t1": 3.4, "text": "o homem que\\nnunca morreu"},
+  "verse": {"t0": 13.2, "t1": 18.3, "text": "...", "ref": "Gênesis 5:24"},
+  "highlights": [ {"t0": 20.7, "t1": 23.7, "text": "365 anos"} ],
+  "end_ref": "Gênesis 5:21-24",
+  "cta": null | {"t0": 35, "t1": 39.7, "text": "..."}
 }
 """
 import json, math, random, subprocess, sys, os
@@ -51,7 +54,8 @@ def ease(x):
 def fade_alpha(t, t0, t1, fin=0.45, fout=0.45):
     if t < t0 or t > t1:
         return 0.0
-    return min(ease((t - t0) / fin), ease((t1 - t) / fout))
+    a_in = 1.0 if fin <= 0 else ease((t - t0) / fin)
+    return min(a_in, ease((t1 - t) / fout))
 
 
 def wrap(draw, text, fnt, maxw):
@@ -144,13 +148,10 @@ class Scene:
         ih = self.img.height
         self.top = IMG_TOP
         self.cy = IMG_TOP + ih / 2
-        # particulas de poeira dourada
         self.dust = [(self.rng.uniform(80, W - 80), self.rng.uniform(self.top + 40, self.top + ih - 40),
                       self.rng.uniform(1.5, 3.6), self.rng.uniform(0, 6.28), self.rng.uniform(6, 16)) for _ in range(26)]
-        # passaros
         self.birds = [(self.rng.uniform(-0.3, 0.2), self.top + self.rng.uniform(40, ih * 0.35),
                        self.rng.uniform(0.9, 1.4), self.rng.uniform(0, 6.28)) for _ in range(3)]
-        # estrelas: pontos claros no ceu escuro
         self.stars = []
         if "stars" in self.fx:
             a = np.asarray(self.img.convert("L")).astype(np.int16)
@@ -240,7 +241,7 @@ def build_music(dur, path):
     sr = 44100
     t = np.arange(int(sr * (dur + 1))) / sr
     chords = [[146.83, 220.0, 293.66, 369.99], [123.47, 185.0, 246.94, 293.66],
-              [130.81, 196.0, 261.63, 329.63], [110.0, 164.81, 220.0, 277.18]]  # D, Bm, C, A (suaves)
+              [130.81, 196.0, 261.63, 329.63], [110.0, 164.81, 220.0, 277.18]]
     seg = 8.0
     out = np.zeros_like(t)
     for i in range(int(dur / seg) + 2):
@@ -252,20 +253,18 @@ def build_music(dur, path):
         for f in c:
             for det in (-0.6, 0.6):
                 out[m] += env * (np.sin(2 * np.pi * (f + det) * t[m]) + 0.25 * np.sin(4 * np.pi * (f + det) * t[m]))
-    # brilho suave (sino) a cada 4s
     for k in np.arange(1.0, dur, 4.0):
         m = (t >= k) & (t < k + 3)
         tt = t[m] - k
         f = [587.33, 659.25, 739.99, 880.0][int(k) % 4]
         out[m] += 0.35 * np.exp(-tt * 1.8) * np.sin(2 * np.pi * f * t[m])
     out /= np.max(np.abs(out)) + 1e-9
-    fade = np.clip(np.minimum(t / 2.0, (dur + 0.5 - t) / 2.5), 0, 1)
+    fade = np.clip(np.minimum(t / 0.5, (dur + 0.5 - t) / 2.5), 0, 1)
     out *= fade * 0.9
     import wave
     data = (out * 32767 * 0.8).astype(np.int16)
     with wave.open(path, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(data.tobytes())
-
 
 
 def make_cover(img_path, title, label="VOCÊ SABIA QUE NA BÍBLIA..."):
@@ -276,13 +275,11 @@ def make_cover(img_path, title, label="VOCÊ SABIA QUE NA BÍBLIA..."):
     im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
     x0, y0 = (im.width - W) // 2, int((im.height - H) * 0.35)
     bg = im.crop((x0, y0, x0 + W, y0 + H)).convert("RGBA")
-    # leve vinheta e um veu creme no rodape para o cartao respirar
     v = np.zeros((H, W), np.float32)
     yy = np.linspace(0, 1, H)[:, None]
     v += np.clip((yy - 0.55) / 0.45, 0, 1) ** 1.5 * 0.55
     veil = np.zeros((H, W, 4), np.uint8); veil[..., :3] = CREAM; veil[..., 3] = (v * 255).astype(np.uint8)
     bg.alpha_composite(Image.fromarray(veil, "RGBA"))
-    # cartao
     f_lab = font("Lora.ttf", 34, "SemiBold")
     size = 128
     while True:
@@ -293,7 +290,7 @@ def make_cover(img_path, title, label="VOCÊ SABIA QUE NA BÍBLIA..."):
         size -= 8
     lab = text_layer(label, f_lab, OCHRE, maxw=900, tracking=4)
     cw, chh = 960, lab.height + tl.height + 110
-    cy = 1300  # centro do cartao
+    cy = 1300
     top = int(cy - chh / 2)
     if top + chh > 1600:
         top = 1600 - chh
@@ -311,6 +308,7 @@ def make_cover(img_path, title, label="VOCÊ SABIA QUE NA BÍBLIA..."):
     bg.alpha_composite(tl, ((W - tl.width) // 2, top + 30 + lab.height + 26))
     return bg.convert("RGB")
 
+
 def main():
     spec = json.load(open(sys.argv[1]))
     out = sys.argv[2]
@@ -325,7 +323,7 @@ def main():
     XF = 0.8  # crossfade
 
     f_label = font("Lora.ttf", 40, "SemiBold")
-    f_hook = font("Cormorant.ttf", 100, "SemiBold")
+    f_hook = font("Cormorant.ttf", 104, "Bold")
     f_cap = font("Lora.ttf", 52, "Medium")
     f_verse = font("CormorantItalic.ttf", 74, "Medium")
     f_ref = font("Lora.ttf", 40, "SemiBold")
@@ -334,7 +332,7 @@ def main():
 
     label = text_layer("VOCÊ SABIA QUE NA BÍBLIA...", f_label, OCHRE, maxw=1000, tracking=5)
     handle = text_layer(spec.get("handle", "@sabia_que_na_biblia"), font("Lora.ttf", 40, "SemiBold"), INK, maxw=1000)
-    hook = text_layer(spec["hook"]["text"], f_hook, INK, maxw=920, spacing=1.0) if spec.get("hook") else None
+    hook = text_layer(spec["hook"]["text"], f_hook, INK, maxw=940, spacing=1.0) if spec.get("hook") else None
     caps = [(c["t0"], c["t1"], text_layer(c["text"], f_cap, INK, maxw=900, spacing=1.2, shadow=False)) for c in spec["captions"]]
     verse = None
     if spec.get("verse"):
@@ -362,7 +360,6 @@ def main():
         print("COVER_MS", int((dur - 0.4) * 1000))
 
     def render(t):
-        # cenas com crossfade
         active = [s for s in scenes if s.t0 - XF / 2 <= t <= s.t1 + XF / 2]
         if not active:
             active = [min(scenes, key=lambda s: abs(s.t0 - t))]
@@ -375,19 +372,18 @@ def main():
                 fr = img
             else:
                 fr = Image.blend(fr, img, a)
-        # fade de entrada/saida geral
-        g_in = ease(t / 0.8)
         g_out = ease((dur - t) / 1.6)
-        # textos
-        paste_alpha(fr, handle, W / 2, 225, ease(t / 0.6))
-        paste_alpha(fr, label, W / 2, 300, ease((t - 0.2) / 0.8) * (0.0 if hook is None else 1.0) + (1.0 if hook is None else 0.0) * ease(t / 0.8))
-        paste_alpha(fr, rule, W / 2, 350, ease((t - 0.4) / 0.8))
+        # topo e gancho visiveis desde o frame 0 (sem fade de entrada)
+        paste_alpha(fr, handle, W / 2, 225, 1.0)
+        paste_alpha(fr, label, W / 2, 300, 1.0)
+        paste_alpha(fr, rule, W / 2, 350, 1.0)
         if hook:
             hk = spec["hook"]
-            paste_alpha(fr, hook, W / 2, TEXT_Y, fade_alpha(t, hk["t0"], hk["t1"], 0.7, 0.6))
+            paste_alpha(fr, hook, W / 2, TEXT_Y, fade_alpha(t, hk["t0"], hk["t1"], 0.0, 0.4))
         in_verse = verse and verse[0] <= t <= verse[1]
         in_hi = any(h0 <= t <= h1 for h0, h1, _ in his)
-        if not in_verse and not in_hi:
+        in_hook = hook is not None and t <= spec["hook"]["t1"]
+        if not in_verse and not in_hi and not in_hook:
             for c0, c1, lay in caps:
                 a = fade_alpha(t, c0, c1, 0.25, 0.25)
                 if a > 0:
@@ -400,20 +396,17 @@ def main():
         for h0, h1, lay in his:
             paste_alpha(fr, lay, W / 2, TEXT_Y, fade_alpha(t, h0, h1, 0.5, 0.5))
         if endref:
-            paste_alpha(fr, endref, W / 2, 1770, fade_alpha(t, dur - 6.5, dur, 0.8, 1.4))
+            paste_alpha(fr, endref, W / 2, 1770, fade_alpha(t, dur - 5.0, dur, 0.8, 1.4))
         if cta:
             paste_alpha(fr, cta[2], W / 2, TEXT_Y, fade_alpha(t, cta[0], cta[1], 0.6, 0.8))
         arr = np.asarray(fr.convert("RGB")).astype(np.float32)
         arr += grain[..., None] * 255 * 0.5
         if cover is not None:
-            k = g_in
-            arr = arr * k + np.array(CREAM, np.float32) * (1 - k)
             c = ease((t - COVER_T0) / 1.0)
             if c > 0:
                 arr = arr * (1 - c) + cover_arr * c
         else:
-            k = min(g_in, g_out)
-            arr = arr * k + np.array(CREAM, np.float32) * (1 - k)
+            arr = arr * g_out + np.array(CREAM, np.float32) * (1 - g_out)
         return np.clip(arr, 0, 255).astype(np.uint8)
 
     if preview:
@@ -429,7 +422,7 @@ def main():
     build_music(dur, music)
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
            "-i", spec["audio"], "-i", music,
-           "-filter_complex", "[1:a]adelay=%d|%d,volume=1.0[v];[2:a]volume=0.16[m];[v][m]amix=inputs=2:duration=longest:normalize=0,afade=t=out:st=%.2f:d=1.5,loudnorm=I=-14:TP=-1.5:LRA=11[a]" % (int(spec.get("voice_delay", 0.6) * 1000), int(spec.get("voice_delay", 0.6) * 1000), dur - 1.5),
+           "-filter_complex", "[1:a]adelay=%d|%d,volume=1.0[v];[2:a]volume=0.16[m];[v][m]amix=inputs=2:duration=longest:normalize=0,afade=t=out:st=%.2f:d=1.5,loudnorm=I=-14:TP=-1.5:LRA=11[a]" % (int(spec.get("voice_delay", 0.2) * 1000), int(spec.get("voice_delay", 0.2) * 1000), dur - 1.5),
            "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-b:a", "160k", "-t", str(dur), "-movflags", "+faststart", out]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)

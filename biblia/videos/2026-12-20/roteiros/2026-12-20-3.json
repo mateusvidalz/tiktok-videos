@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-20-3",
+ "dur": 40,
+ "molde": "A",
+ "legenda": "Os gigantes antes do dilúvio",
+ "hook": "os gigantes\nde antes do dilúvio",
+ "capa_titulo": "Os gigantes de antes do dilúvio",
+ "personagem": "the giants: enormous ancient warriors several times taller than ordinary men, long dark hair, bronze and leather armor, standing among tiny ordinary people in plain robes",
+ "end_ref": "Gênesis 6:1-4",
+ "frases": [
+  {
+   "fala": "Na Bíblia existem gigantes que viveram antes do dilúvio.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Não é lenda, nem filme."
+  },
+  {
+   "fala": "Eles aparecem logo no começo da Bíblia, antes de Noé construir a arca."
+  },
+  {
+   "fala": "O livro é Gênesis, e em hebraico eles são chamados de nefilins."
+  },
+  {
+   "fala": "Em Gênesis, capítulo seis, está escrito:"
+  },
+  {
+   "fala": "Havia naqueles dias gigantes na terra; e também depois, quando os filhos de Deus entraram às filhas dos homens e delas geraram filhos.",
+   "tipo": "verso",
+   "verso": "Havia naqueles dias gigantes na terra; e também depois, quando os filhos de Deus entraram às filhas dos homens e delas geraram filhos",
+   "ref": "Gênesis 6:4"
+  },
+  {
+   "fala": "A Bíblia diz que eram os valentes da antiguidade, os homens de fama."
+  },
+  {
+   "fala": "E tem mais: séculos depois, os espias de Moisés viram gigantes em Canaã."
+  },
+  {
+   "fala": "E contaram: éramos aos nossos olhos como gafanhotos."
+  }
+ ],
+ "cenas": [
+  "an enormous ancient giant warrior towering over tiny people and small houses in an ancient valley, misty morning, the people looking up at him",
+  "an ancient stone village at dawn with a huge footprint pressed into the mud, small villagers gathered around it in wonder",
+  "early ancient cities in a lush green valley, giant figures walking in the far distance among the hills",
+  "a half-built wooden ark on a hillside under a cloudy sky, an elderly man with a grey beard in a sand robe looking toward giant figures on the horizon",
+  "giant warriors standing on a cliff at sunset, their silhouettes huge against the sky, ordinary men tiny below",
+  "a giant warrior seated by a campfire, ordinary men standing beside him reaching only to his knee",
+  "a group of giant warriors of renown in gleaming bronze armor walking through a valley, people watching from afar",
+  "three small travelers hiding among large grapevines on a Canaan hillside, looking up at a huge giant walking past, they look as small as grasshoppers"
+ ],
+ "capa_cena": 0
+}
