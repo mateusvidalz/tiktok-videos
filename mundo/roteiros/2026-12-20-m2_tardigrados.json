@@ -1,0 +1,343 @@
+{
+ "id": "2026-12-20-m2",
+ "tema": "Tardígrados sobreviveram ao vácuo do espaço",
+ "legenda": "Sobreviveu ao espaço",
+ "capa_titulo": "O bicho que sobreviveu ao espaço",
+ "creditos": "Imagens em domínio público: NASA Image Library, Wikimedia Commons, Rijksmuseum, Smithsonian Open Access",
+ "musica": "../musica/gymnopedie1.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Existe um animal menor que um grão de areia que sobreviveu ao vácuo do espaço.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "É o tardígrado, conhecido como urso d'água."
+  },
+  {
+   "fala": "Mas como um bicho tão pequeno aguenta o que mataria qualquer pessoa?"
+  },
+  {
+   "fala": "Ele foi desenhado pela primeira vez em mil setecentos e setenta e três.",
+   "tela": "Ele foi desenhado pela primeira vez em 1773."
+  },
+  {
+   "fala": "Um pastor alemão viu no microscópio um bichinho de oito patas."
+  },
+  {
+   "fala": "E deu um nome fofo: pequeno urso d'água."
+  },
+  {
+   "fala": "Quatro anos depois, um biólogo italiano criou o nome tardígrado."
+  },
+  {
+   "fala": "Quer dizer: o que anda devagar."
+  },
+  {
+   "fala": "Hoje se conhecem mais de mil e trezentas espécies.",
+   "tela": "Hoje se conhecem mais de 1.300 espécies."
+  },
+  {
+   "fala": "Em dois mil e sete, cientistas mandaram milhares deles, secos, para a órbita da Terra.",
+   "tela": "Em 2007, cientistas mandaram milhares deles, secos, para a órbita da Terra."
+  },
+  {
+   "fala": "Eles ficaram dez dias expostos ao vácuo do espaço.",
+   "tela": "Eles ficaram 10 dias expostos ao vácuo do espaço."
+  },
+  {
+   "fala": "De volta, receberam água, e muitos voltaram a se mexer."
+  },
+  {
+   "fala": "Uns poucos aguentaram até a radiação ultravioleta do Sol."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Em dois mil e dezenove, uma sonda israelense levou tardígrados para a Lua.",
+   "tela": "Em 2019, uma sonda israelense levou tardígrados para a Lua."
+  },
+  {
+   "fala": "A sonda caiu e bateu com força na superfície."
+  },
+  {
+   "fala": "Os cientistas acham improvável que eles tenham sobrevivido."
+  },
+  {
+   "fala": "E o segredo? Quando a água acaba, ele seca e se encolhe como uma bolinha."
+  },
+  {
+   "fala": "E fica quase sem vida, esperando a água voltar."
+  },
+  {
+   "fala": "Na Lua, eles continuam lá, secos, esperando uma água que nunca vai chegar."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "13.jpg",
+   "frase": 0,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.78,
+    0.7
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 8,
+   "focus": [
+    0.4,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 9,
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 14,
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 16,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "23.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  }
+ ]
+}

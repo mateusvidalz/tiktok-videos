@@ -1,0 +1,338 @@
+{
+ "id": "2026-12-20-m1",
+ "tema": "Por que o céu é azul",
+ "legenda": "O céu engana você",
+ "capa_titulo": "Por que o céu é azul?",
+ "creditos": "Imagens em domínio público: NASA Image Library, Wikimedia Commons",
+ "musica": "../musica/hebrides.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "A luz do Sol é branca, mas o céu é azul. E o mar não tem nada a ver.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Muita gente acha que ele reflete o oceano."
+  },
+  {
+   "fala": "Mas a resposta está no próprio ar."
+  },
+  {
+   "fala": "E tem um mistério: por que o céu não é violeta?"
+  },
+  {
+   "fala": "A luz do Sol mistura todas as cores do arco-íris."
+  },
+  {
+   "fala": "Cada cor viaja como uma onda de tamanho diferente."
+  },
+  {
+   "fala": "O vermelho tem ondas longas. O azul, ondas curtas."
+  },
+  {
+   "fala": "Quando a luz entra na atmosfera, bate em moléculas de gás."
+  },
+  {
+   "fala": "As ondas curtas são espalhadas para todos os lados."
+  },
+  {
+   "fala": "Isso se chama espalhamento de Rayleigh, em homenagem a um físico britânico."
+  },
+  {
+   "fala": "No fim da tarde, a luz atravessa muito mais ar."
+  },
+  {
+   "fala": "O azul se perde no caminho, e sobram o laranja e o vermelho."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Em Marte, é ao contrário."
+  },
+  {
+   "fala": "De dia, o céu marciano é cor de caramelo, por causa da poeira."
+  },
+  {
+   "fala": "E no pôr do sol, um brilho azul aparece em volta do Sol."
+  },
+  {
+   "fala": "O robô Curiosity, da NASA, fotografou essa cena."
+  },
+  {
+   "fala": "E o violeta? O Sol manda menos violeta do que azul."
+  },
+  {
+   "fala": "E os nossos olhos enxergam o azul muito melhor."
+  },
+  {
+   "fala": "O céu tem violeta, sim. A gente é que quase não vê."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.1,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 6,
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "22.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 13,
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 15,
+   "focus": [
+    0.7,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 16,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 19,
+   "focus": [
+    0.2,
+    0.55
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  }
+ ]
+}
