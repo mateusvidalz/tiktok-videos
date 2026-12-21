@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-21-2",
+ "dur": 40,
+ "molde": "A",
+ "legenda": "Seres com quatro rostos",
+ "hook": "seres com\nquatro rostos",
+ "personagem": "winged cherubim: majestic creatures, each head with four faces fused together (a human face in front, a lion face on the right, an ox face on the left, an eagle face at the back), four great feathered wings dotted with painted eyes, bronze-gold glow; the prophet Ezekiel is an ordinary wingless bearded man in a sand robe and dusty-blue mantle",
+ "frases": [
+  {
+   "fala": "Na Bíblia existem seres com quatro rostos e o corpo cheio de olhos.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Não é lenda nem filme."
+  },
+  {
+   "fala": "Um profeta viu esses seres junto a um rio."
+  },
+  {
+   "fala": "O profeta era Ezequiel, e esses seres eram os querubins."
+  },
+  {
+   "fala": "Está em Ezequiel, capítulo dez:",
+   "tela": "Está em Ezequiel, capítulo 10:"
+  },
+  {
+   "fala": "Cada um tinha quatro rostos e cada um quatro asas, e a semelhança de mãos de homem debaixo das suas asas.",
+   "tipo": "verso",
+   "verso": "Cada um tinha quatro rostos e cada um quatro asas, e a semelhança de mãos de homem debaixo das suas asas.",
+   "ref": "Ezequiel 10:21"
+  },
+  {
+   "fala": "As costas, as mãos e as asas estavam cheias de olhos."
+  },
+  {
+   "fala": "E ao lado deles giravam rodas, também cheias de olhos."
+  },
+  {
+   "fala": "E tem mais. Deus pôs querubins na entrada do Éden, com uma espada de fogo."
+  },
+  {
+   "fala": "Comenta se você já sabia disso.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "a towering winged cherub seen in three-quarter view whose single head has four different faces fused together, a human face in front, a lion face on one side, an ox face on the other side, an eagle face behind, four huge feathered wings dotted with painted eyes, glowing inside a bright storm cloud above a river, large in frame",
+  "close view of the four-faced winged being, the lion face and the eagle face in profile, soft golden light",
+  "Ezekiel, a bearded prophet in a sand robe and dusty-blue mantle, standing on a river bank among reeds, looking up at a bright cloud with fire",
+  "Ezekiel, a wingless bearded man in a sand robe and dusty-blue mantle, kneeling in awe on the grass with his face lifted, warm light falling on him from the sky",
+  "four winged beings standing in a square, wingtips touching each other, human hands visible under their wings",
+  "close detail of great feathered wings covered with many soft painted eyes, gold and dusty blue",
+  "enormous wheels within wheels gleaming like topaz beside the winged beings, the rims full of eyes",
+  "the entrance of a lush garden guarded by a tall winged cherub and a flaming sword turning in the air"
+ ],
+ "end_ref": "Ezequiel 10:12-21",
+ "capa_titulo": "Os seres com quatro rostos",
+ "capa_cena": 0
+}

@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-21-1",
+ "dur": 40,
+ "molde": "C",
+ "legenda": "O homem do terceiro céu",
+ "hook": "por que ninguém\nfala do terceiro céu?",
+ "personagem": "Paul the apostle, a middle-aged man with a short dark beard, receding hairline, brown tunic and rust-red cloak",
+ "frases": [
+  {
+   "fala": "Por que ninguém me contou que um homem foi levado ao terceiro céu?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele não sabe se foi com o corpo ou fora do corpo."
+  },
+  {
+   "fala": "Lá, ele ouviu palavras que não podia repetir."
+  },
+  {
+   "fala": "Isso tinha acontecido catorze anos antes.",
+   "tela": "Isso tinha acontecido 14 anos antes.",
+   "destaque": "14 anos"
+  },
+  {
+   "fala": "Quem conta essa história é o apóstolo Paulo."
+  },
+  {
+   "fala": "Em Segunda Coríntios, capítulo doze, está escrito:",
+   "tela": "Em 2 Coríntios, capítulo 12, está escrito:"
+  },
+  {
+   "fala": "Foi arrebatado ao paraíso; e ouviu palavras inefáveis, que ao homem não é lícito falar.",
+   "tipo": "verso",
+   "verso": "Foi arrebatado ao paraíso; e ouviu palavras inefáveis, que ao homem não é lícito falar.",
+   "ref": "2 Coríntios 12:4"
+  },
+  {
+   "fala": "Paulo fala desse homem como se fosse outro."
+  },
+  {
+   "fala": "Mas logo depois ele revela que recebeu um espinho na carne, para não se exaltar."
+  },
+  {
+   "fala": "Muitos entendem que o homem do terceiro céu era o próprio Paulo."
+  }
+ ],
+ "cenas": [
+  "a man in a brown tunic and rust-red cloak being lifted upward through glowing layers of clouds toward a radiant golden light, arms open, seen from below, large in frame",
+  "the same man suspended in a bright heavenly space, looking in wonder at his own hands that glow softly translucent",
+  "the man standing in a luminous paradise garden full of golden light, one hand over his mouth in awe, listening",
+  "the man sitting alone on a stone bench at night in an ancient city courtyard, deep in thought, starry sky above",
+  "Paul seated at a wooden table by an oil lamp, holding a rolled parchment scroll, thoughtful expression, close view",
+  "Paul in a small stone room dictating to a young scribe, warm lamplight, gesturing with one hand",
+  "Paul gazing up at an open sky with beams of golden light breaking through the clouds, peaceful face",
+  "Paul walking along a dusty road at sunset with a wooden staff, a thorny branch in the foreground"
+ ],
+ "end_ref": "2 Coríntios 12:1-7",
+ "capa_titulo": "O homem levado ao terceiro céu",
+ "capa_cena": 0
+}

@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-21-3",
+ "dur": 40,
+ "molde": "B",
+ "legenda": "Os túmulos que se abriram",
+ "hook": "mortos que saíram\ndos túmulos",
+ "personagem": "risen people in white burial linen with calm faces, men and women of different ages, walking out of rock-cut tombs; ancient Jerusalem of stone",
+ "frases": [
+  {
+   "fala": "Não acredito que isso está na Bíblia: mortos saíram dos túmulos.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O véu do templo se rasgou de alto a baixo."
+  },
+  {
+   "fala": "A terra tremeu e as pedras se partiram."
+  },
+  {
+   "fala": "Os sepulcros se abriram, um depois do outro."
+  },
+  {
+   "fala": "Isso aconteceu no momento em que Jesus morreu na cruz."
+  },
+  {
+   "fala": "Está em Mateus, capítulo vinte e sete:",
+   "tela": "Está em Mateus, capítulo 27:"
+  },
+  {
+   "fala": "E abriram-se os sepulcros, e muitos corpos de santos que dormiam foram ressuscitados.",
+   "tipo": "verso",
+   "verso": "E abriram-se os sepulcros, e muitos corpos de santos que dormiam foram ressuscitados;",
+   "ref": "Mateus 27:52"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Depois da ressurreição de Jesus, eles saíram dos sepulcros."
+  },
+  {
+   "fala": "Entraram em Jerusalém, a cidade santa, e apareceram a muitas pessoas."
+  },
+  {
+   "fala": "E só o evangelho de Mateus registra esse acontecimento."
+  }
+ ],
+ "cenas": [
+  "rock-cut tombs in a hillside opening, round stone doors rolled aside, people in white burial linen stepping out into soft dawn light, large in frame",
+  "the ground cracking and big rocks splitting apart under a dark stormy sky, dust rising",
+  "a row of ancient stone tombs in a hillside with their stone doors broken open, mist in the air",
+  "three wooden crosses far away on a hill under a dark sky, small silhouettes, calm and reverent, no figures visible up close",
+  "an empty garden tomb at sunrise with the round stone rolled away, golden light inside",
+  "people in white linen walking on a road toward the stone walls and gate of ancient Jerusalem in the morning",
+  "people in white linen walking through a narrow stone street of Jerusalem while astonished townspeople watch from doorways",
+  "an old woman in a doorway in Jerusalem with hands raised in amazement as a calm man in white linen greets her"
+ ],
+ "end_ref": "Mateus 27:50-53",
+ "capa_titulo": "Os mortos que saíram dos túmulos",
+ "capa_cena": 0
+}
