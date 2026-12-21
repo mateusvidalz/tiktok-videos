@@ -1,0 +1,355 @@
+{
+ "id": "2026-12-21-m1",
+ "tema": "A invenção do lápis e a mina de grafite de Borrowdale",
+ "legenda": "O lápis não tem chumbo",
+ "capa_titulo": "O lápis nunca teve chumbo",
+ "creditos": "Imagens em domínio público: The Met, Library of Congress, Rijksmuseum, Europeana",
+ "musica": "../musica/libertybell.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "O lápis que você usou a vida inteira nunca teve chumbo.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Mas, por séculos, o mundo achou que tinha."
+  },
+  {
+   "fala": "Então, o que é essa ponta preta, afinal?"
+  },
+  {
+   "fala": "Tudo começa no século dezesseis, num vale inglês chamado Borrowdale.",
+   "tela": "Tudo começa no século 16, num vale inglês chamado Borrowdale."
+  },
+  {
+   "fala": "Lá acharam um mineral preto e muito puro."
+  },
+  {
+   "fala": "Os pastores usavam aquilo para marcar as ovelhas."
+  },
+  {
+   "fala": "Parecia chumbo, então ganhou o nome de chumbo negro."
+  },
+  {
+   "fala": "Em mil quinhentos e sessenta e cinco, ele já aparece usado como lápis.",
+   "tela": "Em 1565, ele já aparece usado como lápis."
+  },
+  {
+   "fala": "Primeiro, enrolado em pele de carneiro. Depois, dentro da madeira."
+  },
+  {
+   "fala": "Só que o mineral virou um tesouro de guerra."
+  },
+  {
+   "fala": "Ele servia de molde para fabricar balas de canhão."
+  },
+  {
+   "fala": "O governo assumiu a mina, com guarda armado dia e noite."
+  },
+  {
+   "fala": "Em mil setecentos e cinquenta e dois, roubar aquilo virou crime.",
+   "tela": "Em 1752, roubar aquilo virou crime."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Em mil setecentos e noventa e cinco, o francês Conté misturou o pó com argila.",
+   "tela": "Em 1795, o francês Conté misturou o pó com argila."
+  },
+  {
+   "fala": "Assim nasceram os lápis mais duros e mais macios."
+  },
+  {
+   "fala": "Em inglês, a ponta ainda se chama léd: chumbo.",
+   "tela": "Em inglês, a ponta ainda se chama lead: chumbo."
+  },
+  {
+   "fala": "Mas a resposta é grafite, nome que vem do grego e quer dizer escrever."
+  },
+  {
+   "fala": "E grafite é carbono puro, o mesmo elemento do diamante."
+  },
+  {
+   "fala": "Ou seja, você escreve riscando o papel com um primo do diamante."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "07.jpg",
+   "frase": 0,
+   "focus": [
+    0.85,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "24.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "22.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "23.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 15,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}

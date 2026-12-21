@@ -1,0 +1,347 @@
+{
+ "id": "2026-12-21-m2",
+ "tema": "O Código de Hamurábi, uma das leis escritas mais antigas",
+ "legenda": "Olho por olho",
+ "capa_titulo": "A pedra do olho por olho",
+ "creditos": "Imagens em domínio público: Wikimedia Commons, The Met, Library of Congress, Europeana",
+ "musica": "../musica/nocturne_emenor.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Olho por olho, dente por dente: essa regra foi gravada em pedra há quase três mil e oitocentos anos.",
+   "tela": "Olho por olho, dente por dente: essa regra foi gravada em pedra há quase 3.800 anos.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "É o Código de Hamurábi, uma das leis escritas mais antigas."
+  },
+  {
+   "fala": "Mas como essa pedra sobreviveu tanto tempo?"
+  },
+  {
+   "fala": "Hamurábi foi rei da Babilônia, no atual Iraque."
+  },
+  {
+   "fala": "Ele mandou gravar suas leis numa pedra preta de basalto."
+  },
+  {
+   "fala": "A pedra tem mais de dois metros.",
+   "tela": "A pedra tem mais de 2 metros."
+  },
+  {
+   "fala": "No topo, o rei aparece diante do deus do sol e da justiça."
+  },
+  {
+   "fala": "Embaixo, as leis em escrita cuneiforme."
+  },
+  {
+   "fala": "São duzentas e oitenta e duas leis.",
+   "tela": "São 282 leis."
+  },
+  {
+   "fala": "Se um homem cegasse o olho de outro, perdia o próprio olho."
+  },
+  {
+   "fala": "Se quebrasse o dente, perdia o dente."
+  },
+  {
+   "fala": "Se uma casa caísse e matasse o dono, o construtor morria."
+  },
+  {
+   "fala": "Mas a pena mudava conforme a classe social da vítima."
+  },
+  {
+   "fala": "O texto diz que o objetivo era impedir que o forte oprimisse o fraco."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Perto da base, sete colunas de leis foram apagadas ainda na antiguidade.",
+   "tela": "Perto da base, 7 colunas de leis foram apagadas ainda na antiguidade."
+  },
+  {
+   "fala": "Seiscentos anos depois, um rei inimigo levou a pedra como troféu de guerra.",
+   "tela": "600 anos depois, um rei inimigo levou a pedra como troféu de guerra."
+  },
+  {
+   "fala": "Ela foi parar em Susa, no atual Irã."
+  },
+  {
+   "fala": "Lá, arqueólogos franceses a encontraram em mil novecentos e um.",
+   "tela": "Lá, arqueólogos franceses a encontraram em 1901."
+  },
+  {
+   "fala": "Hoje ela está no Louvre, em Paris."
+  },
+  {
+   "fala": "A lei mais famosa da antiguidade sobreviveu porque foi roubada."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "19.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 3,
+   "focus": [
+    0.45,
+    0.17
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 4,
+   "focus": [
+    0.35,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 10,
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.78
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 17,
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.15,
+    1.0
+   ]
+  }
+ ]
+}
