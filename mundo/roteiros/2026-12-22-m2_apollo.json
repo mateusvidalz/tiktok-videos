@@ -1,0 +1,320 @@
+{
+  "id": "2026-12-22-m2",
+  "tema": "O computador da Apollo 11 tinha menos memória que uma foto de celular",
+  "legenda": "À Lua com 4KB",
+  "capa_titulo": "Fomos à Lua com 4 KB",
+  "creditos": "Imagens em domínio público: NASA, Library of Congress",
+  "musica": "../musica/gymnopedie1.mp3",
+  "musica_inicio": 0,
+  "frases": [
+    {
+      "fala": "O computador que pousou o homem na Lua tinha só quatro kilobytes de memória.",
+      "tela": "O computador que pousou o homem na Lua tinha só 4 KB de memória.",
+      "tipo": "hook"
+    },
+    {
+      "fala": "O seu celular tem milhões de vezes mais."
+    },
+    {
+      "fala": "Então, como uma máquina tão fraca acertou a Lua?"
+    },
+    {
+      "fala": "Em mil novecentos e sessenta e nove, a Apollo onze levou três astronautas até lá.",
+      "tela": "Em 1969, a Apollo 11 levou três astronautas até lá."
+    },
+    {
+      "fala": "A bordo ia o Computador de Orientação da Apollo."
+    },
+    {
+      "fala": "Ele pesava cerca de trinta e dois quilos.",
+      "tela": "Ele pesava cerca de 32 quilos."
+    },
+    {
+      "fala": "E os programas não ficavam num disco."
+    },
+    {
+      "fala": "Eram tecidos à mão, fio por fio."
+    },
+    {
+      "fala": "Operárias da Raytheon, muitas vindas da indústria têxtil, costuravam fios entre minúsculos anéis magnéticos."
+    },
+    {
+      "fala": "Fio passando por dentro do anel valia um. Fio passando por fora valia zero.",
+      "tela": "Fio passando por dentro do anel valia 1. Fio passando por fora valia 0."
+    },
+    {
+      "fala": "Cada módulo levava semanas para ficar pronto."
+    },
+    {
+      "fala": "Mas a prova de fogo veio no pouso."
+    },
+    {
+      "fala": "Durante a descida, alarmes começaram a apitar: um, dois, zero, dois.",
+      "tela": "Durante a descida, alarmes começaram a apitar: 1202."
+    },
+    {
+      "fala": "O software, feito pela equipe de Margaret Hamilton, deixou de lado as tarefas menos importantes."
+    },
+    {
+      "fala": "E manteve só o essencial: pousar."
+    },
+    {
+      "fala": "Armstrong assumiu o controle e pousou a Eagle com pouco combustível sobrando."
+    },
+    {
+      "fala": "E tem mais."
+    },
+    {
+      "fala": "A memória fixa, tecida à mão, guardava cerca de setenta e dois kilobytes.",
+      "tela": "A memória fixa, tecida à mão, guardava cerca de 72 KB."
+    },
+    {
+      "fala": "Menos que uma única foto do seu celular."
+    },
+    {
+      "fala": "A humanidade chegou à Lua com menos memória do que uma selfie."
+    }
+  ],
+  "cenas": [
+    {
+      "img": "01.jpg",
+      "frase": 0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ]
+    },
+    {
+      "img": "02.jpg",
+      "frase": 1,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "03.jpg",
+      "frase": 2,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.1,
+        1.0
+      ]
+    },
+    {
+      "img": "04.jpg",
+      "frase": 3,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "07.jpg",
+      "frase": 4,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "05.jpg",
+      "frase": 5,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "11.jpg",
+      "frase": 6,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "09.jpg",
+      "frase": 7,
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ]
+    },
+    {
+      "img": "05.jpg",
+      "frase": 8,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.12,
+        1.0
+      ]
+    },
+    {
+      "img": "09.jpg",
+      "frase": 9,
+      "focus": [
+        0.5,
+        0.7
+      ],
+      "zoom": [
+        1.15,
+        1.3
+      ]
+    },
+    {
+      "img": "06.jpg",
+      "frase": 10,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "12.jpg",
+      "frase": 11,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "13.jpg",
+      "frase": 12,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "11.jpg",
+      "frase": 13,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.1,
+        1.0
+      ]
+    },
+    {
+      "img": "19.jpg",
+      "frase": 14,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "17.jpg",
+      "frase": 15,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "14.jpg",
+      "frase": 16,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "07.jpg",
+      "frase": 17,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.12,
+        1.0
+      ]
+    },
+    {
+      "img": "15.jpg",
+      "frase": 18,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "16.jpg",
+      "frase": 19,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ]
+    }
+  ]
+}

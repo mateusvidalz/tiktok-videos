@@ -30,8 +30,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 24 | Tardígrados sobreviveram ao vácuo do espaço | animais, ciência | POSTADO 2026-12-20 |
 | 25 | A invenção do lápis e a mina de grafite de Borrowdale | objetos | POSTADO 2026-12-21 |
 | 26 | O Código de Hamurábi, uma das leis escritas mais antigas | humanidade | POSTADO 2026-12-21 |
-| 27 | O computador da Apollo 11 tinha menos memória que um relógio digital | ciência | PENDENTE |
-| 28 | O rio Amazonas já correu para o lado contrário | natureza | PENDENTE |
+| 27 | O computador da Apollo 11 tinha menos memória que um relógio digital | ciência | POSTADO 2026-12-22 |
+| 28 | O rio Amazonas já correu para o lado contrário | natureza | POSTADO 2026-12-22 |
 | 29 | Os números que usamos vieram da Índia, não da Arábia | palavras, matemática | PENDENTE |
 | 30 | A prensa de Gutenberg e a explosão dos livros | objetos, história | PENDENTE |
 | 31 | Pompeia: a cidade congelada pelo Vesúvio | antiguidade | PENDENTE |

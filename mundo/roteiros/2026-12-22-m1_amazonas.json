@@ -1,0 +1,313 @@
+{
+  "id": "2026-12-22-m1",
+  "tema": "O rio Amazonas já correu para o lado contrário",
+  "legenda": "Amazonas corria ao contrário",
+  "capa_titulo": "O Amazonas já correu ao contrário",
+  "creditos": "Imagens em domínio público: NASA",
+  "musica": "../musica/hebrides.mp3",
+  "musica_inicio": 0,
+  "frases": [
+    {
+      "fala": "O rio Amazonas, o maior do mundo, já correu no sentido contrário.",
+      "tipo": "hook"
+    },
+    {
+      "fala": "Em vez do Atlântico, ele corria rumo ao Pacífico."
+    },
+    {
+      "fala": "Mas como um rio desse tamanho muda de direção?"
+    },
+    {
+      "fala": "Há mais de cem milhões de anos, a América do Sul se separou da África.",
+      "tela": "Há mais de 100 milhões de anos, a América do Sul se separou da África."
+    },
+    {
+      "fala": "Na separação, a borda leste do continente subiu e empurrou a água para o oeste."
+    },
+    {
+      "fala": "Depois, os Andes começaram a subir."
+    },
+    {
+      "fala": "A cordilheira virou uma muralha e bloqueou o caminho da água."
+    },
+    {
+      "fala": "Sem saída, a água virou um enorme lago pantanoso."
+    },
+    {
+      "fala": "Enquanto isso, a serra do leste foi se desgastando."
+    },
+    {
+      "fala": "Há cerca de dez milhões de anos, a água finalmente rompeu para o leste.",
+      "tela": "Há cerca de 10 milhões de anos, a água finalmente rompeu para o leste."
+    },
+    {
+      "fala": "E o Amazonas passou a correr para o Atlântico, como hoje."
+    },
+    {
+      "fala": "A prova veio em dois mil e seis, num estudo de geólogos americanos e brasileiros.",
+      "tela": "A prova veio em 2006, num estudo de geólogos americanos e brasileiros."
+    },
+    {
+      "fala": "Eles acharam no meio da Amazônia grãos minerais de até dois bilhões de anos.",
+      "tela": "Eles acharam no meio da Amazônia grãos minerais de até 2 bilhões de anos."
+    },
+    {
+      "fala": "Grãos que só podiam ter vindo daquela serra, que já sumiu."
+    },
+    {
+      "fala": "E tem mais."
+    },
+    {
+      "fala": "Hoje, ele leva ao mar cerca de um quinto de toda a água que os rios do planeta despejam no oceano.",
+      "tela": "Hoje, ele leva ao mar cerca de 1/5 de toda a água que os rios do planeta despejam no oceano."
+    },
+    {
+      "fala": "E, mesmo assim, nenhuma ponte atravessa o rio principal."
+    },
+    {
+      "fala": "O maior rio do planeta já foi, literalmente, um rio ao contrário."
+    }
+  ],
+  "cenas": [
+    {
+      "img": "01.jpg",
+      "frase": 0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ]
+    },
+    {
+      "img": "02.jpg",
+      "frase": 1,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "03.jpg",
+      "frase": 1,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.1,
+        1.0
+      ]
+    },
+    {
+      "img": "15.jpg",
+      "frase": 2,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "05.jpg",
+      "frase": 3,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "06.jpg",
+      "frase": 3,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.05,
+        1.12
+      ]
+    },
+    {
+      "img": "07.jpg",
+      "frase": 4,
+      "focus": [
+        0.72,
+        0.42
+      ],
+      "zoom": [
+        1.0,
+        1.15
+      ]
+    },
+    {
+      "img": "08.jpg",
+      "frase": 5,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "09.jpg",
+      "frase": 6,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.1,
+        1.0
+      ]
+    },
+    {
+      "img": "10.jpg",
+      "frase": 7,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "11.jpg",
+      "frase": 8,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "12.jpg",
+      "frase": 9,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "13.jpg",
+      "frase": 10,
+      "focus": [
+        0.6,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "18.jpg",
+      "frase": 11,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "14.jpg",
+      "frase": 12,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ]
+    },
+    {
+      "img": "07.jpg",
+      "frase": 13,
+      "focus": [
+        0.8,
+        0.35
+      ],
+      "zoom": [
+        1.2,
+        1.35
+      ]
+    },
+    {
+      "img": "16.jpg",
+      "frase": 14,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "17.jpg",
+      "frase": 15,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "img": "01.jpg",
+      "frase": 16,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.12,
+        1.0
+      ]
+    },
+    {
+      "img": "06.jpg",
+      "frase": 17,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ]
+    }
+  ]
+}
