@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-22-1",
+ "dur": 40,
+ "molde": "A",
+ "legenda": "O monstro que solta fogo",
+ "capa_titulo": "O monstro que solta fogo",
+ "hook": "o monstro que\nsolta fogo",
+ "personagem": "Leviathan, a colossal ancient sea creature with tightly packed dark teal scales like shields, long serpentine neck, glowing ember eyes, smoke from its nostrils",
+ "end_ref": "Jó 41",
+ "frases": [
+  {
+   "fala": "Na Bíblia existe um monstro que solta fogo pela boca.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele vive no mar, e nenhuma arma consegue feri-lo."
+  },
+  {
+   "fala": "Quem descreve esse monstro é o próprio Deus."
+  },
+  {
+   "fala": "O nome dele é Leviatã, e ele está no livro de Jó."
+  },
+  {
+   "fala": "Em Jó, capítulo quarenta e um, está escrito:"
+  },
+  {
+   "fala": "Da sua boca saem tochas; faíscas de fogo saltam dela.",
+   "tipo": "verso",
+   "verso": "Da sua boca saem tochas; faíscas de fogo saltam dela.",
+   "ref": "Jó 41:19"
+  },
+  {
+   "fala": "Das suas narinas sai fumaça, como de uma panela fervendo."
+  },
+  {
+   "fala": "As escamas são tão juntas que nem o ar passa entre elas."
+  },
+  {
+   "fala": "Deus dedica trinta e quatro versículos inteiros só para ele.",
+   "tela": "Deus dedica 34 versículos inteiros só para ele.",
+   "destaque": "34 versículos"
+  },
+  {
+   "fala": "E tem mais. Deus diz que na terra não há nada que se compare a ele."
+  }
+ ],
+ "cenas": [
+  "a colossal sea creature rising from a dark sea at dusk, flames and glowing torches of fire coming out of its open mouth, sparks flying, huge in frame",
+  "the giant sea creature swimming under rough waves, broken spears and arrows bouncing off its shield-like scales",
+  "a majestic warm golden light breaking through storm clouds over the ocean, the creature looking up from the water",
+  "an old man in sand robes sitting on ashes outside a tent, looking up at a stormy sky with awe, the sea creature's silhouette far on the horizon",
+  "close view of the creature's huge head above the water, glowing ember eyes, calm sea, moonlight",
+  "thick white smoke pouring from the creature's nostrils like steam from a boiling cauldron, sparks of fire around",
+  "extreme close up of rows of tightly packed teal scales like overlapping shields, shimmering",
+  "the immense creature seen from far away dwarfing tiny sailing boats on a vast sea at sunrise"
+ ],
+ "capa_cena": 0
+}

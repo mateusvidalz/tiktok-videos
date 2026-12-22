@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-22-3",
+ "dur": 40,
+ "molde": "C",
+ "legenda": "O morto que falou",
+ "capa_titulo": "O morto que voltou para falar",
+ "hook": "por que ninguém\nme contou isso?",
+ "personagem": "King Saul, a tall middle-aged king with a dark beard disguised in a plain grey hooded cloak; Samuel, a very old prophet with long white hair and beard wrapped in a pale mantle",
+ "end_ref": "1 Samuel 28:7-19",
+ "frases": [
+  {
+   "fala": "Por que ninguém me contou que na Bíblia um morto voltou para falar?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Um rei estava desesperado, e Deus não lhe respondia mais."
+  },
+  {
+   "fala": "Então ele se disfarçou e foi, de noite, procurar uma feiticeira."
+  },
+  {
+   "fala": "Era o rei Saul, e ele pediu: Faze-me subir a Samuel."
+  },
+  {
+   "fala": "Samuel, o profeta, já estava morto e sepultado."
+  },
+  {
+   "fala": "E a mulher gritou quando o viu."
+  },
+  {
+   "fala": "Em Primeiro Samuel, capítulo vinte e oito, está escrito:"
+  },
+  {
+   "fala": "Vem subindo um homem ancião, e está envolto numa capa.",
+   "tipo": "verso",
+   "verso": "Vem subindo um homem ancião, e está envolto numa capa.",
+   "ref": "1 Samuel 28:14"
+  },
+  {
+   "fala": "E Samuel deu a Saul uma notícia terrível: amanhã tu e teus filhos estareis comigo."
+  },
+  {
+   "fala": "Comenta se você já sabia disso.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "a pale glowing figure of a very old man with long white beard wrapped in a mantle rising softly from misty ground at night inside a dim stone room lit by one oil lamp",
+  "a troubled king with a dark beard sitting alone on a throne at night, head in his hands, crown beside him",
+  "a tall man in a plain grey hooded cloak walking at night with two companions along a rocky path under a crescent moon",
+  "inside a small stone house lit by an oil lamp, the hooded tall man speaking to an old woman in a dark shawl",
+  "a quiet stone tomb on a hillside at dusk with olive trees, peaceful",
+  "the old woman in a dark shawl stepping back in alarm, lamp light flickering, misty glow on the floor",
+  "the very old white-bearded prophet in a pale mantle standing in soft mist, solemn and calm",
+  "the tall king kneeling with his face to the ground before the misty old prophet, dim lamp light"
+ ],
+ "capa_cena": 0
+}

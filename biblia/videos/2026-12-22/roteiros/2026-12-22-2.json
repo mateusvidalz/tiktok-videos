@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-22-2",
+ "dur": 40,
+ "molde": "B",
+ "legenda": "O exército que ninguém via",
+ "capa_titulo": "O exército de fogo invisível",
+ "hook": "o exército de fogo\nque ninguém via",
+ "personagem": "Elisha, a bald middle-aged prophet with a short dark beard, brown robe and woven mantle; his young servant, a thin youth in a simple beige tunic",
+ "end_ref": "2 Reis 6:15-17",
+ "frases": [
+  {
+   "fala": "Não acredito que isso está na Bíblia: um exército de fogo cercava um homem.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Era madrugada, e uma cidade inteira estava cercada por inimigos."
+  },
+  {
+   "fala": "O servo do profeta Eliseu acordou cedo e viu tudo."
+  },
+  {
+   "fala": "Ele entrou em desespero. Mas Eliseu estava calmo."
+  },
+  {
+   "fala": "Em Segundo Reis, capítulo seis, está escrito:"
+  },
+  {
+   "fala": "E ele disse: Não temas; porque mais são os que estão conosco do que os que estão com eles.",
+   "tipo": "verso",
+   "verso": "E ele disse: Não temas; porque mais são os que estão conosco do que os que estão com eles.",
+   "ref": "2 Reis 6:16"
+  },
+  {
+   "fala": "Então Eliseu orou, e Deus abriu os olhos do servo."
+  },
+  {
+   "fala": "O monte estava cheio de cavalos e carros de fogo ao redor de Eliseu."
+  },
+  {
+   "fala": "Eles estavam ali o tempo todo. Só ninguém conseguia ver."
+  }
+ ],
+ "cenas": [
+  "a hillside at dawn filled with glowing horses and chariots made of fire surrounding a small walled town, huge and luminous",
+  "a small ancient walled hill town at night surrounded by an army camp with torches below",
+  "a young servant in a beige tunic stepping out of a house at dawn, looking over the wall in shock",
+  "many horses, war chariots and soldiers with banners encircling the town at first light, seen from the wall",
+  "the young servant frightened beside the calm bald prophet in a brown robe, prophet with hand on his shoulder",
+  "the bald prophet standing peacefully on the town wall at sunrise, gentle light around him",
+  "the bald prophet praying with eyes closed and hands raised, the servant beside him, soft golden light",
+  "the servant's amazed face seeing the mountain full of shining horses and chariots of fire around the prophet"
+ ],
+ "capa_cena": 0
+}
