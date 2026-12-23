@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-23-2",
+ "dur": 40,
+ "molde": "C",
+ "legenda": "A escrita no chão",
+ "hook": "por que ninguém\nme contou isso?",
+ "capa_titulo": "O que ele escreveu no chão?",
+ "end_ref": "João 8:3-11",
+ "personagem": "Jesus, a man with shoulder-length brown hair and a short beard, cream tunic and dusty blue mantle, face shown softly from the side or from behind",
+ "frases": [
+  {
+   "fala": "Por que ninguém me contou dessa escrita misteriosa no chão?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Uma mulher foi levada até o templo para ser apedrejada."
+  },
+  {
+   "fala": "Mas Jesus não disse nada."
+  },
+  {
+   "fala": "Ele se abaixou e começou a escrever na terra."
+  },
+  {
+   "fala": "Está em João oito:"
+  },
+  {
+   "fala": "Mas Jesus, inclinando-se, escrevia com o dedo na terra.",
+   "tipo": "verso",
+   "verso": "Mas Jesus, inclinando-se, escrevia com o dedo na terra.",
+   "ref": "João 8:6"
+  },
+  {
+   "fala": "Eles insistiram, e ele disse: quem estiver sem pecado, atire a primeira pedra."
+  },
+  {
+   "fala": "E voltou a escrever no chão."
+  },
+  {
+   "fala": "Um por um, todos foram embora, a começar pelos mais velhos."
+  },
+  {
+   "fala": "E a Bíblia nunca conta o que ele escreveu."
+  },
+  {
+   "fala": "É a única vez nos Evangelhos que Jesus aparece escrevendo."
+  }
+ ],
+ "cenas": [
+  "close-up of a man's hand and finger drawing mysterious wavy marks in the dusty ground of a temple courtyard, sandals and robe hem visible, soft golden light, the marks are abstract lines not letters",
+  "a frightened woman in a plain veil standing alone in the middle of a stone temple courtyard, a crowd of robed men around her",
+  "a group of stern bearded religious men in long robes pointing and arguing, stones lying on the ground near them",
+  "Jesus seen from the side, calm and silent, standing in the temple courtyard as the men shout",
+  "Jesus crouching down on the dusty ground, writing with his finger, the crowd watching from behind",
+  "Jesus standing up straight, looking at the men with a calm gaze, his hand open",
+  "stones dropped on the ground as the robed men walk away one by one, the oldest men leaving first",
+  "Jesus and the woman alone in the empty sunlit temple courtyard, mysterious marks in the dust between them"
+ ],
+ "capa_cena": 3
+}

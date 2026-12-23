@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-23-1",
+ "dur": 40,
+ "molde": "B",
+ "legenda": "O cabelo de 2 quilos",
+ "hook": "o cabelo de\nmais de 2 quilos",
+ "capa_titulo": "O cabelo que pesava 2 quilos",
+ "end_ref": "2 Samuel 14:25-26 e 18:9",
+ "personagem": "Absalom, a handsome young prince with very long thick wavy dark-brown hair down to his waist, short beard, deep red robe with gold trim, gold circlet",
+ "frases": [
+  {
+   "fala": "Não acredito que isso está na Bíblia: um cabelo com mais de dois quilos.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele cortava o cabelo só uma vez por ano."
+  },
+  {
+   "fala": "Porque o cabelo ficava pesado demais."
+  },
+  {
+   "fala": "E não havia em todo o reino um homem tão bonito."
+  },
+  {
+   "fala": "O nome dele era Absalão, filho do rei Davi."
+  },
+  {
+   "fala": "Em Segundo Samuel, capítulo catorze, está escrito:"
+  },
+  {
+   "fala": "Pesava o cabelo da sua cabeça duzentos siclos, segundo o peso real.",
+   "tipo": "verso",
+   "verso": "pesava o cabelo da sua cabeça duzentos siclos, segundo o peso real.",
+   "ref": "2 Samuel 14:26"
+  },
+  {
+   "fala": "Duzentos siclos dão mais de dois quilos de cabelo.",
+   "tela": "200 siclos dão mais de 2 quilos de cabelo.",
+   "destaque": "+ de 2 quilos"
+  },
+  {
+   "fala": "Anos depois, numa batalha, a cabeça dele prendeu num carvalho."
+  },
+  {
+   "fala": "E ele ficou pendurado entre o céu e a terra."
+  },
+  {
+   "fala": "Comenta se você já sabia disso.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "close view of the prince from behind, his enormous mane of very long thick wavy hair cascading to his waist, a barber's scale beside him heavily tipped by a pile of cut hair",
+  "the prince sitting on a stool in a palace courtyard while a servant cuts his long hair with large shears, piles of dark hair on the floor",
+  "the prince holding his head with one hand, tired, weighed down by his huge heavy mane of hair, warm afternoon light",
+  "the prince walking through a city street, people turning to admire him, banners and stone houses",
+  "the prince standing beside an old king with a white beard and golden crown inside a stone palace hall",
+  "an ancient balance scale with a large bundle of cut dark hair on one side and bronze weights on the other, on a wooden table",
+  "the prince riding a mule fast through a dense oak forest, his long hair flying behind him",
+  "the prince's mule running away under a huge oak tree while the prince hangs from the thick branches, caught by the head, feet off the ground, dramatic but not violent"
+ ],
+ "capa_cena": 2
+}

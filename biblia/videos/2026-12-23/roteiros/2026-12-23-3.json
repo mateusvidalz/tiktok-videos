@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-23-3",
+ "dur": 40,
+ "molde": "A",
+ "legenda": "O homem que viu Deus",
+ "hook": "o homem que\nviu Deus de costas",
+ "capa_titulo": "O homem que viu Deus de costas",
+ "end_ref": "Êxodo 33:11-23 e 34:29",
+ "personagem": "Moses, an elderly man with a long white beard and long white hair, brown robe and ochre mantle, wooden shepherd staff",
+ "frases": [
+  {
+   "fala": "Na Bíblia existe um homem que viu Deus pelas costas.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele pediu algo que ninguém tinha coragem de pedir."
+  },
+  {
+   "fala": "Ele disse: mostra-me a tua glória."
+  },
+  {
+   "fala": "Esse homem era Moisés, no livro de Êxodo."
+  },
+  {
+   "fala": "Deus respondeu que ninguém pode ver a sua face e viver."
+  },
+  {
+   "fala": "Então o colocou numa fenda da rocha e o cobriu com a mão."
+  },
+  {
+   "fala": "Está em Êxodo trinta e três:"
+  },
+  {
+   "fala": "E, havendo eu tirado a minha mão, me verás pelas costas; mas a minha face não se verá.",
+   "tipo": "verso",
+   "verso": "E, havendo eu tirado a minha mão, me verás pelas costas; mas a minha face não se verá.",
+   "ref": "Êxodo 33:23"
+  },
+  {
+   "fala": "No mesmo capítulo, Deus falava com ele face a face, como um amigo."
+  },
+  {
+   "fala": "E quando ele desceu do monte, o rosto dele brilhava."
+  }
+ ],
+ "cenas": [
+  "an old man hiding inside a narrow crack in a tall mountain rock, an immense radiant golden light passing by outside the crevice, a huge glowing shape seen only from behind, awe and mystery",
+  "the old man kneeling alone on a rocky mountain top at dawn, arms raised toward the sky, clouds around",
+  "the old man looking up at a brilliant cloud of golden light over the mountain, his staff in hand",
+  "the old man standing on Mount Sinai, wind in his white beard, desert valley far below",
+  "a dazzling column of light descending on the mountain, the old man covering his eyes with his arm",
+  "the old man pressed inside the crevice of a large rock while a giant shadow of a gentle hand covers the opening, rays of light around the edges",
+  "the old man inside a simple tent, kneeling before a softly glowing pillar of cloud at the entrance, like talking with a friend",
+  "the old man walking down the mountain carrying two stone tablets, his face glowing with soft golden light, people below looking up amazed"
+ ],
+ "capa_cena": 4
+}
