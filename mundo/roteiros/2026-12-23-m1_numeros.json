@@ -1,0 +1,319 @@
+{
+ "id": "2026-12-23-m1",
+ "tema": "Os números que usamos vieram da Índia, não da Arábia",
+ "legenda": "Números arábicos? Não.",
+ "capa_titulo": "Esses números são indianos",
+ "creditos": "Imagens em domínio público: Library of Congress",
+ "musica": "../musica/nocturne_emenor.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "O sistema de números que você usa todo dia não nasceu na Arábia.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele nasceu na Índia."
+  },
+  {
+   "fala": "Então por que eles se chamam arábicos?"
+  },
+  {
+   "fala": "Há quase mil e quatrocentos anos, matemáticos indianos já usavam um sistema genial.",
+   "tela": "Há quase 1.400 anos, matemáticos indianos já usavam um sistema genial."
+  },
+  {
+   "fala": "Só nove sinais e um zero bastavam para escrever qualquer número.",
+   "tela": "Só 9 sinais e um 0 bastavam para escrever qualquer número."
+  },
+  {
+   "fala": "O valor de cada sinal dependia da posição."
+  },
+  {
+   "fala": "Em setecentos e setenta e seis, um sábio indiano levou esses cálculos até Bagdá.",
+   "tela": "Em 776, um sábio indiano levou esses cálculos até Bagdá."
+  },
+  {
+   "fala": "Os árabes adoraram e chamaram aquilo de cálculo indiano."
+  },
+  {
+   "fala": "O sábio persa al-Khwarizmi escreveu um livro sobre o método."
+  },
+  {
+   "fala": "O nome dele, em latim, virou a palavra algoritmo."
+  },
+  {
+   "fala": "Em novecentos e setenta e seis, os sinais aparecem num manuscrito copiado por monges na Espanha.",
+   "tela": "Em 976, os sinais aparecem num manuscrito copiado por monges na Espanha."
+  },
+  {
+   "fala": "Mas a Europa ainda preferia os números romanos."
+  },
+  {
+   "fala": "Até que o italiano Fibonacci aprendeu o método no norte da África."
+  },
+  {
+   "fala": "Em mil duzentos e dois, ele publicou o Liber Abaci e falou das nove figuras dos indianos.",
+   "tela": "Em 1202, ele publicou o Liber Abaci e falou das nove figuras dos indianos."
+  },
+  {
+   "fala": "Como a Europa aprendeu com os árabes, pegou o nome números arábicos."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "A palavra árabe para o vazio era sifr."
+  },
+  {
+   "fala": "Na Europa, ela virou cifra e, passando pelo italiano, virou zero."
+  },
+  {
+   "fala": "Até o zero tem sotaque árabe."
+  },
+  {
+   "fala": "Toda vez que você escreve um número, usa uma invenção indiana com sobrenome árabe."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.45,
+    0.42
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 13,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 17,
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}

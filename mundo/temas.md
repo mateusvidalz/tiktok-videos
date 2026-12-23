@@ -32,8 +32,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 26 | O Código de Hamurábi, uma das leis escritas mais antigas | humanidade | POSTADO 2026-12-21 |
 | 27 | O computador da Apollo 11 tinha menos memória que um relógio digital | ciência | POSTADO 2026-12-22 |
 | 28 | O rio Amazonas já correu para o lado contrário | natureza | POSTADO 2026-12-22 |
-| 29 | Os números que usamos vieram da Índia, não da Arábia | palavras, matemática | PENDENTE |
-| 30 | A prensa de Gutenberg e a explosão dos livros | objetos, história | PENDENTE |
+| 29 | Os números que usamos vieram da Índia, não da Arábia | palavras, matemática | POSTADO 2026-12-23 |
+| 30 | A prensa de Gutenberg e a explosão dos livros | objetos, história | POSTADO 2026-12-23 |
 | 31 | Pompeia: a cidade congelada pelo Vesúvio | antiguidade | PENDENTE |
 | 32 | O Grande Incêndio de Londres (1666) começou numa padaria | história | PENDENTE |
 | 33 | Flamingos ficam rosa por causa do que comem | animais | PENDENTE |

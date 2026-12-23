@@ -1,0 +1,321 @@
+{
+ "id": "2026-12-23-m2",
+ "tema": "A prensa de Gutenberg e a explosão dos livros",
+ "legenda": "Gênio e falido",
+ "capa_titulo": "Mudou o mundo e faliu",
+ "creditos": "Imagens em domínio público: Library of Congress",
+ "musica": "../musica/morte_aase.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "O homem que revolucionou os livros foi à falência e perdeu a própria gráfica.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele se chamava Johannes Gutenberg."
+  },
+  {
+   "fala": "Mas como alguém tão importante ficou sem nada?"
+  },
+  {
+   "fala": "Antes dele, quase todo livro na Europa era copiado à mão."
+  },
+  {
+   "fala": "Na cidade alemã de Mainz, Gutenberg teve uma ideia."
+  },
+  {
+   "fala": "Letras de metal soltas, que podiam ser reaproveitadas."
+  },
+  {
+   "fala": "Com uma prensa e uma tinta especial, ele passou a imprimir páginas inteiras."
+  },
+  {
+   "fala": "Por volta de mil quatrocentos e cinquenta e cinco, saiu a Bíblia de Gutenberg.",
+   "tela": "Por volta de 1455, saiu a Bíblia de Gutenberg."
+  },
+  {
+   "fala": "Foram cerca de cento e oitenta cópias, com quarenta e duas linhas por página.",
+   "tela": "Foram cerca de 180 cópias, com 42 linhas por página."
+  },
+  {
+   "fala": "Trinta e cinco foram impressas em pergaminho, feito de pele de bezerro.",
+   "tela": "35 foram impressas em pergaminho, feito de pele de bezerro."
+  },
+  {
+   "fala": "Cada uma gastava umas cento e setenta peles.",
+   "tela": "Cada uma gastava umas 170 peles."
+  },
+  {
+   "fala": "Só que tudo isso custou caro."
+  },
+  {
+   "fala": "Ele pegou dinheiro emprestado com o sócio Johann Fust."
+  },
+  {
+   "fala": "Em mil quatrocentos e cinquenta e cinco, Fust o processou e venceu.",
+   "tela": "Em 1455, Fust o processou e venceu."
+  },
+  {
+   "fala": "Gutenberg teve que entregar o equipamento e metade das Bíblias prontas."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Ele nem foi o primeiro a usar letras de metal."
+  },
+  {
+   "fala": "Na Coreia, já se imprimia assim em mil trezentos e setenta e sete, uns setenta e cinco anos antes.",
+   "tela": "Na Coreia, já se imprimia assim em 1377, uns 75 anos antes."
+  },
+  {
+   "fala": "Hoje restam quarenta e nove, guardadas como tesouros.",
+   "tela": "Hoje restam 49, guardadas como tesouros."
+  },
+  {
+   "fala": "Ele mudou o mundo, mas quem lucrou primeiro foi o sócio."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "12.jpg",
+   "frase": 0,
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 2,
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.37
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.27
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.2
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.2
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  }
+ ]
+}
