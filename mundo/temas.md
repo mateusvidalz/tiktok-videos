@@ -34,8 +34,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 28 | O rio Amazonas já correu para o lado contrário | natureza | POSTADO 2026-12-22 |
 | 29 | Os números que usamos vieram da Índia, não da Arábia | palavras, matemática | POSTADO 2026-12-23 |
 | 30 | A prensa de Gutenberg e a explosão dos livros | objetos, história | POSTADO 2026-12-23 |
-| 31 | Pompeia: a cidade congelada pelo Vesúvio | antiguidade | PENDENTE |
-| 32 | O Grande Incêndio de Londres (1666) começou numa padaria | história | PENDENTE |
+| 31 | Pompeia: a cidade congelada pelo Vesúvio | antiguidade | POSTADO 2026-12-24 |
+| 32 | O Grande Incêndio de Londres (1666) começou numa padaria | história | POSTADO 2026-12-24 |
 | 33 | Flamingos ficam rosa por causa do que comem | animais | PENDENTE |
 | 34 | A Batalha das Termópilas e os 300 de Esparta | guerras da antiguidade | PENDENTE |
 | 35 | O evento de Tunguska (1908) | ciência | PENDENTE |
@@ -44,3 +44,18 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 38 | O Titanic e o iceberg: o que realmente aconteceu | história | PENDENTE |
 | 39 | A Rota da Seda ligava a China a Roma | história | PENDENTE |
 | 40 | Abelhas dançam para mostrar onde estão as flores | animais | PENDENTE |
+| 41 | O ornitorrinco foi tratado como fraude pelos cientistas europeus (1799) | animais | PENDENTE |
+| 42 | A Grande Onda de Kanagawa e as xilogravuras japonesas | objetos, arte | PENDENTE |
+| 43 | O Canal do Panamá só saiu depois que venceram o mosquito | ciência, história | PENDENTE |
+| 44 | Halley previu a volta do cometa e acertou depois de morto (1758) | ciência | PENDENTE |
+| 45 | A origem da palavra "vacina" (vaca, Edward Jenner) | palavras, ciência | PENDENTE |
+| 46 | O Tratado de Methuen: vinho do Porto em troca de tecidos ingleses (1703) | pactos | PENDENTE |
+| 47 | A Guerra dos Ossos entre os caçadores de dinossauros Cope e Marsh | dinossauros | PENDENTE |
+| 48 | Como se faz papel: de Cai Lun, na China, ao mundo | objetos | PENDENTE |
+| 49 | Os anéis de Saturno são finíssimos perto do tamanho que têm | ciência, espaço | PENDENTE |
+| 50 | A Ponte do Brooklyn e Emily Roebling, a engenheira escondida | história, engenharia | PENDENTE |
+| 51 | Por que o dia tem 24 horas: os relógios do Egito antigo | humanidade, ciência | PENDENTE |
+| 52 | A Pedra do Sol asteca não era um calendário comum | antiguidade | PENDENTE |
+| 53 | O beija-flor consegue voar para trás | animais | PENDENTE |
+| 54 | A origem da palavra "dinossauro" (Richard Owen, 1842) | palavras, dinossauros | PENDENTE |
+| 55 | O primeiro voo dos irmãos Wright durou só 12 segundos (1903) | ciência, história | PENDENTE |

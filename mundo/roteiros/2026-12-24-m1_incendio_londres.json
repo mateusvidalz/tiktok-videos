@@ -1,0 +1,347 @@
+{
+ "id": "2026-12-24-m1",
+ "tema": "O Grande Incêndio de Londres (1666) começou numa padaria",
+ "legenda": "Uma padaria queimou Londres",
+ "capa_titulo": "A padaria que queimou Londres",
+ "creditos": "Imagens em domínio público: The Met, Library of Congress",
+ "musica": "../musica/hebrides.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Um único forno de padaria destruiu mais de treze mil casas em Londres.",
+   "tela": "Um único forno de padaria destruiu mais de 13 mil casas em Londres.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Foi o Grande Incêndio de Londres, em mil seiscentos e sessenta e seis.",
+   "tela": "Foi o Grande Incêndio de Londres, em 1666."
+  },
+  {
+   "fala": "Mas como uma padaria fez uma cidade inteira pegar fogo?"
+  },
+  {
+   "fala": "Era madrugada de domingo, dois de setembro.",
+   "tela": "Era madrugada de domingo, 2 de setembro."
+  },
+  {
+   "fala": "Na padaria de Thomas Farriner, na rua Pudding Lane, surgiu uma chama."
+  },
+  {
+   "fala": "As casas eram de madeira, grudadas umas nas outras."
+  },
+  {
+   "fala": "O verão tinha sido longo e muito seco."
+  },
+  {
+   "fala": "E um vento forte levou o fogo de telhado em telhado."
+  },
+  {
+   "fala": "O prefeito foi acordado e achou que era pouca coisa."
+  },
+  {
+   "fala": "Disse que aquilo se apagava fácil e voltou a dormir."
+  },
+  {
+   "fala": "O fogo ardeu por quase quatro dias seguidos."
+  },
+  {
+   "fala": "Oitenta e sete igrejas viraram cinzas.",
+   "tela": "87 igrejas viraram cinzas."
+  },
+  {
+   "fala": "Até a antiga catedral de São Paulo desabou."
+  },
+  {
+   "fala": "Cerca de cem mil pessoas ficaram sem casa.",
+   "tela": "Cerca de 100 mil pessoas ficaram sem casa."
+  },
+  {
+   "fala": "Para frear as chamas, derrubaram casas inteiras no caminho."
+  },
+  {
+   "fala": "Só seis mortes foram registradas, mas muitas nunca entraram na conta.",
+   "tela": "Só 6 mortes foram registradas, mas muitas nunca entraram na conta."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Samuel Pepys, da Marinha, contou tudo no seu diário."
+  },
+  {
+   "fala": "Para salvar seu tesouro, ele enterrou no quintal um queijo parmesão."
+  },
+  {
+   "fala": "Então, como uma padaria queimou Londres? Madeira, seca, vento e um prefeito que voltou para a cama."
+  },
+  {
+   "fala": "Uma cidade inteira caiu por causa de uma única padaria."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 1,
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 2,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.585,
+    0.56
+   ],
+   "zoom": [
+    2.1,
+    2.3
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 5,
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 7,
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 10,
+   "focus": [
+    0.78,
+    0.45
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 12,
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 13,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 14,
+   "focus": [
+    0.7,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 15,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 16,
+   "focus": [
+    0.25,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 17,
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 18,
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 20,
+   "focus": [
+    0.585,
+    0.56
+   ],
+   "zoom": [
+    2.0,
+    2.2
+   ]
+  }
+ ]
+}

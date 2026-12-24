@@ -1,0 +1,375 @@
+{
+ "id": "2026-12-24-m2",
+ "tema": "Pompeia: a cidade congelada pelo Vesúvio",
+ "legenda": "A cidade que sumiu",
+ "capa_titulo": "A cidade que sumiu em um dia",
+ "creditos": "Imagens em domínio público: The Met",
+ "musica": "../musica/gymnopedie1.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Uma cidade romana ficou escondida debaixo da terra por quase mil e setecentos anos.",
+   "tela": "Uma cidade romana ficou escondida debaixo da terra por quase 1.700 anos.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Era Pompeia, aos pés do vulcão Vesúvio, na Itália."
+  },
+  {
+   "fala": "Mas como sabemos o que aconteceu no dia em que ela sumiu?"
+  },
+  {
+   "fala": "Pompeia era uma cidade rica, com uns doze mil moradores.",
+   "tela": "Pompeia era uma cidade rica, com uns 12 mil moradores."
+  },
+  {
+   "fala": "Tinha ruas de pedra, padarias, teatros e casas pintadas."
+  },
+  {
+   "fala": "No ano setenta e nove, o Vesúvio acordou.",
+   "tela": "No ano 79, o Vesúvio acordou."
+  },
+  {
+   "fala": "Subiu uma nuvem de cinzas com uns dezesseis quilômetros de altura.",
+   "tela": "Subiu uma nuvem de cinzas com uns 16 km de altura."
+  },
+  {
+   "fala": "Por horas, choveu cinza e pedra-pomes."
+  },
+  {
+   "fala": "Pompeia ficou enterrada debaixo de quatro a cinco metros de material.",
+   "tela": "Pompeia ficou enterrada debaixo de 4 a 5 metros de material."
+  },
+  {
+   "fala": "E ali ficou, esquecida, por séculos."
+  },
+  {
+   "fala": "Até que, em mil setecentos e quarenta e oito, começaram a escavar.",
+   "tela": "Até que, em 1748, começaram a escavar."
+  },
+  {
+   "fala": "O que acharam parecia uma cidade congelada no tempo."
+  },
+  {
+   "fala": "Paredes pintadas, potes de frutas e até pães inteiros."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Do outro lado da baía, um jovem de dezessete anos viu tudo.",
+   "tela": "Do outro lado da baía, um jovem de 17 anos viu tudo."
+  },
+  {
+   "fala": "Ele se chamava Plínio, o Jovem."
+  },
+  {
+   "fala": "Anos depois, contou tudo em duas cartas ao historiador Tácito."
+  },
+  {
+   "fala": "Seu tio, Plínio, o Velho, comandava a frota romana e navegou até lá."
+  },
+  {
+   "fala": "Ele nunca voltou."
+  },
+  {
+   "fala": "Por isso, hoje esse tipo de erupção se chama pliniana."
+  },
+  {
+   "fala": "Então é assim que sabemos: pelas cartas daquele garoto."
+  },
+  {
+   "fala": "Ele perdeu o tio, mas salvou a história de uma cidade inteira."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 6,
+   "focus": [
+    0.4,
+    0.35
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 9,
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 11,
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 20,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.2
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 21,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  }
+ ]
+}
