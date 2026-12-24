@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-24-1",
+ "dur": 40,
+ "molde": "C",
+ "legenda": "Fogo que caiu do céu",
+ "hook": "ninguém me contou:\nfogo caiu do céu",
+ "capa_titulo": "O fogo que caiu do céu",
+ "end_ref": "1 Reis 18:30-39",
+ "personagem": "Elijah, a lean middle-aged prophet with long dark hair and dark beard, rough brown camel-hair cloak, leather belt",
+ "frases": [
+  {
+   "fala": "Por que ninguém me contou que na Bíblia caiu fogo do céu?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Um homem sozinho desafiou quatrocentos e cinquenta profetas.",
+   "tela": "Um homem sozinho desafiou 450 profetas.",
+   "destaque": "450 profetas"
+  },
+  {
+   "fala": "O nome dele era Elias, e a história está em Primeiro Reis.",
+   "tela": "O nome dele era Elias. Está em 1 Reis."
+  },
+  {
+   "fala": "Ele mandou encharcar o altar com água."
+  },
+  {
+   "fala": "Três vezes. Até o rego em volta ficar cheio.",
+   "tela": "3 vezes. Até o rego em volta ficar cheio."
+  },
+  {
+   "fala": "Então ele fez uma oração curta."
+  },
+  {
+   "fala": "Está em Primeiro Reis, dezoito, trinta e oito:",
+   "tela": "Está em 1 Reis 18:38"
+  },
+  {
+   "fala": "Então caiu fogo do Senhor, e consumiu o holocausto, e a lenha, e as pedras, e o pó.",
+   "tipo": "verso",
+   "verso": "Então caiu fogo do Senhor, e consumiu o holocausto, e a lenha, e as pedras, e o pó",
+   "ref": "1 Reis 18:38"
+  },
+  {
+   "fala": "O povo inteiro caiu com o rosto no chão."
+  },
+  {
+   "fala": "E tem mais. O fogo lambeu até a água que estava no rego."
+  }
+ ],
+ "cenas": [
+  "a huge pillar of bright fire falling from the evening sky onto a stone altar on a mountain top, the prophet standing in front with raised arms, seen large in the frame",
+  "the prophet standing alone on Mount Carmel facing a large crowd of robed priests in the distance, wide view, dramatic sky",
+  "portrait of the prophet Elijah, calm and determined, mountain ridge behind him",
+  "men pouring water from large clay jars over stacked firewood on an altar of twelve rough stones",
+  "water overflowing into a trench dug around a stone altar, soaked firewood, warm evening light",
+  "the prophet kneeling in prayer with lifted hands beside the soaked stone altar, golden sunset sky",
+  "great flames descending from heaven engulfing the stone altar, glowing stones, white steam rising",
+  "crowd of people kneeling with faces to the ground before the burning altar, the trench around it dry and steaming"
+ ],
+ "capa_cena": 0
+}

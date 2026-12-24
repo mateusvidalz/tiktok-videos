@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-24-2",
+ "dur": 40,
+ "molde": "A",
+ "legenda": "A porta que abriu sozinha",
+ "hook": "a porta que\nse abriu sozinha",
+ "capa_titulo": "A porta que se abriu sozinha",
+ "end_ref": "Atos 12:6-16",
+ "personagem": "Peter, a sturdy middle-aged fisherman with short curly grey beard and grey hair, simple blue-grey tunic and brown cloak; a radiant angel made of soft golden light",
+ "frases": [
+  {
+   "fala": "Na Bíblia existe um prisioneiro que saiu andando, e as portas se abriram sozinhas.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele estava acorrentado, dormindo entre dois soldados."
+  },
+  {
+   "fala": "Dezesseis soldados vigiavam aquela prisão.",
+   "tela": "16 soldados vigiavam aquela prisão.",
+   "destaque": "16 soldados"
+  },
+  {
+   "fala": "O nome dele era Pedro, e isso está no livro de Atos."
+  },
+  {
+   "fala": "De noite, uma luz encheu a cela, e um anjo o acordou."
+  },
+  {
+   "fala": "As correntes caíram das mãos dele."
+  },
+  {
+   "fala": "Em Atos, capítulo doze, está escrito:",
+   "tela": "Em Atos, capítulo 12, está escrito:"
+  },
+  {
+   "fala": "Chegaram à porta de ferro, que dá para a cidade, a qual se lhes abriu por si mesma.",
+   "tipo": "verso",
+   "verso": "chegaram à porta de ferro, que dá para a cidade, a qual se lhes abriu por si mesma",
+   "ref": "Atos 12:10"
+  },
+  {
+   "fala": "E tem mais. Quando ele bateu na casa dos amigos, disseram: é o anjo dele."
+  },
+  {
+   "fala": "Comenta se você já sabia disso.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "a massive iron city gate swinging open by itself at night with warm light pouring through, the bearded fisherman in a brown cloak walking out behind a glowing figure of light, seen large in the frame",
+  "the bearded fisherman asleep in a dim stone prison cell, chained at both wrists, two soldiers asleep sitting on either side",
+  "several guards with spears standing watch along a torch-lit stone prison corridor at night",
+  "portrait of Peter, the bearded fisherman, sitting in a stone cell with chains on his wrists, thoughtful",
+  "a radiant angel of soft golden light appearing in the dark cell and touching the side of the sleeping man",
+  "heavy iron chains falling loose from the man's wrists onto the stone floor in golden light",
+  "the man following the glowing angel past sleeping guards through a stone passage at night",
+  "the man knocking at the wooden door of a small house at night, a surprised young girl peeking through a small window"
+ ],
+ "capa_cena": 0
+}

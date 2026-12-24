@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-24-3",
+ "dur": 40,
+ "molde": "B",
+ "legenda": "O cajado que floresceu",
+ "hook": "o cajado seco\nque floresceu",
+ "capa_titulo": "O cajado seco que floresceu",
+ "end_ref": "Números 17:1-10",
+ "personagem": "Aaron, an elderly high priest with long white beard, white linen robe, blue and gold sash, simple white turban; Moses, an old man with white beard, brown robe and wooden staff",
+ "frases": [
+  {
+   "fala": "Não acredito que isso está na Bíblia: um cajado seco floresceu numa noite.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Era só um pedaço de madeira morta."
+  },
+  {
+   "fala": "Sem raiz, sem terra, sem água."
+  },
+  {
+   "fala": "Era a vara de Arão, irmão de Moisés, no livro de Números."
+  },
+  {
+   "fala": "Doze varas foram deixadas na tenda, uma por tribo.",
+   "tela": "12 varas foram deixadas na tenda, uma por tribo.",
+   "destaque": "12 varas"
+  },
+  {
+   "fala": "No dia seguinte, Moisés entrou e viu."
+  },
+  {
+   "fala": "Está em Números, dezessete, oito:",
+   "tela": "Está em Números 17:8"
+  },
+  {
+   "fala": "Eis que a vara de Arão, pela casa de Levi, florescia; porque produzira flores e brotara renovos e dera amêndoas.",
+   "tipo": "verso",
+   "verso": "eis que a vara de Arão, pela casa de Levi, florescia; porque produzira flores e brotara renovos e dera amêndoas",
+   "ref": "Números 17:8"
+  },
+  {
+   "fala": "Flores, brotos e amêndoas, tudo numa noite."
+  },
+  {
+   "fala": "E tem mais. Essa vara foi guardada dentro da arca da aliança."
+  }
+ ],
+ "cenas": [
+  "a dry wooden staff standing upright inside a dim tent, covered with fresh green buds, white almond blossoms and green almonds, soft glow around it, large in the frame",
+  "close-up of a single dry dead wooden stick lying on cracked desert ground, no leaves",
+  "Aaron, the elderly high priest, holding a plain dry wooden staff, portrait, desert tent camp behind",
+  "twelve plain wooden staffs laid side by side on the ground of a sacred tent, oil lamp light",
+  "a desert camp of tents at night under a starry sky, one large tent glowing softly",
+  "Moses, the old man with white beard, entering the tent at dawn, amazed, light streaming in",
+  "close-up of a wooden staff bursting with green shoots, white almond flowers and green almonds",
+  "the blossoming staff resting beside a golden chest with two golden winged figures on its lid, inside a holy tent"
+ ],
+ "capa_cena": 0
+}
