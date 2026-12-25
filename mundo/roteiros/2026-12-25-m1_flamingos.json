@@ -1,0 +1,330 @@
+{
+ "id": "2026-12-25-m1",
+ "tema": "Flamingos ficam rosa por causa do que comem",
+ "legenda": "Flamingo nasce cinza",
+ "capa_titulo": "Por que o flamingo é rosa?",
+ "creditos": "Imagens em domínio público: NASA Image Library, Europeana (Rijksmuseum, Albertina, Deutsche Fotothek, Naturalis) e The Met",
+ "musica": "../musica/nocturne_sol_maior.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Um flamingo nasce cinza e só fica rosa por causa do que come.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "E por que os pais flamingos ficam quase brancos depois de ter um filhote?"
+  },
+  {
+   "fala": "Existem seis espécies de flamingo no mundo.",
+   "tela": "Existem 6 espécies de flamingo no mundo."
+  },
+  {
+   "fala": "Todas vivem em lagoas rasas, salgadas ou cheias de lama."
+  },
+  {
+   "fala": "Para comer, o flamingo enfia a cabeça de ponta-cabeça na água."
+  },
+  {
+   "fala": "O bico funciona como uma peneira."
+  },
+  {
+   "fala": "Ele filtra algas, bactérias e pequenos camarões."
+  },
+  {
+   "fala": "Essa comida é cheia de carotenoides, os mesmos pigmentos da cenoura."
+  },
+  {
+   "fala": "O corpo do flamingo leva esses pigmentos para as penas."
+  },
+  {
+   "fala": "Quanto mais pigmento na comida, mais forte fica o rosa."
+  },
+  {
+   "fala": "Por isso, os zoológicos colocam esses pigmentos na ração."
+  },
+  {
+   "fala": "Sem eles, o flamingo vai desbotando."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "O filhote nasce coberto de uma penugem cinza ou branca."
+  },
+  {
+   "fala": "Por uns dois meses, ele bebe um leite que sai da garganta dos pais."
+  },
+  {
+   "fala": "O pai e a mãe produzem esse leite, os dois."
+  },
+  {
+   "fala": "E ele é vermelho, cheio de gordura, proteína e pigmento."
+  },
+  {
+   "fala": "Cada refeição tira um pouco da cor dos pais."
+  },
+  {
+   "fala": "No fim da temporada, eles estão quase brancos."
+  },
+  {
+   "fala": "Então é isso: os pais dão a própria cor para criar o filho."
+  },
+  {
+   "fala": "No mundo dos flamingos, você literalmente veste o que come."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.47,
+    0.42
+   ],
+   "zoom": [
+    1.2,
+    1.4
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.42,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 16,
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 20,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  }
+ ]
+}
