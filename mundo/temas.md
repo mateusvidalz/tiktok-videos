@@ -36,8 +36,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 30 | A prensa de Gutenberg e a explosão dos livros | objetos, história | POSTADO 2026-12-23 |
 | 31 | Pompeia: a cidade congelada pelo Vesúvio | antiguidade | POSTADO 2026-12-24 |
 | 32 | O Grande Incêndio de Londres (1666) começou numa padaria | história | POSTADO 2026-12-24 |
-| 33 | Flamingos ficam rosa por causa do que comem | animais | PENDENTE |
-| 34 | A Batalha das Termópilas e os 300 de Esparta | guerras da antiguidade | PENDENTE |
+| 33 | Flamingos ficam rosa por causa do que comem | animais | POSTADO 2026-12-25 |
+| 34 | A Batalha das Termópilas e os 300 de Esparta | guerras da antiguidade | POSTADO 2026-12-25 |
 | 35 | O evento de Tunguska (1908) | ciência | PENDENTE |
 | 36 | A origem da palavra "quarentena" (quaranta giorni) | palavras | PENDENTE |
 | 37 | Como Eratóstenes mediu a Terra com uma sombra | física, matemática | PENDENTE |

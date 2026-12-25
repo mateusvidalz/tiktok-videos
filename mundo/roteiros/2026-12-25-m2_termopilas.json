@@ -1,0 +1,346 @@
+{
+ "id": "2026-12-25-m2",
+ "tema": "A Batalha das Termópilas e os 300 de Esparta",
+ "legenda": "Os portões quentes",
+ "capa_titulo": "O corredor que parou a Pérsia",
+ "creditos": "Imagens em domínio público: The Met, Europeana (Rijksmuseum, Albertina, TU Berlin, Biblioteca de Leipzig) e NASA Image Library",
+ "musica": "../musica/libertybell.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Um corredor de quinze metros segurou o exército da Pérsia por três dias.",
+   "tela": "Um corredor de 15 metros segurou o exército da Pérsia por 3 dias.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Foi a Batalha das Termópilas, em quatrocentos e oitenta antes de Cristo.",
+   "tela": "Foi a Batalha das Termópilas, em 480 antes de Cristo."
+  },
+  {
+   "fala": "Mas por que esse lugar tinha esse nome?"
+  },
+  {
+   "fala": "O rei persa Xerxes queria conquistar a Grécia."
+  },
+  {
+   "fala": "O caminho passava espremido entre a montanha e o mar."
+  },
+  {
+   "fala": "Ali, o rei de Esparta, Leônidas, esperava com trezentos espartanos.",
+   "tela": "Ali, o rei de Esparta, Leônidas, esperava com 300 espartanos."
+  },
+  {
+   "fala": "E não estavam sozinhos: eram uns sete mil gregos ao todo.",
+   "tela": "E não estavam sozinhos: eram uns 7 mil gregos ao todo."
+  },
+  {
+   "fala": "No aperto do corredor, o tamanho do exército persa não adiantava."
+  },
+  {
+   "fala": "Os gregos lutavam lado a lado, escudo colado em escudo."
+  },
+  {
+   "fala": "Por dois dias, nenhum ataque passou."
+  },
+  {
+   "fala": "Até que um grego chamado Efialtes mostrou aos persas uma trilha pela montanha."
+  },
+  {
+   "fala": "Leônidas mandou a maioria embora."
+  },
+  {
+   "fala": "Ficaram os espartanos, setecentos téspios e quatrocentos tebanos.",
+   "tela": "Ficaram os espartanos, 700 téspios e 400 tebanos."
+  },
+  {
+   "fala": "No terceiro dia, eles lutaram até o fim."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Segundo Plutarco, quando os persas exigiram as armas, Leônidas respondeu: venham buscar."
+  },
+  {
+   "fala": "Pouco depois, a frota grega venceu os persas em Salamina."
+  },
+  {
+   "fala": "E o nome? Termópilas quer dizer portões quentes."
+  },
+  {
+   "fala": "Por causa das fontes de água quente, com cheiro de enxofre, que brotam ali."
+  },
+  {
+   "fala": "Hoje, a lama dos rios afastou o mar, e o corredor virou terra firme."
+  },
+  {
+   "fala": "Três dias que viraram a lenda mais famosa da Grécia."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 4,
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "zoom": [
+    1.2,
+    1.35
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 14,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 17,
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  }
+ ]
+}
