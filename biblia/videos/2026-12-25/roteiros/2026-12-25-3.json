@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-25-3",
+ "dur": 40,
+ "molde": "C",
+ "slug": "reuniao-no-ceu",
+ "legenda": "Uma reunião no céu",
+ "hook": "ninguém me contou:\numa reunião no céu",
+ "capa_titulo": "A reunião secreta no céu",
+ "end_ref": "Jó 1:6-12",
+ "personagem": "a tall mysterious figure in a dark hooded cloak, face hidden in shadow",
+ "frases": [
+  {
+   "fala": "Por que ninguém me contou que na Bíblia teve uma reunião no céu?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Os filhos de Deus vieram se apresentar diante do Senhor."
+  },
+  {
+   "fala": "Mas no meio deles apareceu alguém que ninguém esperava."
+  },
+  {
+   "fala": "Era Satanás. E a história está no livro de Jó."
+  },
+  {
+   "fala": "Deus perguntou a ele de onde vinha."
+  },
+  {
+   "fala": "A resposta está em Jó, um, sete:",
+   "tela": "Está em Jó 1:7"
+  },
+  {
+   "fala": "De rodear a terra, e passear por ela.",
+   "tipo": "verso",
+   "verso": "De rodear a terra, e passear por ela",
+   "ref": "Jó 1:7"
+  },
+  {
+   "fala": "Então ele acusou um homem fiel, chamado Jó, de só amar a Deus por interesse."
+  },
+  {
+   "fala": "E tem mais. Ele não pôde tocar em nada sem a permissão de Deus."
+  },
+  {
+   "fala": "Comenta se você já sabia disso.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "a heavenly court above the clouds filled with radiant golden light, rows of shining angels in white robes, and among them one tall mysterious figure in a dark hooded cloak with hidden face standing apart, large in the frame",
+  "shining angels in white robes walking up a path of clouds toward a great radiant light",
+  "the tall dark hooded figure stepping out from among the bright angels, the angels turning to look",
+  "the tall dark hooded figure standing small before an immense radiant golden light in the clouds",
+  "the dark hooded figure walking over hills and villages of the earth seen from above, long shadow",
+  "the dark hooded figure looking down from the clouds at a peaceful farm with herds of sheep and camels",
+  "Job, a middle-aged man with dark beard in cream robe and brown mantle, praying peacefully with his family in front of his tent",
+  "the dark hooded figure stopped by a glowing wall of golden light, unable to pass, a peaceful farm protected below"
+ ],
+ "capa_cena": 0
+}

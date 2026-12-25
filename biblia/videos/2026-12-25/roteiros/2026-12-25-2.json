@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-25-2",
+ "dur": 40,
+ "molde": "B",
+ "slug": "cobra-de-metal",
+ "legenda": "A cobra que curava",
+ "hook": "a cobra de metal\nque curava",
+ "capa_titulo": "A cobra de metal que curava",
+ "end_ref": "Números 21:6-9",
+ "personagem": "Moses, an elderly man with long white beard, brown robe, dark red mantle, wooden staff",
+ "frases": [
+  {
+   "fala": "Não acredito que isso está na Bíblia: uma cobra de metal curava.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Um povo inteiro estava no deserto."
+  },
+  {
+   "fala": "De repente, serpentes ardentes começaram a picar as pessoas."
+  },
+  {
+   "fala": "Muita gente morreu."
+  },
+  {
+   "fala": "Então Deus deu a Moisés uma ordem estranha. Está no livro de Números."
+  },
+  {
+   "fala": "Está em Números vinte e um, nove:",
+   "tela": "Está em Números 21:9"
+  },
+  {
+   "fala": "Picando alguma serpente a alguém, quando esse olhava para a serpente de metal, vivia.",
+   "tipo": "verso",
+   "verso": "picando alguma serpente a alguém, quando esse olhava para a serpente de metal, vivia",
+   "ref": "Números 21:9"
+  },
+  {
+   "fala": "Não precisava de remédio. Bastava olhar."
+  },
+  {
+   "fala": "Séculos depois, o povo passou a queimar incenso para ela, e o rei Ezequias a quebrou em pedaços."
+  },
+  {
+   "fala": "E tem mais. Jesus usou essa mesma história para falar de si mesmo."
+  }
+ ],
+ "cenas": [
+  "a shining bronze serpent coiled around a tall wooden pole raised high above a desert tent camp, glowing in golden sunlight, a crowd of people looking up at it, large in the frame",
+  "a wide desert tent camp at dusk under a calm orange sky, many tents and people",
+  "small snakes slithering in the sand between desert tents, people stepping back in fear",
+  "a worried family sitting quietly beside a tent in the desert camp, soft evening light",
+  "Moses kneeling in prayer alone on rocky desert ground with lifted hands",
+  "Moses lifting a bronze serpent on a tall wooden pole in the middle of the camp, people gathering around",
+  "a weak man lying on a mat raising his head to look at the bronze serpent on the pole, light returning to his face, his family smiling",
+  "a king in royal robes and crown breaking an old bronze serpent statue in a stone temple courtyard"
+ ],
+ "capa_cena": 0
+}

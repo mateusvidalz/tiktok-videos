@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-25-1",
+ "dur": 40,
+ "molde": "A",
+ "slug": "estrela-parou",
+ "legenda": "A estrela que parou",
+ "hook": "a estrela que\nandou e parou",
+ "capa_titulo": "A estrela que andou e parou",
+ "end_ref": "Mateus 2:1-11",
+ "personagem": "the three wise men from the east, travellers with beards in rich deep-blue, burgundy and ochre robes and turbans, riding camels",
+ "frases": [
+  {
+   "fala": "Na Bíblia existe uma estrela que andou no céu e depois parou.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ela não ficava quieta como as outras estrelas."
+  },
+  {
+   "fala": "Ela ia na frente de uns viajantes, mostrando o caminho."
+  },
+  {
+   "fala": "Eram os magos do oriente, procurando o rei que tinha acabado de nascer."
+  },
+  {
+   "fala": "A história está no Evangelho de Mateus."
+  },
+  {
+   "fala": "Em Mateus, capítulo dois, está escrito:",
+   "tela": "Em Mateus 2 está escrito:"
+  },
+  {
+   "fala": "A estrela, que tinham visto no oriente, ia adiante deles, até que, chegando, se deteve sobre o lugar onde estava o menino.",
+   "tipo": "verso",
+   "verso": "a estrela, que tinham visto no oriente, ia adiante deles, até que, chegando, se deteve sobre o lugar onde estava o menino",
+   "ref": "Mateus 2:9"
+  },
+  {
+   "fala": "Era o menino Jesus."
+  },
+  {
+   "fala": "E tem mais. Eles não acharam o menino numa manjedoura, e sim numa casa."
+  }
+ ],
+ "cenas": [
+  "a single huge bright star shining low in the night sky, a beam of soft light pointing straight down onto a small humble stone house in a quiet village, three robed travellers on camels looking up in awe, large in the frame",
+  "a bright star gliding across a dark blue night sky ahead of three travellers on camels crossing desert dunes, a soft trail of light behind the star",
+  "the three wise men on camels following a glowing star over moonlit desert hills, long shadows",
+  "close view of the three wise men in rich robes and turbans looking up at the starry sky with wonder",
+  "the three wise men on a hill pointing at the star, a small walled town far away at night",
+  "the shining star stopped and hovering motionless above a small stone house, golden rays falling on its flat roof",
+  "the three wise men kneeling with joy outside the small stone house under the star, warm lantern light",
+  "inside a simple stone house, a young mother in a blue mantle holding a small child while the wise men kneel offering ornate golden boxes"
+ ],
+ "capa_cena": 0
+}
