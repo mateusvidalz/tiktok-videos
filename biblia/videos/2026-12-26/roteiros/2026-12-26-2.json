@@ -1,0 +1,61 @@
+{
+ "molde": "C",
+ "slug": "general-curado-no-rio",
+ "legenda": "O general curado no rio",
+ "hook": "por que ninguém\nme contou isso?",
+ "capa_titulo": "O general curado no rio",
+ "end_ref": "2 Reis 5:1-14",
+ "personagem": "Naaman, a Syrian army commander with a short dark beard, bronze scale armor over a deep red tunic and a dark-blue cape",
+ "frases": [
+  {
+   "fala": "Por que ninguém me contou que na Bíblia um general foi curado num rio?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele era um herói de guerra, muito respeitado."
+  },
+  {
+   "fala": "Mas tinha uma doença sem cura."
+  },
+  {
+   "fala": "Seu nome era Naamã, capitão do exército da Síria. E ele era leproso."
+  },
+  {
+   "fala": "O profeta Eliseu nem saiu para recebê-lo."
+  },
+  {
+   "fala": "Mandou só um recado: lava-te sete vezes no Jordão.",
+   "tela": "Mandou só um recado: lava-te 7 vezes no Jordão.",
+   "destaque": "7 vezes"
+  },
+  {
+   "fala": "Naamã ficou furioso e quase desistiu."
+  },
+  {
+   "fala": "Em Segundo Reis, capítulo cinco, está escrito:",
+   "tela": "Em 2 Reis 5 está escrito:"
+  },
+  {
+   "fala": "Mergulhou no Jordão sete vezes, conforme a palavra do homem de Deus; e a sua carne tornou-se como a carne de um menino.",
+   "tipo": "verso",
+   "verso": "mergulhou no Jordão sete vezes, conforme a palavra do homem de Deus; e a sua carne tornou-se como a carne de um menino",
+   "ref": "2 Reis 5:14"
+  },
+  {
+   "fala": "E tem mais. Quem o convenceu a obedecer foram os servos dele."
+  }
+ ],
+ "cenas": [
+  "Naaman, an armored army commander, rising out of a river up to his waist with water streaming off him, looking in awe at his own hands, soft golden light on the water",
+  "Naaman standing proudly in front of soldiers and a royal palace, his men saluting him",
+  "Naaman sitting alone in his tent at night, looking sadly at his bandaged hands",
+  "Naaman in his war chariot pulled by horses, arriving at a village, soldiers following",
+  "a humble stone house with a closed door, a young messenger coming out to speak with Naaman, who waits beside his chariot",
+  "Naaman turning away angrily on his chariot, cape flying, raising a fist",
+  "two servants kneeling beside Naaman, gently pleading with him near the river bank",
+  "Naaman dipping under the water of the Jordan river, ripples around him, reeds on the bank, servants watching from the shore"
+ ],
+ "capa_cena": 0,
+ "id": "2026-12-26-2",
+ "dur": 40
+}

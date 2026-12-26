@@ -1,0 +1,59 @@
+{
+ "molde": "A",
+ "slug": "la-molhada-no-chao-seco",
+ "legenda": "O teste da lã molhada",
+ "hook": "a lã molhada\nno chão seco",
+ "capa_titulo": "A lã molhada no chão seco",
+ "end_ref": "Juízes 6:36-40",
+ "personagem": "Gideon, a young Israelite farmer with a short brown beard, a plain beige tunic and an olive-green cloak",
+ "frases": [
+  {
+   "fala": "Na Bíblia existe uma lã que ficou molhada com o chão todo seco.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Foi um teste: um homem pediu uma prova a Deus."
+  },
+  {
+   "fala": "Seu nome era Gideão, no livro de Juízes."
+  },
+  {
+   "fala": "Ele deixou a lã no chão durante a noite."
+  },
+  {
+   "fala": "De manhã, só a lã estava molhada."
+  },
+  {
+   "fala": "Ele espremeu e encheu uma taça de água."
+  },
+  {
+   "fala": "Mas pediu mais uma prova, ao contrário."
+  },
+  {
+   "fala": "Em Juízes, capítulo seis, está escrito:",
+   "tela": "Em Juízes 6 está escrito:"
+  },
+  {
+   "fala": "E Deus assim fez naquela noite; pois só o velo ficou seco, e sobre toda a terra havia orvalho.",
+   "tipo": "verso",
+   "verso": "E Deus assim fez naquela noite; pois só o velo ficou seco, e sobre toda a terra havia orvalho.",
+   "ref": "Juízes 6:40"
+  },
+  {
+   "fala": "E tem mais. Antes, ele pediu que Deus não se irasse com ele."
+  }
+ ],
+ "cenas": [
+  "a soaking wet white wool fleece glistening with dew drops lying on a completely dry cracked threshing floor at dawn, Gideon kneeling beside it in amazement",
+  "a dry threshing floor under a clear starry night sky, no rain, a white wool fleece lying alone in the middle",
+  "Gideon kneeling in prayer at night beside the fleece, looking up to the sky, worried face",
+  "Gideon standing on a hill above his village and wheat fields, olive-green cloak in the wind",
+  "Gideon carefully laying a white wool fleece on the ground of a threshing floor at dusk",
+  "Gideon squeezing the wet fleece with both hands over a clay bowl, water streaming into it at sunrise",
+  "Gideon at sunrise touching a dry white fleece while the grass and ground all around sparkle with dew",
+  "Gideon bowing humbly with open hands under soft golden morning light rays"
+ ],
+ "capa_cena": 0,
+ "id": "2026-12-26-3",
+ "dur": 40
+}

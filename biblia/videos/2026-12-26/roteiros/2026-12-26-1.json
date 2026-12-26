@@ -1,0 +1,63 @@
+{
+ "molde": "B",
+ "slug": "azeite-que-nao-acabava",
+ "legenda": "O azeite que não acabava",
+ "hook": "o azeite que\nnão acabava",
+ "capa_titulo": "O azeite que não acabava",
+ "end_ref": "2 Reis 4:1-7",
+ "personagem": "a young widow woman with a smooth female face, a faded dusty-blue headscarf and sand-colored robe, and her two young sons in plain beige tunics",
+ "frases": [
+  {
+   "fala": "Não acredito que isso está na Bíblia: um azeite que não parava de sair.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Uma viúva tinha perdido o marido."
+  },
+  {
+   "fala": "E um credor queria levar os dois filhos dela como servos."
+  },
+  {
+   "fala": "Em casa, ela só tinha uma botija de azeite."
+  },
+  {
+   "fala": "Então o profeta Eliseu deu uma ordem estranha."
+  },
+  {
+   "fala": "Em Segundo Reis, capítulo quatro, está escrito:",
+   "tela": "Em 2 Reis 4 está escrito:"
+  },
+  {
+   "fala": "Vai, pede emprestadas, de todos os teus vizinhos, vasilhas vazias, não poucas.",
+   "tipo": "verso",
+   "verso": "Vai, pede emprestadas, de todos os teus vizinhos, vasilhas vazias, não poucas.",
+   "ref": "2 Reis 4:3"
+  },
+  {
+   "fala": "Ela fechou a porta e começou a derramar."
+  },
+  {
+   "fala": "Cada vasilha enchia. E outra. E mais outra."
+  },
+  {
+   "fala": "O azeite só parou quando acabaram as vasilhas."
+  },
+  {
+   "fala": "Comenta se você já sabia disso.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "the widow, a young woman in a dusty-blue headscarf, calmly tilting a small clay oil jar over a row of many clay vessels, an endless golden stream of olive oil filling them all, her face full of wonder, warm lamplight inside a humble stone house",
+  "the young widow woman with a smooth female face and dusty-blue headscarf, sitting sad on a wooden bench, her two young sons hugging her",
+  "a stern merchant in a dark red robe at the open door of the humble house pointing at the two boys, the young widow shielding her sons",
+  "the widow, a young woman in a dusty-blue headscarf, holding up a single small clay jar of oil in an almost empty kitchen with bare shelves",
+  "the young widow woman in her dusty-blue headscarf listening to a bald elderly prophet in a brown mantle outside her house, he raises one hand kindly",
+  "the widow and her sons carrying many empty clay jars and bowls borrowed from neighbors through a village street",
+  "inside the house with the door closed, the widow pouring golden oil from the small jar into a large vessel while the boys bring more empty jars",
+  "the widow and her two sons smiling at a marketplace stall full of clay jars of golden oil, coins on the table"
+ ],
+ "capa_cena": 0,
+ "id": "2026-12-26-1",
+ "dur": 40
+}
