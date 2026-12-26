@@ -1,0 +1,351 @@
+{
+ "id": "2026-12-26-m1",
+ "tema": "A origem da palavra quarentena (quaranta giorni)",
+ "legenda": "Quarentena tem um número",
+ "capa_titulo": "A palavra que conta até 40",
+ "creditos": "Imagens em domínio público: The Met e Wikimedia Commons",
+ "musica": "../musica/nocturne_emenor.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "A palavra quarentena esconde um número: quarenta.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ela nasceu no mar Adriático, há mais de seiscentos anos.",
+   "tela": "Ela nasceu no mar Adriático, há mais de 600 anos."
+  },
+  {
+   "fala": "Mas por que justamente quarenta dias?",
+   "tela": "Mas por que justamente 40 dias?"
+  },
+  {
+   "fala": "No século quatorze, a peste negra varria a Europa.",
+   "tela": "No século 14, a peste negra varria a Europa."
+  },
+  {
+   "fala": "E a doença chegava de barco, junto com marinheiros e mercadorias."
+  },
+  {
+   "fala": "Em mil trezentos e setenta e sete, a cidade de Ragusa tomou uma decisão inédita.",
+   "tela": "Em 1377, a cidade de Ragusa tomou uma decisão inédita."
+  },
+  {
+   "fala": "Hoje essa cidade se chama Dubrovnik, na Croácia."
+  },
+  {
+   "fala": "Quem chegava de lugares com peste ficava isolado numa ilhota ou numa vila vizinha."
+  },
+  {
+   "fala": "Por um mês, antes de pisar na cidade."
+  },
+  {
+   "fala": "Esse prazo ganhou um nome: trentino, de trinta dias.",
+   "tela": "Esse prazo ganhou um nome: trentino, de 30 dias."
+  },
+  {
+   "fala": "Foi uma das primeiras leis de isolamento do mundo."
+  },
+  {
+   "fala": "Depois, o prazo cresceu para quarenta dias.",
+   "tela": "Depois, o prazo cresceu para 40 dias."
+  },
+  {
+   "fala": "E o trentino virou quarantino, a palavra italiana para um período de quarenta dias.",
+   "tela": "E o trentino virou quarantino, a palavra italiana para um período de 40 dias."
+  },
+  {
+   "fala": "Dela veio a nossa quarentena."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Veneza construiu um hospital da peste numa ilha da lagoa, o Santa Maria de Nazaré."
+  },
+  {
+   "fala": "O nome Nazaretto se deformou e virou lazareto."
+  },
+  {
+   "fala": "É por isso que hospitais de isolamento ganharam esse nome."
+  },
+  {
+   "fala": "E os quarenta dias?",
+   "tela": "E os 40 dias?"
+  },
+  {
+   "fala": "Para os cristãos da Idade Média, o número era sagrado: quarenta dias de dilúvio e quarenta dias de jejum de Jesus no deserto.",
+   "tela": "Para os cristãos da Idade Média, o número era sagrado: 40 dias de dilúvio e 40 dias de jejum de Jesus no deserto."
+  },
+  {
+   "fala": "Toda vez que alguém diz quarentena, está contando até quarenta.",
+   "tela": "Toda vez que alguém diz quarentena, está contando até 40."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.08,
+    1.18
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 13,
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 14,
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  }
+ ]
+}

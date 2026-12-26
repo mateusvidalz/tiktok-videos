@@ -1,0 +1,306 @@
+{
+ "id": "2026-12-26-m2",
+ "tema": "O evento de Tunguska (1908)",
+ "legenda": "Cadê a cratera?",
+ "capa_titulo": "A explosão sem cratera",
+ "creditos": "Imagens em domínio público: NASA Image Library, Europeana (SMNS Stuttgart, Albertina, Deutsche Fotothek, Universidade de Leiden) e The Met",
+ "musica": "../musica/morte_aase.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Em mil novecentos e oito, uma explosão no céu derrubou uma floresta maior que a cidade de São Paulo.",
+   "tela": "Em 1908, uma explosão no céu derrubou uma floresta maior que a cidade de São Paulo.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Foi o evento de Tunguska, na Sibéria, numa manhã de trinta de junho.",
+   "tela": "Foi o evento de Tunguska, na Sibéria, numa manhã de 30 de junho."
+  },
+  {
+   "fala": "E o mais estranho: ninguém nunca achou uma cratera."
+  },
+  {
+   "fala": "Por volta das sete da manhã, uma bola de fogo cruzou o céu.",
+   "tela": "Por volta das 7 da manhã, uma bola de fogo cruzou o céu."
+  },
+  {
+   "fala": "A onda de choque derrubou pessoas e quebrou janelas a centenas de quilômetros."
+  },
+  {
+   "fala": "Árvores caíram como palitos, apontando para fora do centro."
+  },
+  {
+   "fala": "Foram dois mil cento e cinquenta quilômetros quadrados de mata no chão.",
+   "tela": "Foram 2.150 km² de mata no chão."
+  },
+  {
+   "fala": "Nas noites seguintes, na Escócia, dava para fotografar à meia-noite com a luz do céu."
+  },
+  {
+   "fala": "A região era isolada, e a ciência demorou a chegar."
+  },
+  {
+   "fala": "Só em mil novecentos e vinte e sete, o russo Leonid Kulik chegou lá.",
+   "tela": "Só em 1927, o russo Leonid Kulik chegou lá."
+  },
+  {
+   "fala": "Ele esperava achar um buraco e um meteorito."
+  },
+  {
+   "fala": "Achou árvores em pé no centro, sem galhos, como postes."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "A energia equivale a milhões de toneladas de TNT."
+  },
+  {
+   "fala": "Mesmo assim, talvez só três pessoas tenham morrido: quase ninguém vivia ali.",
+   "tela": "Mesmo assim, talvez só 3 pessoas tenham morrido: quase ninguém vivia ali."
+  },
+  {
+   "fala": "E a cratera?"
+  },
+  {
+   "fala": "Não existe, porque a pedra nunca tocou o chão."
+  },
+  {
+   "fala": "Um asteroide de uns cinquenta metros explodiu no ar, quilômetros acima da floresta.",
+   "tela": "Um asteroide de uns 50 metros explodiu no ar, quilômetros acima da floresta."
+  },
+  {
+   "fala": "O maior impacto da história registrada aconteceu sem tocar a Terra."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "04.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 12,
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 13,
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 15,
+   "focus": [
+    0.38,
+    0.4
+   ],
+   "zoom": [
+    1.05,
+    1.25
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 16,
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 17,
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}
