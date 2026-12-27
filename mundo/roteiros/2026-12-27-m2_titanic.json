@@ -1,0 +1,337 @@
+{
+ "id": "2026-12-27-m2",
+ "tema": "O Titanic e o iceberg: o que realmente aconteceu",
+ "legenda": "A chave do Titanic",
+ "capa_titulo": "O furo que afundou o Titanic",
+ "creditos": "Imagens em domínio público: Library of Congress e Wikimedia Commons (NOAA)",
+ "musica": "../musica/hebrides.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "O Titanic afundou por causa de rasgos que, somados, tinham pouco mais de um metro quadrado.",
+   "tela": "O Titanic afundou por causa de rasgos que, somados, tinham pouco mais de 1 m².",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O navio mais famoso do mundo bateu num iceberg em abril de mil novecentos e doze.",
+   "tela": "O navio mais famoso do mundo bateu num iceberg em abril de 1912."
+  },
+  {
+   "fala": "E os vigias lá no alto estavam sem binóculos. Por quê?"
+  },
+  {
+   "fala": "Por décadas, imaginaram um corte enorme no casco."
+  },
+  {
+   "fala": "Mas um estudo com sonar, no fundo do mar, mostrou outra coisa."
+  },
+  {
+   "fala": "Eram seis aberturas finas, espalhadas pela lateral."
+  },
+  {
+   "fala": "Somadas, davam o tamanho de duas lajotas de calçada."
+  },
+  {
+   "fala": "O problema não era o tamanho, era o lugar."
+  },
+  {
+   "fala": "Os furos atingiram seis compartimentos estanques da frente."
+  },
+  {
+   "fala": "E o Titanic foi feito para flutuar com até três ou quatro deles inundados.",
+   "tela": "E o Titanic foi feito para flutuar com até 3 ou 4 deles inundados."
+  },
+  {
+   "fala": "A água foi passando de um para outro."
+  },
+  {
+   "fala": "Em menos de três horas, o navio desapareceu.",
+   "tela": "Em menos de 3 horas, o navio desapareceu."
+  },
+  {
+   "fala": "Havia só vinte botes, para pouco mais da metade das pessoas.",
+   "tela": "Havia só 20 botes, para pouco mais da metade das pessoas."
+  },
+  {
+   "fala": "Mais de mil e quinhentas pessoas morreram.",
+   "tela": "Mais de 1.500 pessoas morreram."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Os destroços só foram achados em mil novecentos e oitenta e cinco, partidos em dois.",
+   "tela": "Os destroços só foram achados em 1985, partidos em dois."
+  },
+  {
+   "fala": "E os binóculos?"
+  },
+  {
+   "fala": "A chave do armário estava no bolso de David Blair, oficial tirado da viagem."
+  },
+  {
+   "fala": "Ele esqueceu de entregar a chave."
+  },
+  {
+   "fala": "Em dois mil e sete, essa chavinha foi leiloada por cerca de noventa mil libras.",
+   "tela": "Em 2007, essa chavinha foi leiloada por cerca de 90 mil libras."
+  },
+  {
+   "fala": "Uma chave pequena, num navio gigante."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 3,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 5,
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "zoom": [
+    1.15,
+    1.25
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.82,
+    0.47
+   ],
+   "zoom": [
+    1.4,
+    1.55
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 10,
+   "focus": [
+    0.73,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.35
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 15,
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "zoom": [
+    1.2,
+    1.3
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.15,
+    1.25
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 18,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.15,
+    1.25
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 19,
+   "focus": [
+    0.27,
+    0.25
+   ],
+   "zoom": [
+    1.3,
+    1.4
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.15,
+    1.0
+   ]
+  }
+ ]
+}

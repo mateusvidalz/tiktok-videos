@@ -1,0 +1,334 @@
+{
+ "id": "2026-12-27-m1",
+ "tema": "Como Eratóstenes mediu a Terra com uma sombra",
+ "legenda": "Mediu a Terra assim?",
+ "capa_titulo": "A sombra que mediu o mundo",
+ "creditos": "Imagens em domínio público: NASA Image Library e Wikimedia Commons (inclui acervo do Museo Egizio de Turim, CC0)",
+ "musica": "../musica/gymnopedie1.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Há mais de dois mil anos, um homem mediu a Terra usando uma sombra.",
+   "tela": "Há mais de 2 mil anos, um homem mediu a Terra usando uma sombra.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele se chamava Eratóstenes e cuidava da Biblioteca de Alexandria."
+  },
+  {
+   "fala": "E chegou muito perto do valor real. Quão perto?"
+  },
+  {
+   "fala": "Tudo começou com um poço em Siena, a atual Assuã."
+  },
+  {
+   "fala": "No dia mais longo do ano, o sol do meio-dia iluminava o fundo dele."
+  },
+  {
+   "fala": "Ali, o sol estava bem em cima da cabeça."
+  },
+  {
+   "fala": "No mesmo dia, em Alexandria, uma vara no chão ainda fazia sombra."
+  },
+  {
+   "fala": "Eratóstenes mediu a sombra: sete graus e um quinto.",
+   "tela": "Eratóstenes mediu a sombra: 7,2 graus."
+  },
+  {
+   "fala": "Isso é um cinquenta avos de um círculo inteiro.",
+   "tela": "Isso é 1/50 de um círculo inteiro."
+  },
+  {
+   "fala": "A diferença só existe porque a Terra é curva."
+  },
+  {
+   "fala": "Então a distância entre as cidades é um cinquenta avos da volta ao mundo.",
+   "tela": "Então a distância entre as cidades é 1/50 da volta ao mundo."
+  },
+  {
+   "fala": "Essa distância foi medida em passos: cinco mil estádios.",
+   "tela": "Essa distância foi medida em passos: 5.000 estádios."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "A palavra geografia é atribuída a ele."
+  },
+  {
+   "fala": "E criou um jeito de achar números primos ensinado até hoje: o crivo de Eratóstenes."
+  },
+  {
+   "fala": "Cinco mil vezes cinquenta dá duzentos e cinquenta mil estádios.",
+   "tela": "5.000 x 50 = 250.000 estádios."
+  },
+  {
+   "fala": "Em medidas de hoje, perto de quarenta mil quilômetros.",
+   "tela": "Em medidas de hoje, perto de 40.000 km."
+  },
+  {
+   "fala": "A volta real da Terra tem quarenta mil e setenta e cinco.",
+   "tela": "A volta real da Terra tem 40.075 km."
+  },
+  {
+   "fala": "Sem satélite, sem avião: só uma vara e um poço."
+  },
+  {
+   "fala": "Repara na próxima sombra: ela já mediu o mundo."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 6,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.2
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 14,
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "zoom": [
+    1.15,
+    1.25
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.2
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.2,
+    1.0
+   ]
+  }
+ ]
+}

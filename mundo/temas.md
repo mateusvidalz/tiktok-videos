@@ -40,8 +40,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 34 | A Batalha das Termópilas e os 300 de Esparta | guerras da antiguidade | POSTADO 2026-12-25 |
 | 35 | O evento de Tunguska (1908) | ciência | POSTADO 2026-12-26 |
 | 36 | A origem da palavra "quarentena" (quaranta giorni) | palavras | POSTADO 2026-12-26 |
-| 37 | Como Eratóstenes mediu a Terra com uma sombra | física, matemática | PENDENTE |
-| 38 | O Titanic e o iceberg: o que realmente aconteceu | história | PENDENTE |
+| 37 | Como Eratóstenes mediu a Terra com uma sombra | física, matemática | POSTADO 2026-12-27 |
+| 38 | O Titanic e o iceberg: o que realmente aconteceu | história | POSTADO 2026-12-27 |
 | 39 | A Rota da Seda ligava a China a Roma | história | PENDENTE |
 | 40 | Abelhas dançam para mostrar onde estão as flores | animais | PENDENTE |
 | 41 | O ornitorrinco foi tratado como fraude pelos cientistas europeus (1799) | animais | PENDENTE |
