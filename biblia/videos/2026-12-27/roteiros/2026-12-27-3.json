@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-27-3",
+ "dur": 40,
+ "molde": "B",
+ "legenda": "A escada até o céu",
+ "hook": "a escada que\nchegava ao céu",
+ "capa_titulo": "A escada que chegava ao céu",
+ "personagem": "Jacob, a young man with dark curly hair and short beard, brown travel tunic, striped ochre cloak; angels as tall luminous figures in white robes with soft feathered wings",
+ "end_ref": "Gênesis 28:10-19",
+ "frases": [
+  {
+   "fala": "Não acredito que isso está na Bíblia: uma escada que chegava ao céu.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Um homem dormia sozinho, com a cabeça sobre uma pedra."
+  },
+  {
+   "fala": "Era Jacó, fugindo de casa."
+  },
+  {
+   "fala": "Ele sonhou com uma escada da terra até o céu."
+  },
+  {
+   "fala": "E anjos de Deus subiam e desciam por ela."
+  },
+  {
+   "fala": "No topo estava o próprio Senhor, falando com ele."
+  },
+  {
+   "fala": "Em Gênesis, capítulo vinte e oito, está escrito:",
+   "tela": "Em Gênesis, capítulo 28, está escrito:"
+  },
+  {
+   "fala": "Acordando, pois, Jacó do seu sono, disse: Na verdade o Senhor está neste lugar; e eu não o sabia.",
+   "tipo": "verso",
+   "verso": "Acordando, pois, Jacó do seu sono, disse: Na verdade o Senhor está neste lugar; e eu não o sabia.",
+   "ref": "Gênesis 28:16"
+  },
+  {
+   "fala": "E tem mais. Ele pôs a pedra de pé, derramou azeite nela e chamou o lugar de Betel."
+  }
+ ],
+ "cenas": [
+  "a giant glowing stairway rising from a rocky hill up through the starry night sky into bright clouds, luminous winged figures in white robes going up and down it, a young man asleep at its base",
+  "a young man with dark curly hair sleeping alone on rocky ground at night, his head resting on a stone, starry sky",
+  "the young man in striped ochre cloak walking alone on a desert road at sunset with a staff, looking back over his shoulder",
+  "the young man asleep on the stone, a soft golden glow appearing in the night sky above him",
+  "a long luminous stairway reaching from the earth up to the open heavens, starry night, clouds parting",
+  "winged angels in white robes ascending and descending the glowing stairway, close view",
+  "brilliant golden light pouring down from the top of the stairway onto the sleeping young man",
+  "the young man at dawn pouring oil from a small jar on a standing stone pillar, hills and soft morning light"
+ ],
+ "capa_cena": 0
+}

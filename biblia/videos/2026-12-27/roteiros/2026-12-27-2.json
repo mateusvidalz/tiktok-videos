@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-27-2",
+ "dur": 40,
+ "molde": "A",
+ "legenda": "Dormiu no meio da tempestade",
+ "hook": "o homem que\ndormia na\ntempestade",
+ "capa_titulo": "O homem que dormia na tempestade",
+ "personagem": "Jesus, a man with shoulder-length brown hair and beard in a cream robe and soft blue mantle; his disciples, bearded fishermen in brown and ochre tunics",
+ "end_ref": "Marcos 4:37-41",
+ "frases": [
+  {
+   "fala": "Na Bíblia existe um homem que dormia no meio da tempestade.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "As ondas entravam no barco, que já se enchia."
+  },
+  {
+   "fala": "Os amigos gritavam com medo de morrer."
+  },
+  {
+   "fala": "Ele era Jesus, e dormia sobre uma almofada."
+  },
+  {
+   "fala": "Em Marcos, capítulo quatro, está escrito:",
+   "tela": "Em Marcos, capítulo 4, está escrito:"
+  },
+  {
+   "fala": "E ele, despertando, repreendeu o vento, e disse ao mar: Cala-te, aquieta-te. E o vento se aquietou, e houve grande bonança.",
+   "tipo": "verso",
+   "verso": "E ele, despertando, repreendeu o vento, e disse ao mar: Cala-te, aquieta-te. E o vento se aquietou, e houve grande bonança.",
+   "ref": "Marcos 4:39"
+  },
+  {
+   "fala": "O vento parou na hora. O mar ficou liso."
+  },
+  {
+   "fala": "E o mais estranho: foi depois da calma que eles sentiram grande temor."
+  },
+  {
+   "fala": "E perguntavam: quem é este, que até o vento e o mar lhe obedecem?"
+  },
+  {
+   "fala": "Comenta se você já sabia disso.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "a man in a cream robe and blue mantle peacefully asleep on a cushion at the stern of a small wooden fishing boat while huge storm waves rise around it",
+  "a small wooden fishing boat tossed by huge dark waves on a lake at night, strong wind and rain",
+  "water pouring over the side of the wooden boat, bearded fishermen bailing water, storm",
+  "frightened bearded fishermen in brown tunics holding the mast and shouting in the wind",
+  "close view of the man in cream robe sleeping calmly on a cushion at the stern, rain falling around him",
+  "the man in cream robe and blue mantle standing in the boat with one arm raised toward the stormy sea",
+  "the lake suddenly calm and smooth as glass, clouds opening with golden light, the boat resting still",
+  "the fishermen sitting in the calm boat looking at the man in cream robe in awe, sunset reflections on still water"
+ ],
+ "capa_cena": 0
+}

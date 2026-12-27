@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-27-1",
+ "dur": 40,
+ "molde": "C",
+ "legenda": "Só um voltou",
+ "hook": "dez curados.\nsó um voltou.",
+ "capa_titulo": "Dez foram curados, só um voltou",
+ "personagem": "a Samaritan man with thin brown beard, ragged grey linen robe and hood, cloth-wrapped hands; Jesus with shoulder-length brown hair and beard in a cream robe and soft blue mantle",
+ "end_ref": "Lucas 17:12-19",
+ "frases": [
+  {
+   "fala": "Por que ninguém me contou que só um em dez voltou?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Dez homens viviam isolados, longe de todos.",
+   "tela": "10 homens viviam isolados, longe de todos."
+  },
+  {
+   "fala": "Eles tinham lepra e não podiam chegar perto de ninguém."
+  },
+  {
+   "fala": "Um dia, gritaram de longe para Jesus, pedindo misericórdia."
+  },
+  {
+   "fala": "Em Lucas, capítulo dezessete, está escrito:",
+   "tela": "Em Lucas, capítulo 17, está escrito:"
+  },
+  {
+   "fala": "E ele, vendo-os, disse-lhes: Ide, e mostrai-vos aos sacerdotes. E aconteceu que, indo eles, ficaram limpos.",
+   "tipo": "verso",
+   "verso": "E ele, vendo-os, disse-lhes: Ide, e mostrai-vos aos sacerdotes. E aconteceu que, indo eles, ficaram limpos.",
+   "ref": "Lucas 17:14"
+  },
+  {
+   "fala": "Todos os dez ficaram curados no caminho.",
+   "tela": "Todos os 10 ficaram curados no caminho."
+  },
+  {
+   "fala": "Mas só um voltou, caiu aos pés de Jesus e agradeceu.",
+   "tela": "Mas só 1 voltou, caiu aos pés de Jesus e agradeceu.",
+   "destaque": "1 de 10"
+  },
+  {
+   "fala": "E Jesus perguntou: E onde estão os nove?"
+  },
+  {
+   "fala": "E tem mais. O único que voltou era samaritano, um estrangeiro."
+  }
+ ],
+ "cenas": [
+  "on a dusty hill road, one man in a grey hooded robe turning back and walking alone toward the viewer while nine other men in grey robes walk away small in the distance",
+  "ten men in grey hooded robes with cloth-wrapped hands standing far apart among rocks outside a small stone village",
+  "the ten men raising their arms and calling out from far away toward Jesus in a cream robe and blue mantle walking on a road",
+  "Jesus in a cream robe and blue mantle pointing down the road toward a distant town, the ten men listening at a distance",
+  "the ten men walking on a road and looking in wonder at their healed clean hands, warm golden light",
+  "one man in a grey robe running back up the road alone, robe flowing, joyful, the others tiny in the distance going the other way",
+  "the man kneeling with his face to the ground at the feet of Jesus, giving thanks, warm sunset light",
+  "Jesus gently helping the kneeling man stand up, empty road behind them, soft evening light"
+ ],
+ "capa_cena": 6
+}
