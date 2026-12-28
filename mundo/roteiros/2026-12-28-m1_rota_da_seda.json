@@ -1,0 +1,333 @@
+{
+ "id": "2026-12-28-m1",
+ "tema": "A Rota da Seda ligava a China a Roma",
+ "legenda": "Seda valia ouro",
+ "capa_titulo": "O segredo da Rota da Seda",
+ "creditos": "Imagens em domínio público: Wikimedia Commons, The Met, NASA e Europeana",
+ "musica": "../musica/nocturne_emenor.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "A Rota da Seda nunca teve esse nome enquanto existiu.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ela ligou a China a Roma por mais de mil e quinhentos anos.",
+   "tela": "Ela ligou a China a Roma por mais de 1.500 anos."
+  },
+  {
+   "fala": "E os romanos nem sabiam de onde vinha a seda. O que imaginavam?"
+  },
+  {
+   "fala": "Tudo começa por volta de cento e trinta antes de Cristo, na China da dinastia Han.",
+   "tela": "Tudo começa por volta de 130 a.C., na China da dinastia Han."
+  },
+  {
+   "fala": "Um enviado do imperador abriu caminho para o Ocidente."
+  },
+  {
+   "fala": "Nasceu uma teia de trilhas por desertos e montanhas."
+  },
+  {
+   "fala": "Não era uma estrada só. Eram muitas rotas."
+  },
+  {
+   "fala": "E quase ninguém fazia o caminho inteiro."
+  },
+  {
+   "fala": "As mercadorias passavam de mão em mão, de caravana em caravana."
+  },
+  {
+   "fala": "Em Roma, a seda valia o seu peso em ouro."
+  },
+  {
+   "fala": "Os mais conservadores diziam que o tecido era imoral."
+  },
+  {
+   "fala": "Passavam também especiarias, ideias e religiões."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "A China guardava o segredo da seda."
+  },
+  {
+   "fala": "Até que o imperador Justiniano mandou dois homens disfarçados de monges até o Oriente."
+  },
+  {
+   "fala": "Eles contrabandearam bichos-da-seda para o Ocidente."
+  },
+  {
+   "fala": "E o nome Rota da Seda só surgiu em mil oitocentos e setenta e sete, com um geógrafo alemão.",
+   "tela": "E o nome Rota da Seda só surgiu em 1877, com um geógrafo alemão."
+  },
+  {
+   "fala": "Mais de quatrocentos anos depois de as rotas fecharem.",
+   "tela": "Mais de 400 anos depois de as rotas fecharem."
+  },
+  {
+   "fala": "E os romanos? Achavam que a seda era colhida das árvores."
+  },
+  {
+   "fala": "Ela vinha do casulo de uma lagarta."
+  },
+  {
+   "fala": "Roma pagava ouro por um casulo."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "18.jpg",
+   "frase": 0,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 6,
+   "focus": [
+    0.75,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.15,
+    1.25
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  }
+ ]
+}

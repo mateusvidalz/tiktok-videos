@@ -42,8 +42,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 36 | A origem da palavra "quarentena" (quaranta giorni) | palavras | POSTADO 2026-12-26 |
 | 37 | Como Eratóstenes mediu a Terra com uma sombra | física, matemática | POSTADO 2026-12-27 |
 | 38 | O Titanic e o iceberg: o que realmente aconteceu | história | POSTADO 2026-12-27 |
-| 39 | A Rota da Seda ligava a China a Roma | história | PENDENTE |
-| 40 | Abelhas dançam para mostrar onde estão as flores | animais | PENDENTE |
+| 39 | A Rota da Seda ligava a China a Roma | história | POSTADO 2026-12-28 |
+| 40 | Abelhas dançam para mostrar onde estão as flores | animais | POSTADO 2026-12-28 |
 | 41 | O ornitorrinco foi tratado como fraude pelos cientistas europeus (1799) | animais | PENDENTE |
 | 42 | A Grande Onda de Kanagawa e as xilogravuras japonesas | objetos, arte | PENDENTE |
 | 43 | O Canal do Panamá só saiu depois que venceram o mosquito | ciência, história | PENDENTE |

@@ -1,0 +1,344 @@
+{
+ "id": "2026-12-28-m2",
+ "tema": "Abelhas dançam para mostrar onde estão as flores",
+ "legenda": "A dança das abelhas",
+ "capa_titulo": "O mapa secreto das abelhas",
+ "creditos": "Imagens em domínio público: Wikimedia Commons, NASA, The Met e Smithsonian Open Access",
+ "musica": "../musica/nocturne_sol_maior.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "As abelhas dão o endereço das flores dançando.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "A abelha que acha comida volta para a colmeia e dança."
+  },
+  {
+   "fala": "Mas como uma dança mostra uma flor a quilômetros dali?"
+  },
+  {
+   "fala": "Quem decifrou foi o austríaco Karl von Frisch."
+  },
+  {
+   "fala": "Ele passou décadas observando colmeias."
+  },
+  {
+   "fala": "No meio da dança, a abelha anda em linha reta, sacudindo o corpo."
+  },
+  {
+   "fala": "A direção dessa reta é o caminho."
+  },
+  {
+   "fala": "Reta para cima quer dizer: voem na direção do sol."
+  },
+  {
+   "fala": "Sessenta graus à esquerda? A comida está sessenta graus à esquerda do sol.",
+   "tela": "60 graus à esquerda? A comida está 60 graus à esquerda do sol."
+  },
+  {
+   "fala": "E a distância está no tempo da sacudida."
+  },
+  {
+   "fala": "Quanto mais longe a comida, mais longa a reta."
+  },
+  {
+   "fala": "Dois segundos e meio de sacudida apontam flores a uns dois quilômetros e meio.",
+   "tela": "2,5 segundos de sacudida apontam flores a uns 2,5 km."
+  },
+  {
+   "fala": "Com comida pertinho, a dança vira um círculo."
+  },
+  {
+   "fala": "Em mil novecentos e setenta e três, essa descoberta deu a von Frisch o Prêmio Nobel.",
+   "tela": "Em 1973, essa descoberta deu a von Frisch o Prêmio Nobel."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "O sol anda no céu, e as abelhas sabem disso."
+  },
+  {
+   "fala": "Quem dança por muito tempo vai corrigindo o ângulo conforme o sol se move."
+  },
+  {
+   "fala": "E tudo isso no escuro da colmeia, usando a gravidade como referência."
+  },
+  {
+   "fala": "Então, como a dança mostra a flor?"
+  },
+  {
+   "fala": "O sol vira a bússola, e o tempo vira a distância."
+  },
+  {
+   "fala": "Um mapa inteiro, sem uma palavra."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 3,
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 12,
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 13,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 15,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 16,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 20,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}
