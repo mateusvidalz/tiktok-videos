@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-28-3",
+ "dur": 40,
+ "molde": "C",
+ "legenda": "A voz que chamava à noite",
+ "hook": "a voz que\nchamava à noite",
+ "capa_titulo": "A voz que chamava à noite",
+ "capa_cena": 0,
+ "end_ref": "1 Samuel 3:1-10",
+ "personagem": "Samuel, a young boy of about twelve with short dark curly hair and a simple cream linen tunic; Eli, a very old priest with a long white beard and dark blue robes",
+ "frases": [
+  {
+   "fala": "Por que ninguém me contou que um menino ouviu uma voz chamando à noite?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele dormia no templo, perto da lâmpada de Deus."
+  },
+  {
+   "fala": "Alguém chamou o nome dele."
+  },
+  {
+   "fala": "O menino era Samuel, e a história está em primeiro Samuel.",
+   "tela": "O menino era Samuel, e a história está em 1 Samuel."
+  },
+  {
+   "fala": "Ele correu até o velho sacerdote. Mas não tinha sido ele."
+  },
+  {
+   "fala": "Isso aconteceu três vezes.",
+   "tela": "Isso aconteceu 3 vezes.",
+   "destaque": "3 vezes"
+  },
+  {
+   "fala": "Então o sacerdote entendeu quem estava chamando."
+  },
+  {
+   "fala": "Em primeiro Samuel, capítulo três, está escrito:",
+   "tela": "Em 1 Samuel, capítulo 3, está escrito:"
+  },
+  {
+   "fala": "Então veio o Senhor, e pôs-se ali, e chamou como das outras vezes: Samuel, Samuel. E disse Samuel: Fala, porque o teu servo ouve.",
+   "tipo": "verso",
+   "verso": "Então veio o Senhor, e pôs-se ali, e chamou como das outras vezes: Samuel, Samuel. E disse Samuel: Fala, porque o teu servo ouve.",
+   "ref": "1 Samuel 3:10"
+  },
+  {
+   "fala": "Comenta se você já sabia disso.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "the boy Samuel sitting up on a simple sleeping mat in a dark ancient temple room at night, a small oil lamp glowing, a soft beam of golden light falling from above, the boy looking up and listening in wonder, large in the frame",
+  "the boy Samuel lying down to sleep on a mat inside an ancient tent temple at night, a golden lampstand glowing nearby",
+  "the boy Samuel opening his eyes in the dark, startled, turning his head toward a soft glow",
+  "portrait of the boy Samuel in his cream tunic standing in a temple doorway at night holding a small clay oil lamp",
+  "the boy Samuel running barefoot through a dark stone corridor toward the old priest's room",
+  "the old priest Eli lying on his bed, gently shaking his head and pointing back, the boy standing beside him",
+  "the old priest Eli sitting up thoughtfully with his hand on the boy's shoulder, warm lamp light",
+  "the boy Samuel kneeling on his mat with open hands, a gentle radiant golden light filling the room, peaceful face"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-28-2",
+ "dur": 40,
+ "molde": "B",
+ "legenda": "O galo da hora exata",
+ "hook": "o galo que cantou\nna hora certa",
+ "capa_titulo": "O galo que cantou na hora certa",
+ "capa_cena": 0,
+ "end_ref": "Lucas 22:54-62",
+ "personagem": "Peter, a sturdy fisherman in his forties with curly dark hair and a short dark beard, brown tunic and a dusty blue mantle",
+ "frases": [
+  {
+   "fala": "Não acredito que isso está na Bíblia: um galo cantou na hora exata.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Um homem jurou que seria fiel até a morte."
+  },
+  {
+   "fala": "Mas ouviu: antes do galo cantar, você vai me negar três vezes.",
+   "tela": "Mas ouviu: antes do galo cantar, você vai me negar 3 vezes."
+  },
+  {
+   "fala": "Esse homem era Pedro, e a história está em Lucas."
+  },
+  {
+   "fala": "Perto de uma fogueira, três pessoas disseram que ele andava com Jesus.",
+   "tela": "Perto de uma fogueira, 3 pessoas disseram que ele andava com Jesus."
+  },
+  {
+   "fala": "E as três vezes ele negou.",
+   "tela": "E as 3 vezes ele negou.",
+   "destaque": "3 vezes"
+  },
+  {
+   "fala": "Está em Lucas vinte e dois:",
+   "tela": "Está em Lucas 22:"
+  },
+  {
+   "fala": "E Pedro disse: Homem, não sei o que dizes. E logo, estando ele ainda a falar, cantou o galo.",
+   "tipo": "verso",
+   "verso": "E Pedro disse: Homem, não sei o que dizes. E logo, estando ele ainda a falar, cantou o galo.",
+   "ref": "Lucas 22:60"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Quando o galo cantou, Jesus se virou e olhou para Pedro."
+  }
+ ],
+ "cenas": [
+  "a rooster crowing on top of a stone courtyard wall at dawn, a bearded man in a dusty blue mantle standing by a small fire below turning to look up at it, the rooster large in the frame",
+  "Peter placing his hand on his chest making a solemn promise at an evening supper table lit by oil lamps",
+  "Peter listening in shock to a gentle teacher in a cream robe seen from behind, warm oil lamp light",
+  "Peter walking alone at night, following from a distance a group carrying torches toward a large stone house",
+  "Peter sitting by a fire in a stone courtyard at night among servants, a servant girl pointing at him",
+  "Peter shaking his head and raising his hands in denial, two men looking at him suspiciously by the fire",
+  "a rooster crowing on a courtyard wall in the first pale light of morning, Peter frozen by the fire below",
+  "Peter looking across the courtyard at dawn toward a robed teacher seen from behind who turns toward him, deep sorrow on Peter's face"
+ ]
+}

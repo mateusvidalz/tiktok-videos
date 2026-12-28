@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-28-1",
+ "dur": 40,
+ "molde": "A",
+ "legenda": "O cego que não calou",
+ "hook": "o cego que\nnão quis calar",
+ "capa_titulo": "O cego que não quis calar",
+ "capa_cena": 0,
+ "end_ref": "Marcos 10:46-52",
+ "personagem": "Bartimaeus, a thin middle-aged blind beggar with a short dark beard, eyes closed, worn brown tunic and a faded ochre cloak",
+ "frases": [
+  {
+   "fala": "Na Bíblia existe um cego que gritou mais alto quando mandaram calar.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele vivia sentado na beira de uma estrada, pedindo esmola."
+  },
+  {
+   "fala": "Um dia, ouviu que Jesus de Nazaré estava passando."
+  },
+  {
+   "fala": "O nome dele era Bartimeu, e a história está no livro de Marcos."
+  },
+  {
+   "fala": "E ele começou a gritar sem parar."
+  },
+  {
+   "fala": "Muitos mandaram ele ficar quieto. Mas ele gritou ainda mais."
+  },
+  {
+   "fala": "Em Marcos, capítulo dez, está escrito:",
+   "tela": "Em Marcos, capítulo 10, está escrito:"
+  },
+  {
+   "fala": "E Jesus lhe disse: Vai, a tua fé te salvou. E logo viu, e seguiu a Jesus pelo caminho.",
+   "tipo": "verso",
+   "verso": "E Jesus lhe disse: Vai, a tua fé te salvou. E logo viu, e seguiu a Jesus pelo caminho.",
+   "ref": "Marcos 10:52"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Antes mesmo de enxergar, ele jogou fora a própria capa e foi até Jesus."
+  }
+ ],
+ "cenas": [
+  "Bartimaeus, a blind beggar sitting by a dusty roadside, shouting with both hands raised while several people around him gesture for him to be silent, the beggar large in the frame",
+  "Bartimaeus sitting alone at the side of a dusty road outside an ancient stone city gate, holding out an empty clay bowl",
+  "a large crowd of travelers in robes walking on a dusty road out of an ancient city with palm trees, warm golden dust in the air, the blind beggar listening at the roadside",
+  "close portrait of Bartimaeus turning his head toward the sound of the crowd, eyes closed, hopeful expression",
+  "Bartimaeus shouting loudly with his hands cupped around his mouth at the roadside",
+  "several men in robes scolding the blind beggar and waving at him to be quiet, the beggar still calling out with determination",
+  "Bartimaeus with his eyes wide open, seeing for the first time, joyful face, walking on the road behind a group of travelers in soft golden light",
+  "Bartimaeus throwing off his ochre cloak as he jumps up from the ground, the cloak flying in the air, dusty road"
+ ]
+}
