@@ -44,8 +44,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 38 | O Titanic e o iceberg: o que realmente aconteceu | história | POSTADO 2026-12-27 |
 | 39 | A Rota da Seda ligava a China a Roma | história | POSTADO 2026-12-28 |
 | 40 | Abelhas dançam para mostrar onde estão as flores | animais | POSTADO 2026-12-28 |
-| 41 | O ornitorrinco foi tratado como fraude pelos cientistas europeus (1799) | animais | PENDENTE |
-| 42 | A Grande Onda de Kanagawa e as xilogravuras japonesas | objetos, arte | PENDENTE |
+| 41 | O ornitorrinco foi tratado como fraude pelos cientistas europeus (1799) | animais | POSTADO 2026-12-29 |
+| 42 | A Grande Onda de Kanagawa e as xilogravuras japonesas | objetos, arte | POSTADO 2026-12-29 |
 | 43 | O Canal do Panamá só saiu depois que venceram o mosquito | ciência, história | PENDENTE |
 | 44 | Halley previu a volta do cometa e acertou depois de morto (1758) | ciência | PENDENTE |
 | 45 | A origem da palavra "vacina" (vaca, Edward Jenner) | palavras, ciência | PENDENTE |

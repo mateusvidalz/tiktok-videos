@@ -1,0 +1,328 @@
+{
+ "id": "2026-12-29-m2",
+ "tema": "O ornitorrinco foi tratado como fraude pelos cientistas europeus (1799)",
+ "legenda": "Acharam que era fraude",
+ "capa_titulo": "O bicho que parecia fraude",
+ "creditos": "Imagens em domínio público: Europeana, Internet Archive, The Met, Rijksmuseum e NASA",
+ "musica": "../musica/gymnopedie1.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "Quando os cientistas europeus viram um ornitorrinco, acharam que era fraude.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Em mil setecentos e noventa e nove, uma pele do bicho chegou à Inglaterra, vinda da Austrália.",
+   "tela": "Em 1799, uma pele do bicho chegou à Inglaterra, vinda da Austrália."
+  },
+  {
+   "fala": "Bico de pato, corpo peludo, rabo de castor. Como isso podia ser real?"
+  },
+  {
+   "fala": "O naturalista George Shaw, do Museu Britânico, foi examinar a pele."
+  },
+  {
+   "fala": "Ele desconfiou de uma montagem: um bico de pato costurado em outro animal."
+  },
+  {
+   "fala": "Então cortou a pele, procurando os pontos da costura."
+  },
+  {
+   "fala": "Não achou nenhum."
+  },
+  {
+   "fala": "Mesmo assim, admitiu que era difícil acreditar."
+  },
+  {
+   "fala": "Ele batizou o animal de Platypus, que quer dizer pé chato."
+  },
+  {
+   "fala": "Depois, o nome científico virou Ornithorhynchus, focinho de pássaro."
+  },
+  {
+   "fala": "E as surpresas não pararam."
+  },
+  {
+   "fala": "Em mil oitocentos e oitenta e quatro, um cientista confirmou que ele bota ovos.",
+   "tela": "Em 1884, um cientista confirmou que ele bota ovos."
+  },
+  {
+   "fala": "Um mamífero que bota ovo e ainda amamenta os filhotes."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "O macho tem um esporão com veneno nas patas de trás."
+  },
+  {
+   "fala": "Quando mergulha, ele fecha os olhos, as orelhas e as narinas."
+  },
+  {
+   "fala": "Para caçar no escuro, o bico sente os sinais elétricos das presas."
+  },
+  {
+   "fala": "Então, como um bicho assim podia ser real?"
+  },
+  {
+   "fala": "Simples: não era montagem. A ciência é que ainda não estava pronta para ele."
+  },
+  {
+   "fala": "E até hoje ele parece feito com peças de outros bichos."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.0
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.1
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.0
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 14,
+   "focus": [
+    0.75,
+    0.85
+   ],
+   "zoom": [
+    1.1,
+    1.3
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 15,
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 16,
+   "focus": [
+    0.8,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.3
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  }
+ ]
+}

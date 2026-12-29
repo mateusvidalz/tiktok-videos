@@ -1,0 +1,332 @@
+{
+ "id": "2026-12-29-m1",
+ "tema": "A Grande Onda de Kanagawa e as xilogravuras japonesas",
+ "legenda": "Você viu o detalhe?",
+ "capa_titulo": "O segredo da Grande Onda",
+ "creditos": "Imagens em domínio público: Wikimedia Commons, The Met, Library of Congress e NASA",
+ "musica": "../musica/hebrides.mp3",
+ "musica_inicio": 0,
+ "frases": [
+  {
+   "fala": "A onda mais famosa do mundo foi desenhada por um homem de setenta anos.",
+   "tela": "A onda mais famosa do mundo foi desenhada por um homem de 70 anos.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "É A Grande Onda de Kanagawa, do japonês Hokusai."
+  },
+  {
+   "fala": "Mas ela esconde um detalhe que quase ninguém percebe. Qual será?"
+  },
+  {
+   "fala": "A obra nasceu por volta de mil oitocentos e trinta, no Japão.",
+   "tela": "A obra nasceu por volta de 1830, no Japão."
+  },
+  {
+   "fala": "E não é uma pintura. É uma xilogravura."
+  },
+  {
+   "fala": "O desenho era entalhado em blocos de madeira, um para cada cor."
+  },
+  {
+   "fala": "Cada folha de papel era pressionada sobre os blocos."
+  },
+  {
+   "fala": "Assim, a mesma imagem podia ser impressa milhares de vezes."
+  },
+  {
+   "fala": "E aquele azul intenso era novidade."
+  },
+  {
+   "fala": "Era o azul da Prússia, um pigmento estrangeiro recém-chegado."
+  },
+  {
+   "fala": "A gravura fazia parte de uma série chamada Trinta e Seis Vistas do Monte Fuji.",
+   "tela": "A gravura fazia parte de uma série chamada 36 Vistas do Monte Fuji."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Hokusai usou mais de trinta nomes artísticos ao longo da vida.",
+   "tela": "Hokusai usou mais de 30 nomes artísticos ao longo da vida."
+  },
+  {
+   "fala": "E mudou de casa mais de noventa vezes.",
+   "tela": "E mudou de casa mais de 90 vezes."
+  },
+  {
+   "fala": "No fim da vida, pediu só mais cinco anos para virar um pintor de verdade.",
+   "tela": "No fim da vida, pediu só mais 5 anos para virar um pintor de verdade."
+  },
+  {
+   "fala": "E o detalhe escondido? Olhe no fundo, embaixo da onda."
+  },
+  {
+   "fala": "Aquele triângulo pequenininho é o Monte Fuji."
+  },
+  {
+   "fala": "E repare nos barcos: tem gente remando dentro da onda."
+  },
+  {
+   "fala": "A onda rouba a cena. Mas a estrela da gravura é a montanha."
+  },
+  {
+   "fala": "Agora você nunca mais vai olhar essa onda do mesmo jeito."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.63,
+    0.7
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 10,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 15,
+   "focus": [
+    0.63,
+    0.72
+   ],
+   "zoom": [
+    1.0,
+    1.3
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 17,
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 18,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}
