@@ -1,0 +1,102 @@
+[
+{
+"id": "149",
+"date": "2026-12-28",
+"dia": "seg",
+"time": "07:40",
+"time_final": "08:10",
+"mode": "prensa",
+"shapes": "triangulo",
+"title": "QUEM AGUENTA|O APERTO?",
+"caption": "Quem aguenta o aperto?",
+"seed": 381947,
+"winner": "OURO · 87 peças",
+"metricool": 489556113
+},
+{
+"id": "150",
+"date": "2026-12-28",
+"dia": "seg",
+"time": "12:20",
+"time_final": "12:20",
+"mode": "rei",
+"shapes": "pauzinho",
+"title": "QUEM SEGURA|O TOPO?",
+"caption": "Quem segura o topo?",
+"seed": 726051,
+"winner": "ROSA · 12 peças em cima",
+"metricool": 489556142
+},
+{
+"id": "151",
+"date": "2026-12-28",
+"dia": "seg",
+"time": "18:40",
+"time_final": "18:40",
+"mode": "duelo",
+"shapes": "times",
+"title": "DUELO|DE SEGUNDA",
+"caption": "Qual time começa vencendo?",
+"seed": 149382,
+"winner": "TRIÂNGULO · último de pé",
+"metricool": 489556172
+},
+{
+"id": "152",
+"date": "2026-12-28",
+"dia": "seg",
+"time": "21:20",
+"time_final": "20:50",
+"mode": "fuga",
+"shapes": "quadrado",
+"title": "QUEM ESCAPA|DA ARENA?",
+"caption": "Quem escapa da arena?",
+"seed": 905613,
+"winner": "LIMA · 142 fugas",
+"metricool": 489556218
+},
+{
+"id": "153",
+"date": "2026-12-29",
+"dia": "ter",
+"time": "07:40",
+"mode": "plinko",
+"shapes": "hexagono",
+"title": "ONDE ELE|VAI CAIR?",
+"caption": "Onde ele vai cair?",
+"seed": 527183
+},
+{
+"id": "154",
+"date": "2026-12-29",
+"dia": "ter",
+"time": "12:20",
+"mode": "duelo",
+"shapes": "times",
+"title": "DUELO|DE TERÇA",
+"caption": "Escolha seu time agora",
+"seed": 318460
+},
+{
+"id": "155",
+"date": "2026-12-29",
+"dia": "ter",
+"time": "18:40",
+"mode": "rei",
+"shapes": "quadrado",
+"title": "QUEM FICA|NO TOPO?",
+"caption": "Quem fica no topo?",
+"seed": 472918
+},
+{
+"id": "156",
+"date": "2026-12-29",
+"dia": "ter",
+"time": "21:20",
+"mode": "prensa",
+"shapes": "misto",
+"title": "QUEM SOBREVIVE|À PRENSA?",
+"caption": "Quem sobrevive à prensa?",
+"seed": 690317
+}
+]
