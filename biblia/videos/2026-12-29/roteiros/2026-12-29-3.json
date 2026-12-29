@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-29-3",
+ "dur": 40,
+ "molde": "A",
+ "legenda": "Os três visitantes do céu",
+ "hook": "os três visitantes\nque vieram do céu",
+ "capa_titulo": "Os três visitantes do céu",
+ "capa_cena": 0,
+ "end_ref": "Gênesis 18:1-14",
+ "personagem": "Abraham, an old man with a long white beard, brown and cream striped robe, ochre head cloth",
+ "frases": [
+  {
+   "fala": "Na Bíblia existe um homem que serviu comida para três visitantes do céu.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Era o calor do dia, na porta da tenda."
+  },
+  {
+   "fala": "E três homens surgiram de pé ali perto."
+  },
+  {
+   "fala": "Era Abraão, no livro de Gênesis."
+  },
+  {
+   "fala": "Ele correu, se curvou e serviu pão, leite e carne."
+  },
+  {
+   "fala": "E eles comeram."
+  },
+  {
+   "fala": "Então um deles disse que Sara, idosa, teria um filho."
+  },
+  {
+   "fala": "Em Gênesis, capítulo dezoito, está escrito:",
+   "tela": "Em Gênesis, capítulo 18, está escrito:"
+  },
+  {
+   "fala": "Haveria coisa alguma difícil ao Senhor? Ao tempo determinado tornarei a ti por este tempo da vida, e Sara terá um filho.",
+   "tipo": "verso",
+   "verso": "Haveria coisa alguma difícil ao Senhor? Ao tempo determinado tornarei a ti por este tempo da vida, e Sara terá um filho.",
+   "ref": "Gênesis 18:14"
+  },
+  {
+   "fala": "E tem mais. Dois eram anjos. E o terceiro era o próprio Senhor."
+  }
+ ],
+ "cenas": [
+  "three mysterious tall visitors in plain white robes standing under a great oak tree near a desert tent, soft golden glow around them, faces calm and partly shaded, the old man Abraham bowing to the ground before them, all large in the frame",
+  "Abraham sitting at the entrance of his goat-hair tent in the midday heat, oak trees of Mamre behind",
+  "Abraham raising his eyes and seeing three tall figures in white robes standing nearby in the desert heat haze",
+  "Abraham bowing with his face to the ground before the three visitors, large in the frame",
+  "Abraham carrying bread, a jug of milk and a platter of meat toward the visitors under an oak tree",
+  "the three visitors in white robes seated eating under an oak tree while Abraham stands beside them serving",
+  "an elderly woman Sarah listening secretly behind the tent curtain, smiling in surprise",
+  "two of the visitors walking away toward distant hills at sunset while Abraham stands before the third visitor, who glows with a soft light"
+ ]
+}

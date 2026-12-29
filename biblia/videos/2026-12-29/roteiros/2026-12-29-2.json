@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-29-2",
+ "dur": 40,
+ "molde": "C",
+ "legenda": "Os dois que passaram direto",
+ "hook": "por que ninguém\nme contou isso?",
+ "capa_titulo": "Os dois que passaram direto",
+ "capa_cena": 0,
+ "end_ref": "Lucas 10:30-35",
+ "personagem": "the good Samaritan, a middle-aged traveler with a short brown beard, deep red head wrap, sand-colored robe and blue mantle, leading a grey donkey",
+ "frases": [
+  {
+   "fala": "Por que ninguém me contou que na Bíblia dois religiosos ignoraram um ferido?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Um homem descia de Jerusalém para Jericó."
+  },
+  {
+   "fala": "Ladrões o espancaram e o deixaram meio morto."
+  },
+  {
+   "fala": "É a parábola do bom samaritano, contada por Jesus em Lucas."
+  },
+  {
+   "fala": "Passou um sacerdote. Viu e foi embora."
+  },
+  {
+   "fala": "Um levita fez o mesmo."
+  },
+  {
+   "fala": "Em Lucas, capítulo dez, está escrito:",
+   "tela": "Em Lucas, capítulo 10, está escrito:"
+  },
+  {
+   "fala": "Mas um samaritano, que ia de viagem, chegou ao pé dele e, vendo-o, moveu-se de íntima compaixão;",
+   "tipo": "verso",
+   "verso": "Mas um samaritano, que ia de viagem, chegou ao pé dele e, vendo-o, moveu-se de íntima compaixão;",
+   "ref": "Lucas 10:33"
+  },
+  {
+   "fala": "Tratou as feridas com azeite e vinho e o levou a uma hospedaria."
+  },
+  {
+   "fala": "Pagou dois dinheiros e prometeu pagar o resto.",
+   "tela": "Pagou 2 dinheiros e prometeu pagar o resto."
+  },
+  {
+   "fala": "E tem mais. Judeus e samaritanos nem se falavam."
+  }
+ ],
+ "cenas": [
+  "a wounded man lying on the side of a rocky desert road while a priest in white linen robes and a levite in grey robes walk past on the far side, turning their faces away, all three large in the frame",
+  "a lone traveler walking down a rocky desert road between Jerusalem and Jericho, hills in the background",
+  "a man lying hurt and half-clothed on the side of a rocky road, torn cloth beside him, dusk light, no blood",
+  "a long winding desert road seen from above, rocky hills, a small figure lying at the roadside",
+  "a priest in white linen robes walking past on the far side of the road, turning his face away",
+  "the good Samaritan with his grey donkey stopping on the road, looking with compassion at the wounded man, large in the frame",
+  "the good Samaritan kneeling and bandaging the wounded man's arm, small clay jars of oil and wine beside him",
+  "the good Samaritan handing two silver coins to an innkeeper at the door of a stone inn, the grey donkey beside him"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-29-1",
+ "dur": 40,
+ "molde": "B",
+ "legenda": "O rapaz que invejou porcos",
+ "hook": "o rapaz que\ninvejou os porcos",
+ "capa_titulo": "O rapaz que invejou os porcos",
+ "capa_cena": 0,
+ "end_ref": "Lucas 15:11-24",
+ "personagem": "the prodigal son, a young man in his twenties with short dark curly hair and a thin beard, torn faded beige tunic, barefoot",
+ "frases": [
+  {
+   "fala": "Não acredito que isso está na Bíblia: um rapaz invejou a comida dos porcos.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Pediu ao pai sua parte da herança e foi para longe."
+  },
+  {
+   "fala": "Gastou tudo. Ficou sem nada."
+  },
+  {
+   "fala": "É a parábola do filho pródigo, contada por Jesus em Lucas."
+  },
+  {
+   "fala": "Com fome, foi cuidar de porcos."
+  },
+  {
+   "fala": "Decidiu voltar e pedir para ser só um empregado."
+  },
+  {
+   "fala": "Mas o pai o viu de longe, correu e o abraçou."
+  },
+  {
+   "fala": "Em Lucas, capítulo quinze, está escrito:",
+   "tela": "Em Lucas, capítulo 15, está escrito:"
+  },
+  {
+   "fala": "Porque este meu filho estava morto, e reviveu, tinha-se perdido, e foi achado. E começaram a alegrar-se.",
+   "tipo": "verso",
+   "verso": "Porque este meu filho estava morto, e reviveu, tinha-se perdido, e foi achado. E começaram a alegrar-se.",
+   "ref": "Lucas 15:24"
+  },
+  {
+   "fala": "E tem mais. Ganhou roupa nova, anel e festa."
+  },
+  {
+   "fala": "Comenta se você já sabia.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "the young man kneeling in a muddy pig pen, hungrily looking at the pods the pigs are eating, pigs around him, the young man large in the frame",
+  "the young man standing before his elderly father in a stone courtyard, the father handing him a leather pouch of coins",
+  "the young man walking away on a long road toward distant hills, carrying a bag, seen from behind, large in the frame",
+  "the young man sitting alone on a rock, empty coin pouch in his hands, torn clothes, sad expression",
+  "the young man feeding pigs in a field under a grey sky, thin and tired, large in the frame",
+  "the young man walking back home on a dusty road at sunrise, head down, barefoot",
+  "the elderly white-bearded father running with open arms to embrace his son on a road near a farmhouse, both large in the frame",
+  "a joyful feast in a courtyard, the father placing a ring on the son's finger and a new robe on his shoulders, lamps and bread on a table"
+ ]
+}
