@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-30-1",
+ "dur": 40,
+ "molde": "C",
+ "slug": "mao_do_rei_que_secou",
+ "hook": "por que ninguém\nme contou isso?",
+ "legenda": "A mão que secou",
+ "capa_titulo": "A mão do rei que secou",
+ "end_ref": "1 Reis 13:1-6",
+ "personagem": "King Jeroboam, a middle-aged man with a dark curly beard, purple and gold royal robe and a golden crown; the man of God, a thin man with a grey beard in a plain brown wool robe",
+ "frases": [
+  {
+   "fala": "Por que ninguém me contou que na Bíblia a mão de um rei secou?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele estava diante de um altar, cheio de poder."
+  },
+  {
+   "fala": "Um homem simples chegou e falou contra aquele altar."
+  },
+  {
+   "fala": "O rei, furioso, mandou prender o homem."
+  },
+  {
+   "fala": "Esse rei era Jeroboão."
+  },
+  {
+   "fala": "Em Primeiro Reis, capítulo treze, está escrito:"
+  },
+  {
+   "fala": "Mas a sua mão, que estendera contra ele, se secou, e não podia tornar a trazê-la a si.",
+   "tipo": "verso",
+   "verso": "Mas a sua mão, que estendera contra ele, se secou, e não podia tornar a trazê-la a si.",
+   "ref": "1 Reis 13:4"
+  },
+  {
+   "fala": "Na mesma hora, o altar se rachou e a cinza se derramou."
+  },
+  {
+   "fala": "Então o rei pediu ao homem de Deus que orasse por ele."
+  },
+  {
+   "fala": "E a mão do rei voltou a ser como antes."
+  }
+ ],
+ "cenas": [
+  "a king in purple and gold robes beside a stone altar, his outstretched arm stiff and withered, frozen in the air, he stares at it in shock, incense smoke rising",
+  "the king standing proudly by a large stone altar with incense smoke in a temple courtyard, priests around him",
+  "a humble man of God in a plain brown robe arriving on a dusty road, raising his hand toward the altar",
+  "the furious king stretching his arm and pointing at the man of God, guards behind the king",
+  "close view of the king holding his withered stiff arm with the other hand, fearful expression",
+  "the stone altar cracking in half, grey ashes spilling onto the ground, the king stepping back",
+  "the king kneeling humbly while the man of God prays with eyes closed, warm soft light",
+  "the king looking at his healed hand in wonder, golden light, the man of God walking away in the background"
+ ],
+ "fx": [
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust",
+   "birds"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "rays",
+   "dust"
+  ],
+  [
+   "rays",
+   "dust"
+  ]
+ ],
+ "capa_cena": 0
+}

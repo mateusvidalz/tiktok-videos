@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-30-2",
+ "dur": 40,
+ "molde": "A",
+ "slug": "levado_pelos_cabelos",
+ "hook": "o profeta levado\npelos cabelos",
+ "legenda": "Levado pelos cabelos",
+ "capa_titulo": "O profeta levado pelos cabelos",
+ "end_ref": "Ezequiel 8:1-4",
+ "personagem": "the prophet Ezekiel, a man about thirty with a dark brown beard and long dark hair, cream linen robe and dusty blue mantle; elders with white beards in sand-colored robes",
+ "frases": [
+  {
+   "fala": "Na Bíblia existe um profeta que foi levado pelos cabelos.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele estava sentado em casa, com os anciãos à sua frente."
+  },
+  {
+   "fala": "De repente, viu uma figura que parecia de fogo."
+  },
+  {
+   "fala": "Uma mão se estendeu e o segurou pela cabeça."
+  },
+  {
+   "fala": "O nome dele era Ezequiel."
+  },
+  {
+   "fala": "Em Ezequiel, capítulo oito, está escrito:"
+  },
+  {
+   "fala": "E estendeu a forma de uma mão, e tomou-me pelos cabelos da minha cabeça; e o Espírito me levantou entre a terra e o céu.",
+   "tipo": "verso",
+   "verso": "E estendeu a forma de uma mão, e tomou-me pelos cabelos da minha cabeça; e o Espírito me levantou entre a terra e o céu",
+   "ref": "Ezequiel 8:3"
+  },
+  {
+   "fala": "E foi levado até Jerusalém, em visões de Deus."
+  },
+  {
+   "fala": "E tem mais. Ele vivia longe dali, entre os cativos na Babilônia."
+  },
+  {
+   "fala": "Comenta se você já sabia disso.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "a prophet lifted high into the sky between earth and heaven, a glowing hand of light from fiery amber clouds holding him by his long hair, his robe and mantle floating in the wind",
+  "the prophet sitting in his simple house with white-bearded elders seated before him on mats, oil lamp light",
+  "a glowing figure made of fire and amber light appearing in the room, the elders astonished",
+  "a large hand of soft light reaching down toward the prophet's head",
+  "the prophet floating above flat rooftops at night, between earth and a starry sky",
+  "the prophet carried through the air over the desert toward a distant walled city at night",
+  "the prophet standing at the north gate of a great stone temple court, golden glory light shining",
+  "the prophet sitting by a river among exiles, reed boats, a distant ziggurat, looking up at the sky"
+ ],
+ "fx": [
+  [
+   "rays",
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "rays",
+   "dust"
+  ],
+  [
+   "rays"
+  ],
+  [
+   "stars"
+  ],
+  [
+   "stars"
+  ],
+  [
+   "rays",
+   "dust"
+  ],
+  [
+   "dust",
+   "birds"
+  ]
+ ],
+ "capa_cena": 0
+}

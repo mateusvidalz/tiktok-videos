@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-30-3",
+ "dur": 40,
+ "molde": "B",
+ "slug": "homem_que_sumiu",
+ "hook": "o homem que\nsumiu no deserto",
+ "legenda": "O homem que sumiu",
+ "capa_titulo": "O homem que sumiu no deserto",
+ "end_ref": "Atos 8:26-40",
+ "personagem": "Philip, a young man with a short dark beard, olive-green tunic and sand-colored mantle; the Ethiopian official, a dark-skinned man in rich ochre and indigo robes with a turban",
+ "frases": [
+  {
+   "fala": "Não acredito que isso está na Bíblia: um homem sumiu no meio do deserto.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele estava numa estrada deserta, ao lado de uma carruagem."
+  },
+  {
+   "fala": "Tinha acabado de batizar um viajante numa água do caminho."
+  },
+  {
+   "fala": "E então, sem explicação, ele desapareceu."
+  },
+  {
+   "fala": "O nome dele era Filipe."
+  },
+  {
+   "fala": "Em Atos, capítulo oito, está escrito:"
+  },
+  {
+   "fala": "E, quando saíram da água, o Espírito do Senhor arrebatou a Filipe, e não o viu mais o eunuco.",
+   "tipo": "verso",
+   "verso": "E, quando saíram da água, o Espírito do Senhor arrebatou a Filipe, e não o viu mais o eunuco",
+   "ref": "Atos 8:39"
+  },
+  {
+   "fala": "O viajante era um alto oficial da rainha dos etíopes."
+  },
+  {
+   "fala": "E seguiu o seu caminho cheio de alegria."
+  },
+  {
+   "fala": "E tem mais. Filipe foi achado em outra cidade, chamada Azoto."
+  }
+ ],
+ "cenas": [
+  "a desert road beside a small pool of water, a swirl of golden light and wind where a young man is vanishing into the air, an Ethiopian official in rich robes standing in the water looking up amazed",
+  "a young man in an olive-green tunic walking alone on an empty desert road",
+  "a royal chariot on the desert road, an Ethiopian official in rich robes reading a scroll, the young man running beside it",
+  "the two men sitting together in the chariot reading the scroll",
+  "the two men standing waist deep in a small desert pool, soft golden light, baptism",
+  "the official alone in the water looking around, only golden light where the young man was",
+  "the Ethiopian official in his turban riding away joyfully in a wooden chariot pulled by a horse at sunset on the desert road",
+  "Philip alone, the young bearded man in olive-green tunic and sand mantle (no turban), suddenly standing in the street of a coastal town with white stone houses, townspeople looking at him in surprise"
+ ],
+ "fx": [
+  [
+   "rays",
+   "dust"
+  ],
+  [
+   "dust",
+   "birds"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "dust"
+  ],
+  [
+   "rays"
+  ],
+  [
+   "rays",
+   "dust"
+  ],
+  [
+   "dust",
+   "birds"
+  ],
+  [
+   "dust",
+   "birds"
+  ]
+ ],
+ "capa_cena": 0
+}
