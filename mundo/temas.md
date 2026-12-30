@@ -46,8 +46,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 40 | Abelhas dançam para mostrar onde estão as flores | animais | POSTADO 2026-12-28 |
 | 41 | O ornitorrinco foi tratado como fraude pelos cientistas europeus (1799) | animais | POSTADO 2026-12-29 |
 | 42 | A Grande Onda de Kanagawa e as xilogravuras japonesas | objetos, arte | POSTADO 2026-12-29 |
-| 43 | O Canal do Panamá só saiu depois que venceram o mosquito | ciência, história | PENDENTE |
-| 44 | Halley previu a volta do cometa e acertou depois de morto (1758) | ciência | PENDENTE |
+| 43 | O Canal do Panamá só saiu depois que venceram o mosquito | ciência, história | POSTADO 2026-12-30 |
+| 44 | Halley previu a volta do cometa e acertou depois de morto (1758) | ciência | POSTADO 2026-12-30 |
 | 45 | A origem da palavra "vacina" (vaca, Edward Jenner) | palavras, ciência | PENDENTE |
 | 46 | O Tratado de Methuen: vinho do Porto em troca de tecidos ingleses (1703) | pactos | PENDENTE |
 | 47 | A Guerra dos Ossos entre os caçadores de dinossauros Cope e Marsh | dinossauros | PENDENTE |

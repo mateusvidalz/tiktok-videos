@@ -1,0 +1,305 @@
+{
+ "musica_inicio": 0,
+ "id": "2026-12-30-m2",
+ "tema": "Halley previu a volta do cometa e acertou depois de morto (1758)",
+ "legenda": "Acertou depois de morto",
+ "capa_titulo": "A previsão de um morto",
+ "creditos": "Imagens em domínio público: Wikimedia Commons, Rijksmuseum e NASA",
+ "musica": "../musica/nocturne_emenor.mp3",
+ "frases": [
+  {
+   "fala": "Um astrônomo acertou uma previsão dezesseis anos depois de morrer.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Era Edmond Halley, e a previsão era sobre um cometa."
+  },
+  {
+   "fala": "Mas como prever a volta de algo que some do céu?"
+  },
+  {
+   "fala": "Halley estudou registros de cometas antigos."
+  },
+  {
+   "fala": "Três deles tinham caminhos quase iguais no céu, o último em mil seiscentos e oitenta e dois.",
+   "tela": "Três deles tinham caminhos quase iguais no céu, o último em 1682."
+  },
+  {
+   "fala": "Para ele, não eram três cometas. Era o mesmo, voltando."
+  },
+  {
+   "fala": "Com as leis de Newton, ele fez a conta."
+  },
+  {
+   "fala": "O cometa voltaria no fim de mil setecentos e cinquenta e oito.",
+   "tela": "O cometa voltaria no fim de 1758."
+  },
+  {
+   "fala": "Halley morreu em mil setecentos e quarenta e dois, sem saber se estava certo.",
+   "tela": "Halley morreu em 1742, sem saber se estava certo."
+  },
+  {
+   "fala": "No Natal de mil setecentos e cinquenta e oito, um jovem alemão olhou o céu.",
+   "tela": "No Natal de 1758, um jovem alemão olhou o céu."
+  },
+  {
+   "fala": "Johann Georg Palitzsch viu uma luz nova no lugar previsto."
+  },
+  {
+   "fala": "Era o cometa. Halley tinha acertado."
+  },
+  {
+   "fala": "Virou o primeiro cometa com nome de gente: o cometa Halley."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "O escritor Mark Twain nasceu logo depois de uma passagem do cometa."
+  },
+  {
+   "fala": "Ele disse que veio com o cometa e iria embora com ele."
+  },
+  {
+   "fala": "E morreu em mil novecentos e dez, um dia depois da passagem seguinte.",
+   "tela": "E morreu em 1910, um dia depois da passagem seguinte."
+  },
+  {
+   "fala": "Como prever o que some do céu? Com matemática e paciência."
+  },
+  {
+   "fala": "A próxima volta é em dois mil e sessenta e um.",
+   "tela": "A próxima volta é em 2061."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.2,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.85,
+    0.2
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.7,
+    0.35
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 13,
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 16,
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 18,
+   "focus": [
+    0.2,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  }
+ ]
+}

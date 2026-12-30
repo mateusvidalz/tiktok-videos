@@ -1,0 +1,321 @@
+{
+ "musica_inicio": 0,
+ "id": "2026-12-30-m1",
+ "tema": "O Canal do Panamá só saiu depois que venceram o mosquito",
+ "legenda": "Venceram o mosquito",
+ "capa_titulo": "O mosquito que parou um canal",
+ "creditos": "Imagens em domínio público: Wikimedia Commons, Library of Congress e NASA",
+ "musica": "../musica/libertybell.mp3",
+ "frases": [
+  {
+   "fala": "O maior inimigo do Canal do Panamá não era a montanha. Era um mosquito.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Em mil oitocentos e oitenta e um, a França começou a cavar um canal entre o Atlântico e o Pacífico.",
+   "tela": "Em 1881, a França começou a cavar um canal entre o Atlântico e o Pacífico."
+  },
+  {
+   "fala": "Oito anos depois, desistiu. Por quê?"
+  },
+  {
+   "fala": "Quem liderava era Ferdinand de Lesseps, o mesmo do Canal de Suez."
+  },
+  {
+   "fala": "No Panamá, a selva cobrava caro."
+  },
+  {
+   "fala": "Febre amarela e malária derrubavam os trabalhadores aos milhares."
+  },
+  {
+   "fala": "Mais de vinte mil pessoas morreram.",
+   "tela": "Mais de 20 mil pessoas morreram."
+  },
+  {
+   "fala": "E ninguém sabia a causa. Achavam que era o ar ruim dos pântanos."
+  },
+  {
+   "fala": "Em mil novecentos e quatro, os Estados Unidos assumiram a obra.",
+   "tela": "Em 1904, os Estados Unidos assumiram a obra."
+  },
+  {
+   "fala": "Com eles veio o médico William Gorgas."
+  },
+  {
+   "fala": "Ele apostou numa ideia nova: o culpado era o mosquito."
+  },
+  {
+   "fala": "Gorgas mandou secar poças, telar janelas e fumigar casas."
+  },
+  {
+   "fala": "Em mil novecentos e seis, a febre amarela tinha praticamente sumido de lá.",
+   "tela": "Em 1906, a febre amarela tinha praticamente sumido de lá."
+  },
+  {
+   "fala": "O canal abriu em mil novecentos e quatorze.",
+   "tela": "O canal abriu em 1914."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Em mil novecentos e vinte e oito, um escritor americano atravessou o canal nadando.",
+   "tela": "Em 1928, um escritor americano atravessou o canal nadando."
+  },
+  {
+   "fala": "Richard Halliburton pagou pedágio como um navio, pelo peso do corpo."
+  },
+  {
+   "fala": "Trinta e seis centavos de dólar, o menor pedágio da história.",
+   "tela": "36 centavos de dólar, o menor pedágio da história."
+  },
+  {
+   "fala": "Por que a França desistiu? Lutava contra um inimigo que nem enxergava."
+  },
+  {
+   "fala": "Um bichinho de poucos milímetros quase parou uma obra gigante."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "11.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 6,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.38
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 10,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 13,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 17,
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 19,
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ]
+  }
+ ]
+}
