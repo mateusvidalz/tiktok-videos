@@ -1,0 +1,55 @@
+{
+ "id": "HOJE-1",
+ "dur": 40,
+ "molde": "A",
+ "legenda": "A pedra sem mão",
+ "hook": "a pedra que\nnenhuma mão cortou",
+ "capa_titulo": "A pedra que nenhuma mão cortou",
+ "end_ref": "Daniel 2:31-45",
+ "personagem": "King Nebuchadnezzar, a bearded Babylonian king with a tall golden crown and deep blue royal robe; a huge mysterious grey boulder",
+ "frases": [
+  {
+   "fala": "Na Bíblia existe uma pedra que nenhuma mão cortou.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ela apareceu num sonho, no meio da noite."
+  },
+  {
+   "fala": "Um rei viu uma estátua gigante de ouro, prata, bronze e ferro."
+  },
+  {
+   "fala": "O rei era Nabucodonosor, e a história está no livro de Daniel."
+  },
+  {
+   "fala": "Em Daniel, capítulo dois, está escrito:"
+  },
+  {
+   "fala": "Uma pedra foi cortada, sem auxílio de mão, a qual feriu a estátua nos pés de ferro e de barro.",
+   "tipo": "verso",
+   "verso": "uma pedra foi cortada, sem auxílio de mão, a qual feriu a estátua nos pés de ferro e de barro",
+   "ref": "Daniel 2:34"
+  },
+  {
+   "fala": "A estátua inteira virou pó, e o vento levou."
+  },
+  {
+   "fala": "Mas a pedra cresceu, virou um grande monte e encheu toda a terra.",
+   "destaque": "encheu a terra"
+  },
+  {
+   "fala": "Daniel explicou: é um reino que Deus levanta e que nunca será destruído."
+  }
+ ],
+ "cenas": [
+  "a huge rough grey boulder floating alone in a starry night sky above a desert plain, glowing faintly, no hands, no tools, mysterious",
+  "King Nebuchadnezzar asleep in a royal bed in a Babylonian palace at night, oil lamp, troubled dream, moonlight through arches",
+  "a colossal statue towering over the desert: golden head, silver chest and arms, bronze belly, iron legs, King Nebuchadnezzar tiny at its base looking up in awe",
+  "close view of the giant statue's feet made of iron mixed with cracked clay, dramatic low angle",
+  "young prophet Daniel with short dark beard and simple cream robe standing before King Nebuchadnezzar on his throne, explaining with open hands",
+  "a great grey stone flying through the air striking the clay and iron feet of the colossal statue, fragments bursting",
+  "the shattered statue turning into golden dust carried away by the wind like chaff over the desert",
+  "the stone grown into an enormous green mountain filling the whole landscape to the horizon, warm sunrise light, King Nebuchadnezzar small in the foreground"
+ ],
+ "capa_cena": 0
+}

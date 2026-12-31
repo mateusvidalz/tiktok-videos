@@ -1,0 +1,59 @@
+{
+ "id": "HOJE-2",
+ "dur": 40,
+ "molde": "B",
+ "legenda": "Cobertos de olhos",
+ "hook": "seres cobertos\nde olhos",
+ "capa_titulo": "Os seres cobertos de olhos",
+ "end_ref": "Apocalipse 4:6-8",
+ "personagem": "the apostle John is a human old man with a long white beard, cream tunic and dusty blue mantle and has NO wings; the heavenly creatures are NOT human: animal-like beings with six large feathered wings, their wings and bodies dotted with many gentle open eyes",
+ "frases": [
+  {
+   "fala": "Não acredito que isso está na Bíblia: seres cobertos de olhos.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Olhos na frente. Olhos atrás. Até por dentro."
+  },
+  {
+   "fala": "E cada um deles tem seis asas.",
+   "tela": "E cada um deles tem 6 asas.",
+   "destaque": "6 asas"
+  },
+  {
+   "fala": "Quem viu isso foi o apóstolo João, no livro do Apocalipse."
+  },
+  {
+   "fala": "Eles ficam ao redor do trono de Deus."
+  },
+  {
+   "fala": "Um parece um leão, outro um bezerro, outro tem rosto de homem, e o último é como uma águia voando."
+  },
+  {
+   "fala": "Em Apocalipse, capítulo quatro, está escrito:"
+  },
+  {
+   "fala": "Não descansam nem de dia nem de noite, dizendo: Santo, Santo, Santo, é o Senhor Deus, o Todo-Poderoso.",
+   "tipo": "verso",
+   "verso": "não descansam nem de dia nem de noite, dizendo: Santo, Santo, Santo, é o Senhor Deus, o Todo-Poderoso",
+   "ref": "Apocalipse 4:8"
+  },
+  {
+   "fala": "Eles nunca param de adorar."
+  },
+  {
+   "fala": "E diante do trono existe um mar de vidro, como cristal."
+  }
+ ],
+ "cenas": [
+  "a single non-human heavenly creature like a great golden lion with six large feathered wings, its wings and body covered with dozens of calm open eyes, floating in golden clouds, awe-inspiring but gentle, no people",
+  "close view of six feathered wings full of gentle painted eyes, soft golden glow, heavenly mist",
+  "the four creatures with six wings each hovering in a circle in golden light, seen from below",
+  "the old apostle John sitting on a rocky island shore looking up at an open door of light in the sky, amazed",
+  "an empty radiant throne made only of brilliant white light with nobody seated, surrounded by an emerald rainbow, four winged animal-like creatures around it, the old apostle John small in the foreground kneeling",
+  "the four creatures side by side: one like a lion, one like a calf, one with a man's face, one like a flying eagle, all with six wings",
+  "the four winged animal-like creatures full of eyes bowing around a throne of pure light, stars and sun together in the sky, no people",
+  "a vast sea of glass clear like crystal stretching before a shining throne, reflections of golden light, John kneeling at the edge"
+ ],
+ "capa_cena": 5
+}

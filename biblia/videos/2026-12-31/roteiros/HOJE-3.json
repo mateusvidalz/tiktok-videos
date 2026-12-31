@@ -1,0 +1,60 @@
+{
+ "id": "HOJE-3",
+ "dur": 40,
+ "molde": "C",
+ "legenda": "O anjo que se atrasou",
+ "hook": "por que ninguém\nme contou isso?",
+ "capa_titulo": "O anjo que demorou 21 dias",
+ "end_ref": "Daniel 10:1-14",
+ "personagem": "the old prophet Daniel, a white-bearded man in a sand-colored robe and sage green mantle; a tall radiant angel in white linen with a golden belt",
+ "frases": [
+  {
+   "fala": "Por que ninguém me contou que um anjo foi impedido de chegar?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Um homem passou três semanas orando, sem provar comida boa.",
+   "tela": "Um homem passou 3 semanas orando, sem provar comida boa.",
+   "destaque": "3 semanas"
+  },
+  {
+   "fala": "E nenhuma resposta veio."
+  },
+  {
+   "fala": "Esse homem era o profeta Daniel."
+  },
+  {
+   "fala": "Até que um anjo apareceu e disse: suas palavras foram ouvidas desde o primeiro dia."
+  },
+  {
+   "fala": "Então por que ele demorou?"
+  },
+  {
+   "fala": "Em Daniel, capítulo dez, está escrito:"
+  },
+  {
+   "fala": "Mas o príncipe do reino da Pérsia me resistiu vinte e um dias, e eis que Miguel, um dos primeiros príncipes, veio para ajudar-me.",
+   "tipo": "verso",
+   "verso": "Mas o príncipe do reino da Pérsia me resistiu vinte e um dias, e eis que Miguel, um dos primeiros príncipes, veio para ajudar-me",
+   "ref": "Daniel 10:13"
+  },
+  {
+   "fala": "Enquanto Daniel esperava, havia uma resistência que ele não via."
+  },
+  {
+   "fala": "Comenta se você já sabia disso.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "a tall radiant angel in white linen with a golden belt held back in a dark stormy sky by a vast shadowy presence, struggling to move forward, light against darkness",
+  "the old prophet Daniel kneeling in prayer by an open window at dawn, simple room, untouched plate of bread aside",
+  "Daniel praying alone at night by an oil lamp, tired, waiting, stars through the window",
+  "Daniel standing by the bank of a great river Tigris, looking up, wind in his robe",
+  "the radiant angel in white linen with a golden belt appearing before Daniel by the river, Daniel falling to his knees",
+  "the angel gently touching Daniel's shoulder, speaking kindly, golden light around them",
+  "the angel in the sky joined by a mighty armored archangel Michael with shining wings, breaking through dark clouds together, light pouring down",
+  "Daniel looking up in wonder at golden light breaking through dark clouds over the river at sunrise"
+ ],
+ "capa_cena": 0
+}
