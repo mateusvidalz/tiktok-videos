@@ -1,0 +1,328 @@
+{
+ "musica_inicio": 0,
+ "id": "2026-12-31-m1",
+ "tema": "O Tratado de Methuen: vinho do Porto em troca de tecidos ingleses (1703)",
+ "legenda": "Vinho trocado por lã",
+ "capa_titulo": "O tratado do vinho",
+ "creditos": "Imagens em domínio público: Europeana, Rijksmuseum e Wikimedia Commons",
+ "musica": "../musica/hebrides.mp3",
+ "frases": [
+  {
+   "fala": "Um acordo de mil setecentos e três fez os ingleses trocarem o vinho francês pelo vinho do Porto.",
+   "tela": "Um acordo de 1703 fez os ingleses trocarem o vinho francês pelo vinho do Porto.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ele se chama Tratado de Methuen."
+  },
+  {
+   "fala": "Mas o que tecidos de lã têm a ver com vinho?"
+  },
+  {
+   "fala": "A Inglaterra estava em guerra com a França."
+  },
+  {
+   "fala": "E os ingleses adoravam o vinho tinto de Bordeaux."
+  },
+  {
+   "fala": "O diplomata John Methuen foi negociar em Lisboa."
+  },
+  {
+   "fala": "Em vinte e sete de dezembro de mil setecentos e três, o acordo foi assinado.",
+   "tela": "Em 27 de dezembro de 1703, o acordo foi assinado."
+  },
+  {
+   "fala": "Portugal deixaria entrar os tecidos de lã ingleses sem imposto."
+  },
+  {
+   "fala": "Em troca, o vinho português pagaria um terço a menos de imposto que o vinho francês.",
+   "tela": "Em troca, o vinho português pagaria 1/3 a menos de imposto que o vinho francês."
+  },
+  {
+   "fala": "Vinho francês ficou caro. Vinho português ficou barato."
+  },
+  {
+   "fala": "E o vinho do Porto, do vale do Douro, virou moda nas mesas inglesas."
+  },
+  {
+   "fala": "Por isso o acordo ganhou um apelido: Tratado do Vinho do Porto."
+  },
+  {
+   "fala": "Lã inglesa para lá, vinho português para cá."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Mais de cem anos depois, o economista David Ricardo usou esse mesmo par numa teoria famosa.",
+   "tela": "Mais de 100 anos depois, o economista David Ricardo usou esse mesmo par numa teoria famosa."
+  },
+  {
+   "fala": "Inglaterra fazendo tecido. Portugal fazendo vinho."
+  },
+  {
+   "fala": "Era a ideia de vantagem comparativa, publicada em mil oitocentos e dezessete.",
+   "tela": "Era a ideia de vantagem comparativa, publicada em 1817."
+  },
+  {
+   "fala": "Ela ainda é ensinada em cursos de economia."
+  },
+  {
+   "fala": "Então, quando alguém brinda com vinho do Porto, está brindando com um acordo de guerra e lã."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 15,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 18,
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}

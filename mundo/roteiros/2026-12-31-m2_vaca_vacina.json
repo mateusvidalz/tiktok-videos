@@ -1,0 +1,303 @@
+{
+ "musica_inicio": 0,
+ "id": "2026-12-31-m2",
+ "tema": "A origem da palavra \"vacina\" (vaca, Edward Jenner)",
+ "legenda": "A vaca da vacina",
+ "capa_titulo": "A vaca que virou vacina",
+ "creditos": "Imagens em domínio público: Europeana, Rijksmuseum e NASA",
+ "musica": "../musica/gymnopedie1.mp3",
+ "frases": [
+  {
+   "fala": "A palavra vacina vem de uma vaca. E essa vaca tinha nome: Blossom.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "A história começa na Inglaterra, em mil setecentos e noventa e seis.",
+   "tela": "A história começa na Inglaterra, em 1796."
+  },
+  {
+   "fala": "Mas como uma vaca virou o nome de uma das maiores invenções da medicina?"
+  },
+  {
+   "fala": "A varíola era uma das doenças mais temidas do mundo."
+  },
+  {
+   "fala": "O médico Edward Jenner ouvia uma história no campo."
+  },
+  {
+   "fala": "Quem ordenhava vacas e pegava a varíola bovina, uma doença leve, parecia não pegar a varíola."
+  },
+  {
+   "fala": "Em catorze de maio de mil setecentos e noventa e seis, ele testou a ideia.",
+   "tela": "Em 14 de maio de 1796, ele testou a ideia."
+  },
+  {
+   "fala": "Tirou material de uma ferida na mão da ordenhadora Sarah Nelmes."
+  },
+  {
+   "fala": "Ela tinha pegado a doença de uma vaca chamada Blossom."
+  },
+  {
+   "fala": "Jenner passou esse material no braço de James Phipps, um menino de oito anos.",
+   "tela": "Jenner passou esse material no braço de James Phipps, um menino de 8 anos."
+  },
+  {
+   "fala": "Semanas depois, expôs o menino à varíola de verdade."
+  },
+  {
+   "fala": "E nada aconteceu. James estava protegido."
+  },
+  {
+   "fala": "Em latim, vaca se diz vacca."
+  },
+  {
+   "fala": "Por isso o método ganhou o nome de vacina. A proteção que veio da vaca."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "O couro da Blossom está pendurado até hoje na biblioteca de uma escola de medicina de Londres."
+  },
+  {
+   "fala": "E a varíola foi declarada erradicada em mil novecentos e oitenta.",
+   "tela": "E a varíola foi declarada erradicada em 1980."
+  },
+  {
+   "fala": "Foi a primeira doença humana eliminada do planeta."
+  },
+  {
+   "fala": "Tudo começou com uma vaca chamada Blossom."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 8,
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 12,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 13,
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 18,
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  }
+ ]
+}

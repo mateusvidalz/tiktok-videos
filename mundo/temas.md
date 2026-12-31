@@ -48,8 +48,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 42 | A Grande Onda de Kanagawa e as xilogravuras japonesas | objetos, arte | POSTADO 2026-12-29 |
 | 43 | O Canal do Panamá só saiu depois que venceram o mosquito | ciência, história | POSTADO 2026-12-30 |
 | 44 | Halley previu a volta do cometa e acertou depois de morto (1758) | ciência | POSTADO 2026-12-30 |
-| 45 | A origem da palavra "vacina" (vaca, Edward Jenner) | palavras, ciência | PENDENTE |
-| 46 | O Tratado de Methuen: vinho do Porto em troca de tecidos ingleses (1703) | pactos | PENDENTE |
+| 45 | A origem da palavra "vacina" (vaca, Edward Jenner) | palavras, ciência | POSTADO 2026-12-31 |
+| 46 | O Tratado de Methuen: vinho do Porto em troca de tecidos ingleses (1703) | pactos | POSTADO 2026-12-31 |
 | 47 | A Guerra dos Ossos entre os caçadores de dinossauros Cope e Marsh | dinossauros | PENDENTE |
 | 48 | Como se faz papel: de Cai Lun, na China, ao mundo | objetos | PENDENTE |
 | 49 | Os anéis de Saturno são finíssimos perto do tamanho que têm | ciência, espaço | PENDENTE |
@@ -59,3 +59,18 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 53 | O beija-flor consegue voar para trás | animais | PENDENTE |
 | 54 | A origem da palavra "dinossauro" (Richard Owen, 1842) | palavras, dinossauros | PENDENTE |
 | 55 | O primeiro voo dos irmãos Wright durou só 12 segundos (1903) | ciência, história | PENDENTE |
+| 56 | A Grande Exposição de 1851 e o Palácio de Cristal | objetos, história | PENDENTE |
+| 57 | 24 coelhos soltos na Austrália em 1859 viraram uma praga de milhões | animais, história | PENDENTE |
+| 58 | A origem da palavra "planeta" (do grego, "errante") | palavras, espaço | PENDENTE |
+| 59 | Newton e a maçã: a história que o próprio Newton contou | ciência | PENDENTE |
+| 60 | A tulipomania: quando um bulbo de tulipa valia uma casa (1637) | humanidade, economia | PENDENTE |
+| 61 | A Torre de Pisa começou a inclinar ainda durante a obra | objetos, história | PENDENTE |
+| 62 | Como os vaga-lumes produzem luz | biologia, química | PENDENTE |
+| 63 | O dodô foi extinto menos de cem anos depois de ser descrito | animais | PENDENTE |
+| 64 | A Paz de Vestfália (1648) e a ideia de país soberano | pactos | PENDENTE |
+| 65 | Archaeopteryx, o fóssil entre dinossauros e aves (1861) | dinossauros | PENDENTE |
+| 66 | Galileu, o telescópio e as luas de Júpiter (1610) | ciência, espaço | PENDENTE |
+| 67 | A origem da palavra "pânico" (o deus Pã) | palavras | PENDENTE |
+| 68 | Maratona: a lenda do mensageiro e a corrida moderna | guerras da antiguidade | PENDENTE |
+| 69 | Por que o mar é salgado | ciência, química | PENDENTE |
+| 70 | O primeiro mapa com o nome "America" (Waldseemüller, 1507) | história, palavras | PENDENTE |
