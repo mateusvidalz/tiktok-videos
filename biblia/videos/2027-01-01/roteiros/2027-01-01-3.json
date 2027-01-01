@@ -1,0 +1,62 @@
+{
+ "id": "2027-01-01-3",
+ "dur": 40,
+ "molde": "B",
+ "legenda": "O livro doce como mel",
+ "hook": "o profeta que\ncomeu um livro",
+ "personagem": "Ezekiel, a middle-aged prophet with a dark brown beard, sand-colored robe and dusty blue mantle",
+ "frases": [
+  {
+   "fala": "Não acredito que isso está na Bíblia: um profeta comeu um livro.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Não foi fome. Foi uma ordem de Deus."
+  },
+  {
+   "fala": "Uma mão apareceu e entregou a ele um rolo escrito por dentro e por fora, cheio de lamentações."
+  },
+  {
+   "fala": "O nome dele era Ezequiel."
+  },
+  {
+   "fala": "Em Ezequiel, capítulo três, está escrito:",
+   "tela": "Em Ezequiel, capítulo 3, está escrito:"
+  },
+  {
+   "fala": "Então o comi, e era na minha boca doce como o mel.",
+   "tipo": "verso",
+   "verso": "Então o comi, e era na minha boca doce como o mel.",
+   "ref": "Ezequiel 3:3"
+  },
+  {
+   "fala": "Doce como mel, mesmo trazendo uma mensagem dura para o povo."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Séculos depois, o apóstolo João também comeu um livrinho."
+  },
+  {
+   "fala": "Na boca, doce como mel. No estômago, ficou amargo."
+  },
+  {
+   "fala": "Está em Apocalipse, capítulo dez.",
+   "tela": "Está em Apocalipse, capítulo 10."
+  }
+ ],
+ "cenas": [
+  "Ezekiel, the bearded prophet, lifting an unrolled blank parchment scroll to his mouth and eating it, eyes closed, a soft golden glow around the scroll, mysterious",
+  "A luminous hand reaching out of a bright cloud, holding a rolled parchment scroll toward the kneeling prophet Ezekiel",
+  "Ezekiel holding a long unrolled parchment scroll covered with faint abstract brush marks on both sides, looking at it with a serious face",
+  "Ezekiel standing by a wide river in Babylon among exiles in simple robes, looking up at the sky",
+  "Close view of Ezekiel eating the parchment scroll, warm honey-colored light glowing from it, peaceful expression",
+  "A honeycomb dripping golden honey beside a rolled parchment scroll on a rustic wooden table, still life",
+  "A mighty angel with one foot on the sea and one on the land, holding out a small book to an elderly man with a long white beard",
+  "The elderly apostle John on a rocky island at sunset, holding a small book, one hand on his stomach, thoughtful face"
+ ],
+ "end_ref": "Ezequiel 3:1-3 · Apocalipse 10:10",
+ "capa_titulo": "O profeta que comeu um livro",
+ "capa_cena": 0
+}

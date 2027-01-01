@@ -1,0 +1,65 @@
+{
+ "id": "2027-01-01-2",
+ "dur": 40,
+ "molde": "A",
+ "legenda": "O sol que escureceu",
+ "hook": "o dia em que\no sol escureceu",
+ "personagem": "a Roman centurion with a red cloak and bronze helmet, and Jerusalem townspeople in sand robes",
+ "frases": [
+  {
+   "fala": "Na Bíblia existe um dia em que o sol escureceu ao meio-dia.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Não era noite. Não era tempestade."
+  },
+  {
+   "fala": "E durante três horas, a terra inteira ficou no escuro.",
+   "tela": "E durante 3 horas, a terra inteira ficou no escuro.",
+   "destaque": "3 horas"
+  },
+  {
+   "fala": "Foi no dia em que Jesus estava pregado na cruz, em Jerusalém."
+  },
+  {
+   "fala": "Está em Lucas vinte e três:",
+   "tela": "Está em Lucas 23:"
+  },
+  {
+   "fala": "E era já quase a hora sexta, e houve trevas em toda a terra até à hora nona, escurecendo-se o sol.",
+   "tipo": "verso",
+   "verso": "E era já quase a hora sexta, e houve trevas em toda a terra até à hora nona, escurecendo-se o sol",
+   "ref": "Lucas 23:44"
+  },
+  {
+   "fala": "A hora sexta é o meio-dia. A hora nona, três da tarde.",
+   "tela": "A hora sexta é o meio-dia. A hora nona, 3 da tarde."
+  },
+  {
+   "fala": "Mateus e Marcos contam a mesma coisa."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Logo depois, o véu do templo se rasgou ao meio."
+  },
+  {
+   "fala": "Comenta se você já sabia disso.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "At midday over an ancient stone city, the sun in the sky is turning black, only a thin glowing ring around a dark sun, the whole sky in deep eerie dusk, a Roman centurion and townspeople in sand robes looking up in astonishment",
+  "An ancient market street in Jerusalem suddenly dark at midday, people lighting small oil lamps, worried faces",
+  "A simple ancient stone sundial, a flat round stone disc with a straight shadow stick, standing in a courtyard under a dark daytime sky, people holding oil lamps",
+  "Far away on a hill under a dark sky, three small wooden crosses in silhouette seen from a great distance, solemn and peaceful",
+  "A Roman centurion with red cloak and bronze helmet standing at the foot of a hill, looking up at the dark sky in awe",
+  "An old rolled parchment scroll and a quill on a wooden table lit by a single oil lamp in the dark",
+  "Inside an ancient temple, a huge blue and crimson curtain torn in two from top to bottom, light pouring through the opening",
+  "Sunlight slowly returning over the rooftops of Jerusalem in the afternoon, the centurion kneeling, soft golden light"
+ ],
+ "end_ref": "Lucas 23:44-45",
+ "capa_titulo": "O dia em que o sol escureceu",
+ "capa_cena": 0
+}

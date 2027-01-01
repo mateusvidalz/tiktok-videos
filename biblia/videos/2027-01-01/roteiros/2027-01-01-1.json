@@ -1,0 +1,60 @@
+{
+ "id": "2027-01-01-1",
+ "dur": 40,
+ "molde": "C",
+ "legenda": "A rua de ouro transparente",
+ "hook": "ninguém me contou\nda rua de ouro",
+ "personagem": "the apostle John, an elderly man with a long white beard, cream robe and terracotta mantle",
+ "frases": [
+  {
+   "fala": "Por que ninguém me contou que na Bíblia existe uma rua de ouro transparente?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "É um ouro tão puro que parece vidro."
+  },
+  {
+   "fala": "E as portas dessa cidade?"
+  },
+  {
+   "fala": "Cada porta é uma única pérola gigante."
+  },
+  {
+   "fala": "Quem viu isso foi o apóstolo João, no livro do Apocalipse."
+  },
+  {
+   "fala": "Está em Apocalipse vinte e um:",
+   "tela": "Está em Apocalipse 21:"
+  },
+  {
+   "fala": "E as doze portas eram doze pérolas; cada uma das portas era uma pérola; e a praça da cidade de ouro puro, como vidro transparente.",
+   "tipo": "verso",
+   "verso": "E as doze portas eram doze pérolas; cada uma das portas era uma pérola; e a praça da cidade de ouro puro, como vidro transparente.",
+   "ref": "Apocalipse 21:21"
+  },
+  {
+   "fala": "São doze portas, e elas nunca se fecham.",
+   "tela": "São 12 portas, e elas nunca se fecham.",
+   "destaque": "12 pérolas"
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Essa cidade não precisa de sol nem de lua, porque a glória de Deus a ilumina."
+  }
+ ],
+ "cenas": [
+  "A wide street of pure transparent gold like clear glass, shining, leading into a radiant heavenly city; the apostle John seen from behind, standing in awe at the start of the street",
+  "Close view of a golden pavement so pure it is transparent like glass, soft light glowing through it, a sandaled foot stepping on it",
+  "A giant city gate made of one single enormous white pearl, glowing softly, set in a tall jasper wall",
+  "The apostle John sitting on a rocky island shore by the sea, looking up at a bright vision in the sky",
+  "An angel in white robes showing the elderly John a radiant square city descending from the sky",
+  "Twelve huge pearl gates in a long jasper wall, all of them wide open, warm light coming out",
+  "The heavenly golden city glowing with its own light, no sun and no moon in the sky, warm divine radiance",
+  "The elderly John kneeling in wonder before the shining golden city, hands open"
+ ],
+ "end_ref": "Apocalipse 21:18-25",
+ "capa_titulo": "A rua de ouro que parece vidro",
+ "capa_cena": 0
+}
