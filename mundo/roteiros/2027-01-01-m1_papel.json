@@ -1,0 +1,327 @@
+{
+ "musica_inicio": 0,
+ "id": "2027-01-01-m1",
+ "tema": "Como se faz papel: de Cai Lun, na China, ao mundo",
+ "legenda": "Papel de rede de pesca",
+ "capa_titulo": "O papel nasceu do lixo",
+ "creditos": "Imagens em domínio público: The Met e Rijksmuseum",
+ "musica": "../musica/nocturne_sol_maior.mp3",
+ "frases": [
+  {
+   "fala": "O papel que você usa hoje nasceu de trapos velhos e redes de pesca.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Essa história começa na China, há quase dois mil anos."
+  },
+  {
+   "fala": "Mas como uma invenção chinesa chegou até o caderno da sua mesa?"
+  },
+  {
+   "fala": "Antes, os chineses escreviam em bambu, pesado, ou em seda, caríssima."
+  },
+  {
+   "fala": "Aí entra Cai Lun, funcionário da corte da dinastia Han."
+  },
+  {
+   "fala": "No ano cento e cinco, ele apresentou ao imperador um novo papel.",
+   "tela": "No ano 105, ele apresentou ao imperador um novo papel."
+  },
+  {
+   "fala": "A receita: casca de árvore, cânhamo, trapos e redes de pesca."
+  },
+  {
+   "fala": "Tudo era batido com água até virar pasta."
+  },
+  {
+   "fala": "Uma peneira pegava uma camada fina, que secava e virava folha."
+  },
+  {
+   "fala": "Leve e barato, virou o papel de Cai Lun."
+  },
+  {
+   "fala": "Por séculos, a China guardou esse segredo."
+  },
+  {
+   "fala": "Em setecentos e cinquenta e um, papeleiros chineses foram capturados pelos árabes numa batalha.",
+   "tela": "Em 751, papeleiros chineses foram capturados pelos árabes numa batalha."
+  },
+  {
+   "fala": "E a técnica se espalhou pelo mundo islâmico."
+  },
+  {
+   "fala": "No século doze, chegou à Europa.",
+   "tela": "No século 12, chegou à Europa."
+  },
+  {
+   "fala": "E permitiu, mais tarde, a explosão dos livros impressos."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Cai Lun nem foi o primeiro. Na China, acharam um mapa em papel uns trezentos anos mais antigo.",
+   "tela": "Cai Lun nem foi o primeiro. Na China, acharam um mapa em papel uns 300 anos mais antigo."
+  },
+  {
+   "fala": "E a palavra papel vem de papiro, a planta onde os egípcios escreviam."
+  },
+  {
+   "fala": "Da próxima vez que amassar uma folha, lembre: ela começou como rede de pesca."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 18,
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}

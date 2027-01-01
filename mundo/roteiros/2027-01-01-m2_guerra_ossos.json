@@ -1,0 +1,346 @@
+{
+ "musica_inicio": 0,
+ "id": "2027-01-01-m2",
+ "tema": "A Guerra dos Ossos entre os caçadores de dinossauros Cope e Marsh",
+ "legenda": "A guerra dos dinossauros",
+ "capa_titulo": "Dinamite por dinossauros",
+ "creditos": "Imagens em domínio público: Library of Congress e Europeana",
+ "musica": "../musica/libertybell.mp3",
+ "frases": [
+  {
+   "fala": "Dois cientistas se odiavam tanto que usaram dinamite para destruir fósseis de dinossauros.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Foi a Guerra dos Ossos, nos Estados Unidos do século dezenove.",
+   "tela": "Foi a Guerra dos Ossos, nos Estados Unidos do século 19."
+  },
+  {
+   "fala": "E no fim dessa briga, quem venceu de verdade?"
+  },
+  {
+   "fala": "De um lado, Othniel Marsh, da Universidade Yale."
+  },
+  {
+   "fala": "Do outro, Edward Cope, de Filadélfia."
+  },
+  {
+   "fala": "Um dos motivos da briga foi um erro famoso."
+  },
+  {
+   "fala": "Cope montou o Elasmossauro, um réptil marinho de pescoço longuíssimo."
+  },
+  {
+   "fala": "Só que colocou a cabeça na ponta da cauda."
+  },
+  {
+   "fala": "Marsh fez questão de apontar o erro. E Cope nunca esqueceu."
+  },
+  {
+   "fala": "No oeste americano, valia tudo."
+  },
+  {
+   "fala": "Espionagem, suborno, roubo de fósseis e acusações de plágio."
+  },
+  {
+   "fala": "As equipes chegavam a dinamitar escavações para o rival não aproveitar."
+  },
+  {
+   "fala": "Em mil oitocentos e noventa, a briga virou manchete no jornal New York Herald.",
+   "tela": "Em 1890, a briga virou manchete no jornal New York Herald."
+  },
+  {
+   "fala": "Os dois saíram arruinados. Cope gastou mais de oitenta mil dólares e vendeu a coleção no prejuízo.",
+   "tela": "Os dois saíram arruinados. Cope gastou mais de 80 mil dólares e vendeu a coleção no prejuízo."
+  },
+  {
+   "fala": "Marsh foi pressionado a deixar seu cargo no governo."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Antes deles, a América do Norte conhecia só dezoito espécies de dinossauros.",
+   "tela": "Antes deles, a América do Norte conhecia só 18 espécies de dinossauros."
+  },
+  {
+   "fala": "Juntos, os dois descreveram mais de cento e trinta.",
+   "tela": "Juntos, os dois descreveram mais de 130."
+  },
+  {
+   "fala": "O Estegossauro e o Tricerátopo saíram dessa briga."
+  },
+  {
+   "fala": "Então, quem venceu? Nenhum dos dois."
+  },
+  {
+   "fala": "Venceu a ciência, que ganhou os dinossauros que conhecemos hoje."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 1,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 10,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 12,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 15,
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 20,
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  }
+ ]
+}
