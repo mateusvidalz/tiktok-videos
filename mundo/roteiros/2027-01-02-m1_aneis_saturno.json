@@ -1,0 +1,335 @@
+{
+ "musica_inicio": 0,
+ "id": "2027-01-02-m1",
+ "tema": "Os anéis de Saturno são finíssimos perto do tamanho que têm",
+ "legenda": "Saturno está perdendo anéis",
+ "capa_titulo": "Saturno vai perder os anéis",
+ "creditos": "Imagens em domínio público: NASA e Rijksmuseum (via Europeana)",
+ "musica": "../musica/gymnopedie1.mp3",
+ "frases": [
+  {
+   "fala": "Os anéis de Saturno têm quase trezentos mil quilômetros de largura, mas em muitos trechos são mais finos que um prédio.",
+   "tela": "Os anéis de Saturno têm quase 300 mil km de largura, mas em muitos trechos são mais finos que um prédio.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Em escala, seria uma folha de papel com quase três quilômetros.",
+   "tela": "Em escala, seria uma folha de papel com quase 3 km."
+  },
+  {
+   "fala": "E o que está acontecendo com esses anéis agora?"
+  },
+  {
+   "fala": "A história começa em mil seiscentos e dez, com Galileu.",
+   "tela": "A história começa em 1610, com Galileu."
+  },
+  {
+   "fala": "Com um telescópio simples, viu algo estranho."
+  },
+  {
+   "fala": "Achou que eram duas luas grudadas no planeta."
+  },
+  {
+   "fala": "Décadas depois, o holandês Christiaan Huygens explicou."
+  },
+  {
+   "fala": "Era um anel em volta do planeta."
+  },
+  {
+   "fala": "Hoje sabemos que são feitos quase só de gelo de água."
+  },
+  {
+   "fala": "São bilhões de pedaços, de grãos de areia a blocos do tamanho de montanhas."
+  },
+  {
+   "fala": "A sonda Cassini, da NASA, estudou Saturno por treze anos.",
+   "tela": "A sonda Cassini, da NASA, estudou Saturno por 13 anos."
+  },
+  {
+   "fala": "E indicou que os anéis podem ter menos de cem milhões de anos.",
+   "tela": "E indicou que os anéis podem ter menos de 100 milhões de anos."
+  },
+  {
+   "fala": "Bem mais novos que o planeta."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Os anéis estão caindo em Saturno."
+  },
+  {
+   "fala": "O gelo é puxado pela gravidade e pelo magnetismo do planeta."
+  },
+  {
+   "fala": "Cientistas chamam isso de chuva de anel."
+  },
+  {
+   "fala": "A cada meia hora, cai o equivalente a uma piscina olímpica de água."
+  },
+  {
+   "fala": "Nesse ritmo, os anéis podem sumir em trezentos milhões de anos.",
+   "tela": "Nesse ritmo, os anéis podem sumir em 300 milhões de anos."
+  },
+  {
+   "fala": "Então, o que acontece com eles? Estão sumindo, devagar."
+  },
+  {
+   "fala": "Sorte a nossa: vivemos na época de Saturno com anéis."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "01.jpg",
+   "frase": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 1,
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "frase": 2,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.38
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "frase": 10,
+   "focus": [
+    0.36,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 12,
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 13,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "frase": 17,
+   "focus": [
+    0.75,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "frase": 19,
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}

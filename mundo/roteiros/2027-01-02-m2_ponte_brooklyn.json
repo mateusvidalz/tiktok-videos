@@ -1,0 +1,333 @@
+{
+ "musica_inicio": 0,
+ "id": "2027-01-02-m2",
+ "tema": "A Ponte do Brooklyn e Emily Roebling, a engenheira escondida",
+ "legenda": "A engenheira escondida",
+ "capa_titulo": "Ela terminou a ponte",
+ "creditos": "Imagens em domínio público: Library of Congress e Smithsonian Open Access",
+ "musica": "../musica/hebrides.mp3",
+ "frases": [
+  {
+   "fala": "A Ponte do Brooklyn só foi terminada graças a uma mulher que nunca estudou engenharia.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "O nome dela era Emily Roebling."
+  },
+  {
+   "fala": "Como ela fez isso sem ter o cargo?"
+  },
+  {
+   "fala": "O projeto era do sogro dela, John Roebling."
+  },
+  {
+   "fala": "Em mil oitocentos e sessenta e nove, ele se feriu no cais e morreu semanas depois.",
+   "tela": "Em 1869, ele se feriu no cais e morreu semanas depois."
+  },
+  {
+   "fala": "O filho, Washington Roebling, assumiu a obra."
+  },
+  {
+   "fala": "Ele descia ao fundo do rio, onde nasciam as torres."
+  },
+  {
+   "fala": "Em mil oitocentos e setenta e dois, pegou a doença da descompressão.",
+   "tela": "Em 1872, pegou a doença da descompressão."
+  },
+  {
+   "fala": "E ficou preso na cama."
+  },
+  {
+   "fala": "Foi aí que Emily entrou."
+  },
+  {
+   "fala": "Estudou resistência dos materiais, cabos e curvas de suspensão."
+  },
+  {
+   "fala": "Levava as ordens do marido para a obra e as dúvidas de volta."
+  },
+  {
+   "fala": "Por mais de dez anos."
+  },
+  {
+   "fala": "Em maio de mil oitocentos e oitenta e três, a ponte abriu.",
+   "tela": "Em maio de 1883, a ponte abriu."
+  },
+  {
+   "fala": "Era a maior ponte pênsil do mundo, a primeira com cabos de aço."
+  },
+  {
+   "fala": "A primeira a atravessar foi Emily, de carruagem, levando um galo, símbolo de vitória."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Um ano depois, P. T. Barnum atravessou a ponte com vinte e um elefantes.",
+   "tela": "Um ano depois, P. T. Barnum atravessou a ponte com 21 elefantes."
+  },
+  {
+   "fala": "Para provar que ela aguentava."
+  },
+  {
+   "fala": "Então, como ela fez sem o cargo? Aprendendo tudo em casa."
+  },
+  {
+   "fala": "Hoje, uma placa na ponte lembra Emily, ao lado do marido e do sogro."
+  }
+ ],
+ "cenas": [
+  {
+   "img": "03.jpg",
+   "frase": 0,
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "frase": 1,
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 2,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "frase": 3,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "frase": 4,
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "frase": 5,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "30.jpg",
+   "frase": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "frase": 7,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "frase": 8,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "31.jpg",
+   "frase": 9,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "frase": 10,
+   "focus": [
+    0.35,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "frase": 11,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "frase": 12,
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "frase": 13,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "frase": 14,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "01.jpg",
+   "frase": 15,
+   "focus": [
+    0.28,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "24.jpg",
+   "frase": 16,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "22.jpg",
+   "frase": 17,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "frase": 18,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "frase": 19,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "frase": 20,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ]
+}

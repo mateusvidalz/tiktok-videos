@@ -52,8 +52,8 @@ A rotina diária pega os 2 primeiros PENDENTE, confere os fatos na web antes de 
 | 46 | O Tratado de Methuen: vinho do Porto em troca de tecidos ingleses (1703) | pactos | POSTADO 2026-12-31 |
 | 47 | A Guerra dos Ossos entre os caçadores de dinossauros Cope e Marsh | dinossauros | POSTADO 2027-01-01 |
 | 48 | Como se faz papel: de Cai Lun, na China, ao mundo | objetos | POSTADO 2027-01-01 |
-| 49 | Os anéis de Saturno são finíssimos perto do tamanho que têm | ciência, espaço | PENDENTE |
-| 50 | A Ponte do Brooklyn e Emily Roebling, a engenheira escondida | história, engenharia | PENDENTE |
+| 49 | Os anéis de Saturno são finíssimos perto do tamanho que têm | ciência, espaço | POSTADO 2027-01-02 |
+| 50 | A Ponte do Brooklyn e Emily Roebling, a engenheira escondida | história, engenharia | POSTADO 2027-01-02 |
 | 51 | Por que o dia tem 24 horas: os relógios do Egito antigo | humanidade, ciência | PENDENTE |
 | 52 | A Pedra do Sol asteca não era um calendário comum | antiguidade | PENDENTE |
 | 53 | O beija-flor consegue voar para trás | animais | PENDENTE |
