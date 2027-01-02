@@ -1,0 +1,42 @@
+{
+ "duration": 15.0,
+ "out": "audio/mix-v1.wav",
+ "layers": [
+  {
+   "file": "audio/film.wav",
+   "at": 0,
+   "gain_db": 0,
+   "bus": "music"
+  },
+  {
+   "file": "audio/vo/VO1.wav",
+   "at": 0.25,
+   "gain_db": 0,
+   "bus": "dialogue"
+  },
+  {
+   "file": "audio/vo/VO2.wav",
+   "at": 3.15,
+   "gain_db": 0,
+   "bus": "dialogue"
+  },
+  {
+   "file": "audio/vo/VO3.wav",
+   "at": 6.0,
+   "gain_db": 0,
+   "bus": "dialogue"
+  },
+  {
+   "file": "audio/vo/VO4.wav",
+   "at": 9.4,
+   "gain_db": 0,
+   "bus": "dialogue"
+  },
+  {
+   "file": "audio/vo/VO5.wav",
+   "at": 12.85,
+   "gain_db": 0,
+   "bus": "dialogue"
+  }
+ ]
+}
