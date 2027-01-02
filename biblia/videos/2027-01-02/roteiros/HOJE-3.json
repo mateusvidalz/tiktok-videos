@@ -1,0 +1,59 @@
+{
+ "id": "HOJE-3",
+ "dur": 40,
+ "molde": "C",
+ "legenda": "O anjo que disputou um corpo",
+ "hook": "o anjo que\ndisputou um corpo",
+ "capa_titulo": "O anjo que disputou um corpo",
+ "end_ref": "Judas 1:9 · Deuteronômio 34:5-6",
+ "personagem": "the archangel Michael: a young beardless angel with shoulder-length light brown hair, large white and gold wings, sky-blue robe with golden sash, slender spear (always young, never bearded); Moses: a very old man with long white beard, brown robe, wooden staff and NO wings (Moses never has wings)",
+ "frases": [
+  {
+   "fala": "Por que ninguém me contou que um anjo disputou um corpo com o diabo?",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Não era um anjo qualquer. Era um arcanjo."
+  },
+  {
+   "fala": "E do outro lado estava o próprio inimigo."
+  },
+  {
+   "fala": "O arcanjo era Miguel. E o corpo era de Moisés."
+  },
+  {
+   "fala": "Em Judas, versículo nove, está escrito:",
+   "tela": "Em Judas, versículo 9, está escrito:"
+  },
+  {
+   "fala": "Mas o arcanjo Miguel, quando contendia com o diabo, e disputava a respeito do corpo de Moisés.",
+   "tipo": "verso",
+   "verso": "Mas o arcanjo Miguel, quando contendia com o diabo, e disputava a respeito do corpo de Moisés",
+   "ref": "Judas 1:9"
+  },
+  {
+   "fala": "Miguel não amaldiçoou ninguém. Só disse: o Senhor te repreenda."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Foi Deus quem sepultou Moisés, e ninguém sabe onde fica o túmulo até hoje."
+  },
+  {
+   "fala": "Comenta se você já sabia disso.",
+   "tipo": "cta"
+  }
+ ],
+ "cenas": [
+  "the archangel Michael with huge white and gold wings standing guard over a body wrapped in a linen shroud on a mountain top, a long dark shadow looming on the rocks in front of him, dramatic sky, mysterious",
+  "the young beardless archangel Michael in sky-blue robe descending from bright clouds with white and gold wings spread, serene and strong",
+  "a dark shapeless shadow stretching across barren desert rocks at twilight, ominous but not frightening, no face",
+  "Moses as a very old man with long white beard and staff standing on a mountain looking over a wide valley",
+  "the young beardless archangel Michael kneeling beside a body wrapped in a white linen shroud on a rocky mountain top, protective, soft light",
+  "the young beardless archangel Michael in sky-blue robe facing a dark shapeless shadow on a mountain, spear lowered, calm and firm, no other figure",
+  "the young beardless archangel Michael in sky-blue robe raising one hand toward the sky, golden light falling on him, the dark shadow fading away",
+  "a quiet hidden valley in the land of Moab at sunset with no visible tomb, golden hills and soft mist"
+ ],
+ "capa_cena": 0
+}

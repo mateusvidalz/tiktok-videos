@@ -1,0 +1,60 @@
+{
+ "id": "HOJE-1",
+ "dur": 40,
+ "molde": "A",
+ "legenda": "A cortina que se rasgou",
+ "hook": "a cortina que\nse rasgou sozinha",
+ "capa_titulo": "A cortina que se rasgou sozinha",
+ "end_ref": "Mateus 27:50-52",
+ "personagem": "the great temple veil: a huge heavy curtain of blue, purple and crimson woven linen with embroidered golden cherubim, hanging in a tall stone temple sanctuary; an elderly high priest in white linen robe and blue mantle with a golden breastplate",
+ "frases": [
+  {
+   "fala": "Na Bíblia existe uma cortina gigante que se rasgou sozinha.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Ninguém tocou."
+  },
+  {
+   "fala": "O rasgo começou lá no alto e desceu até embaixo."
+  },
+  {
+   "fala": "Era o véu do templo de Jerusalém, e quem conta é Mateus."
+  },
+  {
+   "fala": "Atrás dele ficava o lugar santíssimo, onde só o sumo sacerdote entrava, uma vez por ano.",
+   "tela": "Atrás dele ficava o lugar santíssimo. Só o sumo sacerdote entrava, 1 vez por ano.",
+   "destaque": "1 vez por ano"
+  },
+  {
+   "fala": "Em Mateus, capítulo vinte e sete, está escrito:",
+   "tela": "Em Mateus, capítulo 27, está escrito:"
+  },
+  {
+   "fala": "E eis que o véu do templo se rasgou em dois, de alto a baixo; e tremeu a terra, e fenderam-se as pedras.",
+   "tipo": "verso",
+   "verso": "E eis que o véu do templo se rasgou em dois, de alto a baixo; e tremeu a terra, e fenderam-se as pedras.",
+   "ref": "Mateus 27:51"
+  },
+  {
+   "fala": "Aconteceu no exato momento em que Jesus morreu na cruz."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Na mesma hora, sepulcros se abriram e mortos voltaram à vida."
+  }
+ ],
+ "cenas": [
+  "a colossal embroidered curtain in a dim stone temple torn open from the very top down to the floor, a jagged tear of warm golden light pouring through, no people, awe and mystery",
+  "an empty temple hall with the huge closed blue purple and crimson curtain, quiet lamps glowing, nobody near it",
+  "close view of the top of the giant curtain splitting apart, threads snapping, soft golden light leaking from the tear high above",
+  "the stone temple of Jerusalem on a hill under a dark afternoon sky, golden walls and courtyards seen from outside",
+  "the elderly high priest in white linen with golden breastplate standing alone before the great curtain holding a small bowl, reverent",
+  "an open ancient scroll on a wooden table beside an oil lamp, soft light, blank parchment without visible writing",
+  "three wooden crosses on a distant hill under a darkened sky, small silhouettes, solemn and respectful, no blood",
+  "the earth trembling, rocks split open and stone tombs opening on a hillside, soft white light coming out of the tombs"
+ ],
+ "capa_cena": 0
+}

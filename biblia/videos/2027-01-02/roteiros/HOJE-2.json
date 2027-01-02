@@ -1,0 +1,61 @@
+{
+ "id": "HOJE-2",
+ "dur": 40,
+ "molde": "B",
+ "legenda": "O visitante que era anjo",
+ "hook": "o visitante\nque era um anjo",
+ "capa_titulo": "O visitante que era um anjo",
+ "end_ref": "Hebreus 13:2 · Juízes 13",
+ "personagem": "Manoah, a middle-aged Israelite farmer with a short dark beard, brown tunic and striped ochre mantle; a mysterious humble traveler in a plain dusty cream cloak with a hood, calm face, no wings",
+ "frases": [
+  {
+   "fala": "Não acredito que isso está na Bíblia: você pode receber um anjo sem saber.",
+   "tipo": "hook"
+  },
+  {
+   "fala": "Sem asas e sem luz."
+  },
+  {
+   "fala": "Como um visitante qualquer, sentado à sua mesa."
+  },
+  {
+   "fala": "Quem diz isso é a carta aos Hebreus."
+  },
+  {
+   "fala": "Em Hebreus, capítulo treze, está escrito:",
+   "tela": "Em Hebreus, capítulo 13, está escrito:"
+  },
+  {
+   "fala": "Não vos esqueçais da hospitalidade, porque por ela alguns, não o sabendo, hospedaram anjos.",
+   "tipo": "verso",
+   "verso": "Não vos esqueçais da hospitalidade, porque por ela alguns, não o sabendo, hospedaram anjos.",
+   "ref": "Hebreus 13:2"
+  },
+  {
+   "fala": "Foi o que aconteceu com Manoá, o pai de Sansão."
+  },
+  {
+   "fala": "Ele quis preparar um cabrito para o visitante."
+  },
+  {
+   "fala": "Perguntou o nome dele e ouviu: é maravilhoso."
+  },
+  {
+   "fala": "E tem mais."
+  },
+  {
+   "fala": "Quando o fogo do altar subiu, o visitante subiu junto, dentro da chama."
+  }
+ ],
+ "cenas": [
+  "the humble hooded traveler in a dusty cream cloak sitting at a simple wooden table in a farmhouse, a faint soft golden glow around him that nobody notices, mysterious",
+  "the hooded traveler walking alone on a dusty country road at dusk, plain and ordinary, no wings",
+  "a simple family meal on a wooden table with bread and a clay jug, the hooded traveler seated as a guest",
+  "an old parchment letter rolled on a wooden desk beside a quill and oil lamp, no visible writing",
+  "Manoah the farmer greeting the hooded traveler at the door of a stone house in a green field",
+  "Manoah leading a small young goat near a rock altar in the countryside, the traveler watching calmly",
+  "Manoah asking a question with open hands while the hooded traveler answers serenely, wheat fields behind",
+  "a tall flame rising from a rock altar into the sky with the traveler ascending inside the flame, Manoah and his wife bowing to the ground in awe"
+ ],
+ "capa_cena": 0
+}
